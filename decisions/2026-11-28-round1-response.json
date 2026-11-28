@@ -1,0 +1,205 @@
+{
+  "status": "submitted",
+  "general_note": "",
+  "items": {
+    "OD-01#1": {
+      "choice": "A",
+      "note": "",
+      "value": ""
+    },
+    "OD-01#2": {
+      "choice": "A",
+      "note": "",
+      "value": ""
+    },
+    "OD-01#3": {
+      "choice": "neither",
+      "note": "$3B",
+      "value": ""
+    },
+    "OD-01#4": {
+      "choice": "neither",
+      "note": "1M token context window",
+      "value": ""
+    },
+    "OD-01#5": {
+      "choice": "A",
+      "note": "",
+      "value": ""
+    },
+    "OD-01#6": {
+      "choice": "A",
+      "note": "",
+      "value": ""
+    },
+    "OD-01#7": {
+      "choice": "A",
+      "note": "",
+      "value": ""
+    },
+    "OD-01#8": {
+      "choice": "neither",
+      "note": "NVIDIA is worth $4.2TN",
+      "value": ""
+    },
+    "OD-01#9": {
+      "choice": "neither",
+      "note": "A 1.5 billion model runs on a phone",
+      "value": ""
+    },
+    "OD-02#1": {
+      "choice": "A",
+      "note": "",
+      "value": ""
+    },
+    "OD-02#2": {
+      "choice": "neither",
+      "note": "The baby weights 7.3 KG",
+      "value": ""
+    },
+    "OD-02#3": {
+      "choice": "A",
+      "note": "",
+      "value": ""
+    },
+    "OD-02#4": {
+      "choice": "A",
+      "note": "",
+      "value": ""
+    },
+    "OD-02#5": {
+      "choice": "neither",
+      "note": "Don't want many of these in training data, because prices are rarely stated in less than one shekel in practice. ",
+      "value": ""
+    },
+    "OD-02#6": {
+      "choice": "A",
+      "note": "",
+      "value": ""
+    },
+    "OD-02#7": {
+      "choice": "A",
+      "note": "",
+      "value": ""
+    },
+    "OD-02#8": {
+      "choice": "A",
+      "note": "",
+      "value": ""
+    },
+    "OD-03#1": {
+      "choice": "A",
+      "note": "",
+      "value": ""
+    },
+    "OD-03#2": {
+      "choice": "A",
+      "note": "",
+      "value": ""
+    },
+    "OD-03#3": {
+      "choice": "A",
+      "note": "",
+      "value": ""
+    },
+    "OD-03#4": {
+      "choice": "either",
+      "note": "",
+      "value": ""
+    },
+    "OD-03#5": {
+      "choice": "A",
+      "note": "",
+      "value": ""
+    },
+    "OD-03#6": {
+      "choice": "A",
+      "note": "",
+      "value": ""
+    },
+    "OD-04#1": {
+      "choice": "B",
+      "note": "",
+      "value": ""
+    },
+    "OD-04#2": {
+      "choice": "A",
+      "note": "",
+      "value": ""
+    },
+    "OD-04#3": {
+      "choice": "A",
+      "note": "",
+      "value": ""
+    },
+    "OD-04#4": {
+      "choice": "B",
+      "note": "",
+      "value": ""
+    },
+    "OD-04#5": {
+      "choice": "B",
+      "note": "",
+      "value": ""
+    },
+    "OD-04#6": {
+      "choice": "either",
+      "note": "",
+      "value": ""
+    },
+    "OD-05#1": {
+      "choice": "A",
+      "note": "",
+      "value": ""
+    },
+    "OD-05#2": {
+      "choice": "A",
+      "note": "",
+      "value": ""
+    },
+    "OD-05#3": {
+      "choice": "A",
+      "note": "",
+      "value": ""
+    },
+    "OD-05#4": {
+      "choice": "A",
+      "note": "",
+      "value": ""
+    },
+    "OD-05#5": {
+      "choice": "A",
+      "note": "",
+      "value": ""
+    },
+    "OD-05#6": {
+      "choice": "neither",
+      "note": "From $9 to $15",
+      "value": ""
+    },
+    "OD-06#1": {
+      "choice": "B",
+      "note": "",
+      "value": ""
+    },
+    "OD-06#2": {
+      "choice": "B",
+      "note": "",
+      "value": ""
+    },
+    "OD-06#3": {
+      "choice": "B",
+      "note": "",
+      "value": ""
+    },
+    "OD-06#4": {
+      "choice": "either",
+      "note": "",
+      "value": ""
+    }
+  },
+  "updated": "2026-11-28T21:08:06+02:00",
+  "created": "2026-11-28T21:03:53+02:00",
+  "submitted_at": "2026-11-28T21:08:06+02:00",
+  "rounds": 2
+}

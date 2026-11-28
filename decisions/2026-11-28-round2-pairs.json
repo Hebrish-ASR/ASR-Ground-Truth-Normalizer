@@ -1,0 +1,337 @@
+{
+ "title": "Round 2: the details (narrowed from round 1)",
+ "groups": [
+  {
+   "name": "Money and scale words",
+   "items": [
+    {
+     "id": "r2:0:0",
+     "label": "Trillion",
+     "a": "Nvidia is worth $4.2TN.",
+     "b": "Nvidia is worth $4.2T."
+    },
+    {
+     "id": "r2:0:1",
+     "label": "Trillion, other form",
+     "a": "Nvidia is worth $4.2TN.",
+     "b": "Nvidia is worth $4.2 trillion."
+    },
+    {
+     "id": "r2:0:2",
+     "label": "Billion",
+     "a": "The round raised $3B.",
+     "b": "The round raised $3 billion."
+    },
+    {
+     "id": "r2:0:3",
+     "label": "Million",
+     "a": "They paid $40M for it.",
+     "b": "They paid $40 million for it."
+    },
+    {
+     "id": "r2:0:4",
+     "label": "Thousands",
+     "a": "A $5K budget.",
+     "b": "A $5,000 budget."
+    },
+    {
+     "id": "r2:0:5",
+     "label": "Shekels, large",
+     "a": "The flat costs 2.5M NIS.",
+     "b": "The flat costs 2.5 million NIS."
+    },
+    {
+     "id": "r2:0:6",
+     "label": "Shekels, everyday",
+     "a": "Lunch was 60 NIS.",
+     "b": "Lunch was 60 shekels."
+    },
+    {
+     "id": "r2:0:7",
+     "label": "Shekel sign",
+     "a": "Lunch was 60 NIS.",
+     "b": "Lunch was \u20aa60."
+    },
+    {
+     "id": "r2:0:8",
+     "label": "Euros",
+     "a": "It costs \u20ac20 a month.",
+     "b": "It costs 20 euros a month."
+    },
+    {
+     "id": "r2:0:9",
+     "label": "Said 'dollars'",
+     "a": "It's 15 dollars a month.",
+     "b": "It's $15 a month."
+    }
+   ]
+  },
+  {
+   "name": "Million outside money",
+   "items": [
+    {
+     "id": "r2:1:0",
+     "label": "Tech, said 'one million'",
+     "a": "A 1M token context window.",
+     "b": "A 1 million token context window."
+    },
+    {
+     "id": "r2:1:1",
+     "label": "People",
+     "a": "Israel has about 10M people.",
+     "b": "Israel has about 10 million people."
+    },
+    {
+     "id": "r2:1:2",
+     "label": "Downloads",
+     "a": "The app has 2M downloads.",
+     "b": "The app has 2 million downloads."
+    },
+    {
+     "id": "r2:1:3",
+     "label": "Model parameters",
+     "a": "A 1.5B model runs on a phone.",
+     "b": "A 1.5 billion parameter model runs on a phone."
+    },
+    {
+     "id": "r2:1:4",
+     "label": "Model, said 'B'",
+     "a": "It's the 70B version.",
+     "b": "It's the 70 billion version."
+    }
+   ]
+  },
+  {
+   "name": "Unit case",
+   "items": [
+    {
+     "id": "r2:2:0",
+     "label": "Kilograms",
+     "a": "The baby weighs 7.3 kg.",
+     "b": "The baby weighs 7.3 KG."
+    },
+    {
+     "id": "r2:2:1",
+     "label": "Megabytes",
+     "a": "The file is 600 MB.",
+     "b": "The file is 600 mb."
+    },
+    {
+     "id": "r2:2:2",
+     "label": "Litres",
+     "a": "Drink 2 L a day.",
+     "b": "Drink 2 litres a day."
+    },
+    {
+     "id": "r2:2:3",
+     "label": "Milliseconds",
+     "a": "A 50 ms delay.",
+     "b": "A 50 millisecond delay."
+    },
+    {
+     "id": "r2:2:4",
+     "label": "Space before unit",
+     "a": "It's 12 km away.",
+     "b": "It's 12km away."
+    }
+   ]
+  },
+  {
+   "name": "Ordinals",
+   "items": [
+    {
+     "id": "r2:3:0",
+     "label": "Rank, low",
+     "a": "We came second.",
+     "b": "We came 2nd."
+    },
+    {
+     "id": "r2:3:1",
+     "label": "First",
+     "a": "It's the first time.",
+     "b": "It's the 1st time."
+    },
+    {
+     "id": "r2:3:2",
+     "label": "Floor, low",
+     "a": "On the 3rd floor.",
+     "b": "On the third floor."
+    }
+   ]
+  },
+  {
+   "name": "Temperatures",
+   "items": [
+    {
+     "id": "r2:4:0",
+     "label": "Weather",
+     "a": "It's 34C today.",
+     "b": "It's 34\u00b0C today."
+    },
+    {
+     "id": "r2:4:1",
+     "label": "Fever",
+     "a": "The baby has 38.5C.",
+     "b": "The baby has a 38.5 degree fever."
+    }
+   ]
+  },
+  {
+   "name": "Small money",
+   "items": [
+    {
+     "id": "r2:5:0",
+     "label": "Under a dollar",
+     "a": "It costs $0.50 per call.",
+     "b": "It costs 50 cents per call."
+    },
+    {
+     "id": "r2:5:1",
+     "label": "API pricing",
+     "a": "About $0.06 per thousand sentences.",
+     "b": "About 6 cents per thousand sentences."
+    }
+   ]
+  },
+  {
+   "name": "Abbreviations",
+   "items": [
+    {
+     "id": "r2:6:0",
+     "label": "Title",
+     "a": "Dr. Cohen will see you.",
+     "b": "Doctor Cohen will see you."
+    },
+    {
+     "id": "r2:6:1",
+     "label": "Example",
+     "a": "Fruit, for example apples.",
+     "b": "Fruit, e.g. apples."
+    },
+    {
+     "id": "r2:6:2",
+     "label": "List",
+     "a": "Pens, paper, etc.",
+     "b": "Pens, paper, et cetera."
+    },
+    {
+     "id": "r2:6:3",
+     "label": "Versus",
+     "a": "Maccabi vs. Hapoel.",
+     "b": "Maccabi versus Hapoel."
+    }
+   ]
+  },
+  {
+   "name": "Decades",
+   "items": [
+    {
+     "id": "r2:7:0",
+     "label": "Said short",
+     "a": "Back in the 90s.",
+     "b": "Back in the nineties."
+    },
+    {
+     "id": "r2:7:1",
+     "label": "Said long",
+     "a": "In the 1980s.",
+     "b": "In the nineteen eighties."
+    }
+   ]
+  },
+  {
+   "name": "Scores, times, fractions, ratios",
+   "items": [
+    {
+     "id": "r2:8:0",
+     "label": "Football",
+     "a": "Maccabi won 3-0.",
+     "b": "Maccabi won three nil."
+    },
+    {
+     "id": "r2:8:1",
+     "label": "Time, 24-hour",
+     "a": "The train leaves at 14:30.",
+     "b": "The train leaves at 2:30 pm."
+    },
+    {
+     "id": "r2:8:2",
+     "label": "Time, said 'seven'",
+     "a": "Meet at 7.",
+     "b": "Meet at seven."
+    },
+    {
+     "id": "r2:8:3",
+     "label": "Time, am",
+     "a": "At 7am.",
+     "b": "At 7 a.m."
+    },
+    {
+     "id": "r2:8:4",
+     "label": "Fraction",
+     "a": "Add half a cup.",
+     "b": "Add 1/2 a cup."
+    },
+    {
+     "id": "r2:8:5",
+     "label": "Mixed number",
+     "a": "2.5 years.",
+     "b": "Two and a half years."
+    },
+    {
+     "id": "r2:8:6",
+     "label": "Screen",
+     "a": "A 16:9 screen.",
+     "b": "A sixteen by nine screen."
+    },
+    {
+     "id": "r2:8:7",
+     "label": "Car",
+     "a": "A 4x4.",
+     "b": "A four by four."
+    }
+   ]
+  },
+  {
+   "name": "Commas and spelling",
+   "items": [
+    {
+     "id": "r2:9:0",
+     "label": "Four digits",
+     "a": "We have 1,500 takes.",
+     "b": "We have 1500 takes."
+    },
+    {
+     "id": "r2:9:1",
+     "label": "Spelling",
+     "a": "The colour of the sofa.",
+     "b": "The color of the sofa."
+    },
+    {
+     "id": "r2:9:2",
+     "label": "Spelling",
+     "a": "Let's organise the files.",
+     "b": "Let's organize the files."
+    },
+    {
+     "id": "r2:9:3",
+     "label": "Tech name",
+     "a": "Set it up in n8n.",
+     "b": "Set it up in N8N."
+    },
+    {
+     "id": "r2:9:4",
+     "label": "Tech name",
+     "a": "Built on Next.js.",
+     "b": "Built on NextJS."
+    },
+    {
+     "id": "r2:9:5",
+     "label": "OK",
+     "a": "OK, send it.",
+     "b": "Okay, send it."
+    }
+   ]
+  }
+ ]
+}
