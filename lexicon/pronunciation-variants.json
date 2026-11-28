@@ -1,0 +1,1307 @@
+{
+ "note": "Israeli (Sephardi-based) and Ashkenazi spellings of the same word. Deliberate pairs: never rewrite one to the other.",
+ "groups": [
+  {
+   "id": "shabbat",
+   "kind": "spelling",
+   "he": "שבת",
+   "meaning": "the Sabbath",
+   "israeli": [
+    "Shabbat"
+   ],
+   "ashkenazi": [
+    "Shabbos"
+   ]
+  },
+  {
+   "id": "sukkot",
+   "kind": "spelling",
+   "he": "סוכות",
+   "meaning": "the festival of booths",
+   "israeli": [
+    "Sukkot"
+   ],
+   "ashkenazi": [
+    "Sukkos"
+   ]
+  },
+  {
+   "id": "shavuot",
+   "kind": "spelling",
+   "he": "שבועות",
+   "meaning": "the festival of weeks",
+   "israeli": [
+    "Shavuot"
+   ],
+   "ashkenazi": [
+    "Shavuos"
+   ]
+  },
+  {
+   "id": "shemini-atzeret",
+   "kind": "spelling",
+   "he": "שמיני עצרת",
+   "meaning": "the festival day after Sukkot",
+   "israeli": [
+    "Shemini Atzeret"
+   ],
+   "ashkenazi": [
+    "Shemini Atzeres"
+   ]
+  },
+  {
+   "id": "simchat",
+   "kind": "spelling",
+   "he": "שמחת",
+   "meaning": "'rejoicing of', as in Simchat Torah",
+   "israeli": [
+    "Simchat"
+   ],
+   "ashkenazi": [
+    "Simchas"
+   ]
+  },
+  {
+   "id": "taanit",
+   "kind": "spelling",
+   "he": "תענית",
+   "meaning": "a fast day, as in Taanit Esther",
+   "israeli": [
+    "taanit"
+   ],
+   "ashkenazi": [
+    "taanis"
+   ]
+  },
+  {
+   "id": "tevet",
+   "kind": "spelling",
+   "he": "טבת",
+   "meaning": "the Hebrew month, as in Asara B'Tevet",
+   "israeli": [
+    "Tevet"
+   ],
+   "ashkenazi": [
+    "Teves"
+   ]
+  },
+  {
+   "id": "yom-tov",
+   "kind": "spelling",
+   "he": "יום טוב",
+   "meaning": "a festival day",
+   "israeli": [
+    "yom tov"
+   ],
+   "ashkenazi": [
+    "yontif"
+   ]
+  },
+  {
+   "id": "hakafot",
+   "kind": "spelling",
+   "he": "הקפות",
+   "meaning": "the circuits with the Torah scrolls",
+   "israeli": [
+    "hakafot"
+   ],
+   "ashkenazi": [
+    "hakafos"
+   ]
+  },
+  {
+   "id": "selichot",
+   "kind": "spelling",
+   "he": "סליחות",
+   "meaning": "penitential prayers before the High Holidays",
+   "israeli": [
+    "selichot"
+   ],
+   "ashkenazi": [
+    "selichos"
+   ]
+  },
+  {
+   "id": "megillat",
+   "kind": "spelling",
+   "he": "מגילת",
+   "meaning": "'the scroll of', as in Megillat Esther",
+   "israeli": [
+    "Megillat"
+   ],
+   "ashkenazi": [
+    "Megillas"
+   ]
+  },
+  {
+   "id": "sefirat",
+   "kind": "spelling",
+   "he": "ספירת",
+   "meaning": "'counting of', as in sefirat ha'omer",
+   "israeli": [
+    "sefirat"
+   ],
+   "ashkenazi": [
+    "sefiras"
+   ]
+  },
+  {
+   "id": "etrog",
+   "kind": "spelling",
+   "he": "אתרוג",
+   "meaning": "the citron taken on Sukkot",
+   "israeli": [
+    "etrog"
+   ],
+   "ashkenazi": [
+    "esrog"
+   ]
+  },
+  {
+   "id": "matza",
+   "kind": "spelling",
+   "he": "מצה",
+   "meaning": "unleavened bread",
+   "israeli": [
+    "matza",
+    "matzah"
+   ],
+   "ashkenazi": [
+    "matzo",
+    "matzoh"
+   ]
+  },
+  {
+   "id": "kabbalat",
+   "kind": "spelling",
+   "he": "קבלת",
+   "meaning": "'receiving of', as in Kabbalat Shabbat",
+   "israeli": [
+    "Kabbalat Shabbat"
+   ],
+   "ashkenazi": [
+    "Kabbalas Shabbos"
+   ]
+  },
+  {
+   "id": "seudat",
+   "kind": "spelling",
+   "he": "סעודת",
+   "meaning": "'the meal of', as in seudat mitzvah",
+   "israeli": [
+    "seudat"
+   ],
+   "ashkenazi": [
+    "seudas"
+   ]
+  },
+  {
+   "id": "shalosh-seudot",
+   "kind": "spelling",
+   "he": "שלוש סעודות",
+   "meaning": "the third Shabbat meal",
+   "israeli": [
+    "shalosh seudot"
+   ],
+   "ashkenazi": [
+    "shalosh seudos"
+   ]
+  },
+  {
+   "id": "shacharit",
+   "kind": "spelling",
+   "he": "שחרית",
+   "meaning": "the morning prayer",
+   "israeli": [
+    "shacharit"
+   ],
+   "ashkenazi": [
+    "Shacharis"
+   ]
+  },
+  {
+   "id": "kriat",
+   "kind": "spelling",
+   "he": "קריאת",
+   "meaning": "'reading of', as in Kriat Shema, kriat haTorah",
+   "israeli": [
+    "Kriat"
+   ],
+   "ashkenazi": [
+    "Krias"
+   ]
+  },
+  {
+   "id": "birkat",
+   "kind": "spelling",
+   "he": "ברכת",
+   "meaning": "'blessing of', as in Birkat Hamazon, Birkat Kohanim",
+   "israeli": [
+    "Birkat",
+    "birchat"
+   ],
+   "ashkenazi": [
+    "Birkas",
+    "birchas"
+   ]
+  },
+  {
+   "id": "brachot",
+   "kind": "spelling",
+   "he": "ברכות",
+   "meaning": "blessings, as in sheva brachot; also the tractate",
+   "israeli": [
+    "brachot"
+   ],
+   "ashkenazi": [
+    "brachos"
+   ]
+  },
+  {
+   "id": "bracha",
+   "kind": "spelling",
+   "he": "ברכה",
+   "meaning": "a blessing",
+   "israeli": [
+    "bracha"
+   ],
+   "ashkenazi": [
+    "brocha"
+   ]
+  },
+  {
+   "id": "tefilat",
+   "kind": "spelling",
+   "he": "תפילת",
+   "meaning": "'the prayer of', as in tefilat haderech",
+   "israeli": [
+    "tefilat"
+   ],
+   "ashkenazi": [
+    "tefilas"
+   ]
+  },
+  {
+   "id": "haftarah",
+   "kind": "spelling",
+   "he": "הפטרה",
+   "meaning": "the prophetic reading after the Torah reading",
+   "israeli": [
+    "haftarah",
+    "Haftara"
+   ],
+   "ashkenazi": [
+    "haftorah"
+   ]
+  },
+  {
+   "id": "shmone-esre",
+   "kind": "spelling",
+   "he": "שמונה עשרה",
+   "meaning": "the Amidah, the standing prayer",
+   "israeli": [
+    "Shmone Esre"
+   ],
+   "ashkenazi": [
+    "Shemoneh Esrei"
+   ]
+  },
+  {
+   "id": "tallit",
+   "kind": "spelling",
+   "he": "טלית",
+   "meaning": "prayer shawl",
+   "israeli": [
+    "tallit"
+   ],
+   "ashkenazi": [
+    "tallis"
+   ]
+  },
+  {
+   "id": "tzitzit",
+   "kind": "spelling",
+   "he": "ציצית",
+   "meaning": "ritual fringes",
+   "israeli": [
+    "tzitzit"
+   ],
+   "ashkenazi": [
+    "tzitzis"
+   ]
+  },
+  {
+   "id": "netilat",
+   "kind": "spelling",
+   "he": "נטילת",
+   "meaning": "'washing of', as in netilat yadayim",
+   "israeli": [
+    "netilat"
+   ],
+   "ashkenazi": [
+    "netilas"
+   ]
+  },
+  {
+   "id": "hadlakat",
+   "kind": "spelling",
+   "he": "הדלקת",
+   "meaning": "'lighting of', as in hadlakat nerot",
+   "israeli": [
+    "hadlakat nerot",
+    "hadlakat"
+   ],
+   "ashkenazi": [
+    "hadlakas neiros",
+    "hadlakas"
+   ]
+  },
+  {
+   "id": "brit",
+   "kind": "spelling",
+   "he": "ברית",
+   "meaning": "circumcision ceremony, brit mila",
+   "israeli": [
+    "brit mila",
+    "brit milah",
+    "brit"
+   ],
+   "ashkenazi": [
+    "bris milah",
+    "bris"
+   ]
+  },
+  {
+   "id": "chatan",
+   "kind": "spelling",
+   "he": "חתן",
+   "meaning": "bridegroom",
+   "israeli": [
+    "chatan"
+   ],
+   "ashkenazi": [
+    "chosson"
+   ]
+  },
+  {
+   "id": "ketubah",
+   "kind": "spelling",
+   "he": "כתובה",
+   "meaning": "marriage contract",
+   "israeli": [
+    "ketubah",
+    "ketuba"
+   ],
+   "ashkenazi": [
+    "kesubah",
+    "kesuba"
+   ]
+  },
+  {
+   "id": "aveilut",
+   "kind": "spelling",
+   "he": "אבלות",
+   "meaning": "the mourning period",
+   "israeli": [
+    "aveilut"
+   ],
+   "ashkenazi": [
+    "aveilus"
+   ]
+  },
+  {
+   "id": "bat-mitzva",
+   "kind": "spelling",
+   "he": "בת מצווה",
+   "meaning": "a girl's coming of age",
+   "israeli": [
+    "bat mitzva",
+    "bat mitzvah"
+   ],
+   "ashkenazi": [
+    "bas mitzvah",
+    "bas mitzva"
+   ]
+  },
+  {
+   "id": "beit-midrash",
+   "kind": "spelling",
+   "he": "בית מדרש",
+   "meaning": "study hall",
+   "israeli": [
+    "beit midrash"
+   ],
+   "ashkenazi": [
+    "beis medrash",
+    "beis midrash"
+   ]
+  },
+  {
+   "id": "beit-din",
+   "kind": "spelling",
+   "he": "בית דין",
+   "meaning": "rabbinical court",
+   "israeli": [
+    "beit din"
+   ],
+   "ashkenazi": [
+    "beis din"
+   ]
+  },
+  {
+   "id": "beit-yosef",
+   "kind": "spelling",
+   "he": "בית יוסף",
+   "meaning": "Rabbi Yosef Karo's work; also a kashrut certification",
+   "israeli": [
+    "Beit Yosef"
+   ],
+   "ashkenazi": [
+    "Beis Yosef"
+   ]
+  },
+  {
+   "id": "beit-hamikdash",
+   "kind": "spelling",
+   "he": "בית המקדש",
+   "meaning": "the Temple in Jerusalem",
+   "israeli": [
+    "Beit Hamikdash"
+   ],
+   "ashkenazi": [
+    "Beis Hamikdash"
+   ]
+  },
+  {
+   "id": "tosafot",
+   "kind": "spelling",
+   "he": "תוספות",
+   "meaning": "the medieval Talmud commentary printed beside Rashi",
+   "israeli": [
+    "Tosafot"
+   ],
+   "ashkenazi": [
+    "Tosfos",
+    "Tosafos"
+   ]
+  },
+  {
+   "id": "mitzvot",
+   "kind": "spelling",
+   "he": "מצוות",
+   "meaning": "commandments (plural)",
+   "israeli": [
+    "mitzvot"
+   ],
+   "ashkenazi": [
+    "mitzvos"
+   ]
+  },
+  {
+   "id": "masechet",
+   "kind": "spelling",
+   "he": "מסכת",
+   "meaning": "a Talmud tractate",
+   "israeli": [
+    "masechet",
+    "masechta"
+   ],
+   "ashkenazi": [
+    "maseches",
+    "mesechta"
+   ]
+  },
+  {
+   "id": "chavruta",
+   "kind": "spelling",
+   "he": "חברותא",
+   "meaning": "a study partner",
+   "israeli": [
+    "chavruta"
+   ],
+   "ashkenazi": [
+    "chavrusa"
+   ]
+  },
+  {
+   "id": "machloket",
+   "kind": "spelling",
+   "he": "מחלוקת",
+   "meaning": "a dispute between authorities",
+   "israeli": [
+    "machloket"
+   ],
+   "ashkenazi": [
+    "machlokes"
+   ]
+  },
+  {
+   "id": "talmid-chacham",
+   "kind": "spelling",
+   "he": "תלמיד חכם",
+   "meaning": "a Torah scholar",
+   "israeli": [
+    "talmid chacham"
+   ],
+   "ashkenazi": [
+    "talmid chochom"
+   ]
+  },
+  {
+   "id": "deoraita",
+   "kind": "spelling",
+   "he": "דאורייתא",
+   "meaning": "of Torah (biblical) authority",
+   "israeli": [
+    "deoraita",
+    "d'oraita"
+   ],
+   "ashkenazi": [
+    "d'oraisa",
+    "deoraisa"
+   ]
+  },
+  {
+   "id": "sefarim",
+   "kind": "spelling",
+   "he": "ספרים",
+   "meaning": "holy books",
+   "israeli": [
+    "sefarim"
+   ],
+   "ashkenazi": [
+    "seforim"
+   ]
+  },
+  {
+   "id": "parshat",
+   "kind": "spelling",
+   "he": "פרשת",
+   "meaning": "'the portion of', as in parshat hashavua",
+   "israeli": [
+    "parshat",
+    "parashat"
+   ],
+   "ashkenazi": [
+    "parshas"
+   ]
+  },
+  {
+   "id": "bereishit",
+   "kind": "spelling",
+   "he": "בראשית",
+   "meaning": "Genesis; the first weekly portion",
+   "israeli": [
+    "Bereishit",
+    "Bereshit"
+   ],
+   "ashkenazi": [
+    "Bereishis"
+   ]
+  },
+  {
+   "id": "toldot",
+   "kind": "spelling",
+   "he": "תולדות",
+   "meaning": "weekly Torah portion",
+   "israeli": [
+    "Toldot"
+   ],
+   "ashkenazi": [
+    "Toldos"
+   ]
+  },
+  {
+   "id": "shemot",
+   "kind": "spelling",
+   "he": "שמות",
+   "meaning": "Exodus; weekly Torah portion",
+   "israeli": [
+    "Shemot"
+   ],
+   "ashkenazi": [
+    "Shemos"
+   ]
+  },
+  {
+   "id": "yitro",
+   "kind": "spelling",
+   "he": "יתרו",
+   "meaning": "weekly Torah portion",
+   "israeli": [
+    "Yitro"
+   ],
+   "ashkenazi": [
+    "Yisro"
+   ]
+  },
+  {
+   "id": "ki-tisa",
+   "kind": "spelling",
+   "he": "כי תשא",
+   "meaning": "weekly Torah portion",
+   "israeli": [
+    "Ki Tisa"
+   ],
+   "ashkenazi": [
+    "Ki Sisa"
+   ]
+  },
+  {
+   "id": "acharei-mot",
+   "kind": "spelling",
+   "he": "אחרי מות",
+   "meaning": "weekly Torah portion",
+   "israeli": [
+    "Acharei Mot"
+   ],
+   "ashkenazi": [
+    "Acharei Mos"
+   ]
+  },
+  {
+   "id": "bechukotai",
+   "kind": "spelling",
+   "he": "בחוקותי",
+   "meaning": "weekly Torah portion",
+   "israeli": [
+    "Bechukotai"
+   ],
+   "ashkenazi": [
+    "Bechukosai"
+   ]
+  },
+  {
+   "id": "behaalotcha",
+   "kind": "spelling",
+   "he": "בהעלותך",
+   "meaning": "weekly Torah portion",
+   "israeli": [
+    "Beha'alotcha"
+   ],
+   "ashkenazi": [
+    "Beha'aloscha"
+   ]
+  },
+  {
+   "id": "chukat",
+   "kind": "spelling",
+   "he": "חוקת",
+   "meaning": "weekly Torah portion",
+   "israeli": [
+    "Chukat"
+   ],
+   "ashkenazi": [
+    "Chukas"
+   ]
+  },
+  {
+   "id": "matot",
+   "kind": "spelling",
+   "he": "מטות",
+   "meaning": "weekly Torah portion",
+   "israeli": [
+    "Matot"
+   ],
+   "ashkenazi": [
+    "Matos"
+   ]
+  },
+  {
+   "id": "vaetchanan",
+   "kind": "spelling",
+   "he": "ואתחנן",
+   "meaning": "weekly Torah portion",
+   "israeli": [
+    "Va'etchanan"
+   ],
+   "ashkenazi": [
+    "Vaeschanan"
+   ]
+  },
+  {
+   "id": "ki-teitzei",
+   "kind": "spelling",
+   "he": "כי תצא",
+   "meaning": "weekly Torah portion",
+   "israeli": [
+    "Ki Teitzei",
+    "Ki Tetze"
+   ],
+   "ashkenazi": [
+    "Ki Seitzei"
+   ]
+  },
+  {
+   "id": "ki-tavo",
+   "kind": "spelling",
+   "he": "כי תבוא",
+   "meaning": "weekly Torah portion",
+   "israeli": [
+    "Ki Tavo"
+   ],
+   "ashkenazi": [
+    "Ki Savo"
+   ]
+  },
+  {
+   "id": "vezot-habracha",
+   "kind": "spelling",
+   "he": "וזאת הברכה",
+   "meaning": "the last Torah portion, read on Simchat Torah",
+   "israeli": [
+    "Vezot Habracha"
+   ],
+   "ashkenazi": [
+    "V'zos Habracha"
+   ]
+  },
+  {
+   "id": "kohelet",
+   "kind": "spelling",
+   "he": "קהלת",
+   "meaning": "Ecclesiastes",
+   "israeli": [
+    "Kohelet"
+   ],
+   "ashkenazi": [
+    "Koheles"
+   ]
+  },
+  {
+   "id": "rut",
+   "kind": "spelling",
+   "he": "רות",
+   "meaning": "the Book of Ruth",
+   "israeli": [
+    "Rut"
+   ],
+   "ashkenazi": [
+    "Rus"
+   ]
+  },
+  {
+   "id": "baruch-hashem",
+   "kind": "spelling",
+   "he": "ברוך השם",
+   "meaning": "thank God",
+   "israeli": [
+    "Baruch Hashem"
+   ],
+   "ashkenazi": [
+    "Boruch Hashem"
+   ]
+  },
+  {
+   "id": "beezrat-hashem",
+   "kind": "spelling",
+   "he": "בעזרת השם",
+   "meaning": "with God's help",
+   "israeli": [
+    "be'ezrat Hashem",
+    "b'ezrat Hashem"
+   ],
+   "ashkenazi": [
+    "b'ezras Hashem",
+    "be'ezras Hashem"
+   ]
+  },
+  {
+   "id": "chas-veshalom",
+   "kind": "spelling",
+   "he": "חס ושלום",
+   "meaning": "God forbid",
+   "israeli": [
+    "chas veshalom"
+   ],
+   "ashkenazi": [
+    "chas v'sholom",
+    "chas vesholom"
+   ]
+  },
+  {
+   "id": "mazal-tov",
+   "kind": "spelling",
+   "he": "מזל טוב",
+   "meaning": "congratulations",
+   "israeli": [
+    "mazal tov"
+   ],
+   "ashkenazi": [
+    "mazel tov"
+   ]
+  },
+  {
+   "id": "shalom-bayit",
+   "kind": "spelling",
+   "he": "שלום בית",
+   "meaning": "domestic harmony",
+   "israeli": [
+    "shalom bayit"
+   ],
+   "ashkenazi": [
+    "sholom bayis",
+    "shalom bayis"
+   ]
+  },
+  {
+   "id": "zemirot",
+   "kind": "spelling",
+   "he": "זמירות",
+   "meaning": "Shabbat table songs",
+   "israeli": [
+    "zemirot",
+    "zmirot"
+   ],
+   "ashkenazi": [
+    "zemiros",
+    "zmiros"
+   ]
+  },
+  {
+   "id": "lashon-hara",
+   "kind": "spelling",
+   "he": "לשון הרע",
+   "meaning": "gossip, evil speech",
+   "israeli": [
+    "lashon hara"
+   ],
+   "ashkenazi": [
+    "loshon hora",
+    "lashon hora"
+   ]
+  },
+  {
+   "id": "kashrut",
+   "kind": "spelling",
+   "he": "כשרות",
+   "meaning": "kosher status",
+   "israeli": [
+    "kashrut"
+   ],
+   "ashkenazi": [
+    "kashrus"
+   ]
+  },
+  {
+   "id": "tzniut",
+   "kind": "spelling",
+   "he": "צניעות",
+   "meaning": "modesty",
+   "israeli": [
+    "tzniut"
+   ],
+   "ashkenazi": [
+    "tznius"
+   ]
+  },
+  {
+   "id": "neshama",
+   "kind": "spelling",
+   "he": "נשמה",
+   "meaning": "soul",
+   "israeli": [
+    "neshama"
+   ],
+   "ashkenazi": [
+    "neshoma"
+   ]
+  },
+  {
+   "id": "chalav-yisrael",
+   "kind": "spelling",
+   "he": "חלב ישראל",
+   "meaning": "dairy supervised from milking",
+   "israeli": [
+    "chalav Yisrael"
+   ],
+   "ashkenazi": [
+    "cholov Yisroel"
+   ]
+  },
+  {
+   "id": "pas-yisrael",
+   "kind": "spelling",
+   "he": "פת ישראל",
+   "meaning": "bread baked with Jewish involvement",
+   "israeli": [
+    "pas Yisrael"
+   ],
+   "ashkenazi": [
+    "pas Yisroel"
+   ]
+  },
+  {
+   "id": "bishul-yisrael",
+   "kind": "spelling",
+   "he": "בישול ישראל",
+   "meaning": "food cooked with Jewish involvement",
+   "israeli": [
+    "bishul Yisrael"
+   ],
+   "ashkenazi": [
+    "bishul Yisroel"
+   ]
+  },
+  {
+   "id": "berachot-tractate",
+   "kind": "spelling",
+   "he": "ברכות",
+   "meaning": "the tractate Berachot (blessings)",
+   "israeli": [
+    "Berachot"
+   ],
+   "ashkenazi": [
+    "Berachos"
+   ]
+  },
+  {
+   "id": "bava-batra",
+   "kind": "spelling",
+   "he": "בבא בתרא",
+   "meaning": "the tractate Bava Batra",
+   "israeli": [
+    "Bava Batra"
+   ],
+   "ashkenazi": [
+    "Bava Basra"
+   ]
+  },
+  {
+   "id": "ketubot-tractate",
+   "kind": "spelling",
+   "he": "כתובות",
+   "meaning": "the tractate Ketubot (not the document ketubah)",
+   "israeli": [
+    "Ketubot"
+   ],
+   "ashkenazi": [
+    "Kesubos"
+   ]
+  },
+  {
+   "id": "yevamot",
+   "kind": "spelling",
+   "he": "יבמות",
+   "meaning": "the tractate Yevamot",
+   "israeli": [
+    "Yevamot"
+   ],
+   "ashkenazi": [
+    "Yevamos"
+   ]
+  },
+  {
+   "id": "makkot",
+   "kind": "spelling",
+   "he": "מכות",
+   "meaning": "the tractate Makkot",
+   "israeli": [
+    "Makkot"
+   ],
+   "ashkenazi": [
+    "Makkos"
+   ]
+  },
+  {
+   "id": "menachot",
+   "kind": "spelling",
+   "he": "מנחות",
+   "meaning": "the tractate Menachot",
+   "israeli": [
+    "Menachot"
+   ],
+   "ashkenazi": [
+    "Menachos"
+   ]
+  },
+  {
+   "id": "shevuot-tractate",
+   "kind": "spelling",
+   "he": "שבועות",
+   "meaning": "the tractate Shevuot (oaths; not the festival)",
+   "israeli": [
+    "Shevuot"
+   ],
+   "ashkenazi": [
+    "Shevuos"
+   ]
+  },
+  {
+   "id": "horayot",
+   "kind": "spelling",
+   "he": "הוריות",
+   "meaning": "the tractate Horayot",
+   "israeli": [
+    "Horayot"
+   ],
+   "ashkenazi": [
+    "Horayos"
+   ]
+  },
+  {
+   "id": "bechorot",
+   "kind": "spelling",
+   "he": "בכורות",
+   "meaning": "the tractate Bechorot",
+   "israeli": [
+    "Bechorot"
+   ],
+   "ashkenazi": [
+    "Bechoros"
+   ]
+  },
+  {
+   "id": "keritot",
+   "kind": "spelling",
+   "he": "כריתות",
+   "meaning": "the tractate Keritot",
+   "israeli": [
+    "Keritot"
+   ],
+   "ashkenazi": [
+    "Kerisos"
+   ]
+  },
+  {
+   "id": "eduyot",
+   "kind": "spelling",
+   "he": "עדיות",
+   "meaning": "the tractate Eduyot",
+   "israeli": [
+    "Eduyot"
+   ],
+   "ashkenazi": [
+    "Eduyos"
+   ]
+  },
+  {
+   "id": "igrot-moshe",
+   "kind": "spelling",
+   "he": "אגרות משה",
+   "meaning": "Rav Moshe Feinstein's responsa",
+   "israeli": [
+    "Igrot Moshe"
+   ],
+   "ashkenazi": [
+    "Igros Moshe"
+   ]
+  },
+  {
+   "id": "mesillat-yesharim",
+   "kind": "spelling",
+   "he": "מסילת ישרים",
+   "meaning": "the Ramchal's mussar book",
+   "israeli": [
+    "Mesillat Yesharim"
+   ],
+   "ashkenazi": [
+    "Mesillas Yesharim"
+   ]
+  },
+  {
+   "id": "chovot-halevavot",
+   "kind": "spelling",
+   "he": "חובות הלבבות",
+   "meaning": "Duties of the Heart",
+   "israeli": [
+    "Chovot Halevavot"
+   ],
+   "ashkenazi": [
+    "Chovos Halevavos"
+   ]
+  },
+  {
+   "id": "kedushat-levi",
+   "kind": "spelling",
+   "he": "קדושת לוי",
+   "meaning": "the Berditchever's Torah commentary",
+   "israeli": [
+    "Kedushat Levi"
+   ],
+   "ashkenazi": [
+    "Kedushas Levi"
+   ]
+  },
+  {
+   "id": "sfat-emet",
+   "kind": "spelling",
+   "he": "שפת אמת",
+   "meaning": "the Gerrer Rebbe's Torah commentary",
+   "israeli": [
+    "Sfat Emet"
+   ],
+   "ashkenazi": [
+    "Sfas Emes"
+   ]
+  },
+  {
+   "id": "baraita",
+   "kind": "spelling",
+   "he": "ברייתא",
+   "meaning": "a tannaitic teaching outside the Mishnah",
+   "israeli": [
+    "baraita"
+   ],
+   "ashkenazi": [
+    "braisa"
+   ]
+  },
+  {
+   "id": "torah",
+   "kind": "stress",
+   "he": "תורה",
+   "meaning": "the Torah"
+  },
+  {
+   "id": "rosh-hashana",
+   "kind": "stress",
+   "he": "ראש השנה",
+   "meaning": "the Jewish New Year"
+  },
+  {
+   "id": "yom-kippur",
+   "kind": "stress",
+   "he": "יום כיפור",
+   "meaning": "the Day of Atonement"
+  },
+  {
+   "id": "pesach",
+   "kind": "stress",
+   "he": "פסח",
+   "meaning": "Passover"
+  },
+  {
+   "id": "purim",
+   "kind": "stress",
+   "he": "פורים",
+   "meaning": "the festival of lots"
+  },
+  {
+   "id": "chanuka",
+   "kind": "stress",
+   "he": "חנוכה",
+   "meaning": "the festival of lights"
+  },
+  {
+   "id": "tisha-bav",
+   "kind": "stress",
+   "he": "תשעה באב",
+   "meaning": "the fast of the Ninth of Av"
+  },
+  {
+   "id": "rosh-chodesh",
+   "kind": "stress",
+   "he": "ראש חודש",
+   "meaning": "the new month"
+  },
+  {
+   "id": "kiddush",
+   "kind": "stress",
+   "he": "קידוש",
+   "meaning": "the blessing over wine"
+  },
+  {
+   "id": "kaddish",
+   "kind": "stress",
+   "he": "קדיש",
+   "meaning": "the mourner's prayer"
+  },
+  {
+   "id": "havdalah",
+   "kind": "stress",
+   "he": "הבדלה",
+   "meaning": "the ceremony ending Shabbat"
+  },
+  {
+   "id": "megillah",
+   "kind": "stress",
+   "he": "מגילה",
+   "meaning": "a scroll, usually the Purim one"
+  },
+  {
+   "id": "gemara",
+   "kind": "stress",
+   "he": "גמרא",
+   "meaning": "the Talmud"
+  },
+  {
+   "id": "mishna",
+   "kind": "stress",
+   "he": "משנה",
+   "meaning": "the Mishnah"
+  },
+  {
+   "id": "halacha",
+   "kind": "stress",
+   "he": "הלכה",
+   "meaning": "Jewish law"
+  },
+  {
+   "id": "chumash",
+   "kind": "stress",
+   "he": "חומש",
+   "meaning": "a printed Pentateuch"
+  },
+  {
+   "id": "tehillim",
+   "kind": "stress",
+   "he": "תהילים",
+   "meaning": "Psalms"
+  },
+  {
+   "id": "siddur",
+   "kind": "stress",
+   "he": "סידור",
+   "meaning": "prayer book"
+  },
+  {
+   "id": "mincha",
+   "kind": "stress",
+   "he": "מנחה",
+   "meaning": "the afternoon prayer"
+  },
+  {
+   "id": "maariv",
+   "kind": "stress",
+   "he": "מעריב",
+   "meaning": "the evening prayer"
+  },
+  {
+   "id": "minyan",
+   "kind": "stress",
+   "he": "מניין",
+   "meaning": "prayer quorum of ten"
+  },
+  {
+   "id": "mikve",
+   "kind": "stress",
+   "he": "מקווה",
+   "meaning": "ritual bath"
+  },
+  {
+   "id": "sukka",
+   "kind": "stress",
+   "he": "סוכה",
+   "meaning": "the festival booth"
+  },
+  {
+   "id": "shofar",
+   "kind": "stress",
+   "he": "שופר",
+   "meaning": "ram's horn"
+  },
+  {
+   "id": "mitzva",
+   "kind": "stress",
+   "he": "מצווה",
+   "meaning": "a commandment, a good deed"
+  },
+  {
+   "id": "bar-mitzva",
+   "kind": "stress",
+   "he": "בר מצווה",
+   "meaning": "a boy's coming of age"
+  }
+ ]
+}

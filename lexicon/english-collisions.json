@@ -1,0 +1,5 @@
+{
+ "note": "Lexicon variants that are also English words, so a variant match on them is not a Hebrew misspelling (the training repo's build_bank.variant_map skips dictionary English words; 2026-10-15 a 'more' -> 'moreh' rewrite broke 55 prompts and 5 takes). bots and cheder were removed as variants on 2026-11-23 for the same reason. keep_lower: lexicon phrases that stay lower case even where the casing file would capitalise a word in them (build_bank.KEEP_LOWER).",
+ "words": ["hag", "ham", "mamas", "more", "ola", "bots", "cheder"],
+ "keep_lower": ["alav hashalom", "aleha hashalom", "shmurat teva", "teudat zehut", "ze ma she'yesh"]
+}

@@ -1,0 +1,26 @@
+{
+ "note": "Rules skipped for a row by its task tag (ctx task: --task, the JSONL --task-field, or the JSON file stem with --task auto) or by a marker in its kind or source. Mirrors the training repo's scripts/conventions.py EXEMPT_TASKS and scripts/patch_ground_truth.py NOT_TEXT_TASKS, NAME_TASKS and the october-7 rule (checked 2026-11-28). Character rules (CHR-*) are never skipped: the tokenizer cannot write the character whatever the task.",
+ "task_groups": {
+  "quoted_or_worded": ["tanach", "biblical-verses", "talmud", "rabbis", "rabbinic-works", "halacha", "judaica", "idioms", "hard-asr",
+                       "latin-phrases", "irish-english", "currency", "phone-numbers", "numerics", "nato-alphabet", "singing", "atc",
+                       "measurements", "spelled-out", "ip-addresses", "filenames", "web-addresses", "email-addresses", "symbols",
+                       "spoken-punctuation"],
+  "not_text": ["spoken-punctuation", "spelled-out", "web-addresses", "filenames", "email-addresses", "name-cipher"],
+  "names_and_sources": ["israeli-names", "israeli-streets", "israeli-places", "israeli-businesses", "hebrew-spelling", "rabbis",
+                        "rabbinic-works", "name-cipher", "tanach", "talmud", "halacha", "judaica", "biblical-verses", "yiddish-more"],
+  "verified_texts": ["october-7"],
+  "translated_texts": ["rabbinic-works", "talmud", "tanach", "halacha", "judaica"]
+ },
+ "skip": [
+  {"tasks": ["@quoted_or_worded"], "kind_or_source_contains": ["harvard", "sefaria"],
+   "rules": ["NUM-001", "NUM-002", "NUM-003", "NUM-007", "NUM-008", "TIME-002", "TIME-003", "DATE-002"],
+   "why": "quoted or deliberately worded text: numbers and times stay as written (AM/PM and units still apply)"},
+  {"tasks": ["currency"], "rules": ["CUR-*"], "why": "the currency task's targets are its own subject"},
+  {"tasks": ["@not_text"], "rules": ["NUM-*", "UNIT-*", "CUR-*", "TIME-*", "DATE-*", "LEX-*", "STY-*"], "why": "the target is a symbol, address or letters, not prose"},
+  {"tasks": ["@names_and_sources"], "rules": ["LEX-002", "LEX-003", "LEX-005", "LEX-006", "STY-001"],
+   "why": "spellings checked against a record (people, streets) or the point of the task; LEX-001 applies only name_task_decisions"},
+  {"tasks": ["@verified_texts"], "rules": ["NUM-*", "UNIT-*", "CUR-*", "TIME-*", "DATE-*", "LEX-*", "STY-*"], "why": "October 7 memorial texts are verified line by line and never touched"},
+  {"tasks": ["@translated_texts"], "rules": ["STY-001"], "why": "translated source texts are verbatim (Sefaria's 'his destined mate')"}
+ ],
+ "name_task_decisions": ["NVIDIA", "yom tov", "rosh yeshiva"]
+}

@@ -1,0 +1,33 @@
+{
+ "category": "units",
+ "intro": "Units after digits are abbreviated with a space, like 16 GB and 40%: 150 km, 40 kg, 6.5 mm, 180 cm, 120 ml (Daniel, 2026-11-09). This replaced the 2026-10-31 call that everyday units are words (kilometres, grams); units the 2026-11-09 list does not name (grams, ounces, hertz said in words) are open decision OD-06. Temperatures are 27C (Daniel, 2026-11-01); v2 has no degree sign.",
+ "source_default": "ASR-Training docs/dataset.md, 'Conventions settled for the clean baseline' (2026-11-09); scripts/conventions.py fix_units",
+ "rules": [
+  {"id": "UNIT-001", "title": "Unit words after digits are abbreviated", "autofix": true, "severity": "medium",
+   "rule": "After digits: kilometres/kilometers -> km, kilograms/kilos -> kg, centimetres -> cm, millimetres -> mm, millilitres -> ml, milligrams -> mg, gigabytes -> GB, megabytes -> MB, terabytes -> TB. 'N pounds' (weight) is not touched.",
+   "correct": ["It is 5 km away.", "I bought two kilos of apples."],
+   "incorrect": [{"text": "It is 5 kilometers away.", "fixed": "It is 5 km away."}, {"text": "The bag is 23 kilos.", "fixed": "The bag is 23 kg."}],
+   "source": "docs/dataset.md, 'Conventions settled for the clean baseline' (2026-11-09)"},
+  {"id": "UNIT-002", "title": "A space between the number and the unit", "autofix": true, "severity": "medium",
+   "rule": "16GB -> 16 GB, 5km -> 5 km, 64KB -> 64 KB. Model sizes (3B) are the exception: NUM-006.",
+   "correct": ["My laptop has 16 GB of RAM.", "Use 64 KB blocks."],
+   "incorrect": [{"text": "My laptop has 16GB of RAM.", "fixed": "My laptop has 16 GB of RAM."}, {"text": "Use 64KB blocks.", "fixed": "Use 64 KB blocks."}],
+   "source": "docs/dataset.md, 'Contradiction check', units row (16GB vs 16 GB, 2026-10-20); conventions.py fix_units"},
+  {"id": "UNIT-003", "title": "Speed as km/h", "autofix": true, "severity": "low",
+   "rule": "'N km per hour' and 'N kilometres per hour' become N km/h.",
+   "correct": ["At 60 km/h."],
+   "incorrect": [{"text": "At 60 kilometres per hour.", "fixed": "At 60 km/h."}],
+   "source": "conventions.py fix_units (2026-11-09) and patch_ground_truth.py CASES; note the 2026-10-31 units call wrote 'kilometres per hour' (OD-06)"},
+  {"id": "UNIT-004", "title": "Temperatures as 27C", "autofix": true, "severity": "medium",
+   "rule": "Digits plus a capital C or F, no space and no degree sign: 27C, -4C, 95F, read as 'twenty-seven degrees'. '27 degrees Celsius', '27°C' and '27 C' become 27C.",
+   "correct": ["It was 27C in Jerusalem.", "A fever of 38.5C."],
+   "incorrect": [{"text": "It was 27 degrees Celsius in Jerusalem.", "fixed": "It was 27C in Jerusalem."},
+                 {"text": "It was 27°C in Jerusalem.", "fixed": "It was 27C in Jerusalem."}],
+   "source": "docs/open-questions.md #37 and docs/dataset.md numerics row (temperatures settled by Daniel 2026-11-01: 27C over 27 degrees)"},
+  {"id": "UNIT-005", "title": "Bare 'N degrees'", "autofix": false, "severity": "low",
+   "rule": "'27 degrees' with no scale is flagged: a temperature should be 27C (UNIT-004), an angle stays 'degrees'. docs/stories.md still lists '27 degrees' as a formatting target (OD-07).",
+   "correct": ["Turn it 90 degrees of rotation.", "It was 27C."],
+   "incorrect": [{"text": "It was 27 degrees outside."}],
+   "source": "UNIT-004 (2026-11-01) against docs/stories.md 'Chapter spec' ('units (27 degrees)')"}
+ ]
+}

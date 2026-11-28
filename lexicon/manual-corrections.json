@@ -1,0 +1,110 @@
+{
+ "note": "Daniel's hand corrections. apply_everywhere=true: fix any text (LEX-004). false: the audio decides; flag only (LEX-005), because a take that said the old form keeps it. Casing corrections are also in decisions.json.",
+ "corrections": [
+  {
+   "date": "2026-11-07",
+   "wrong": [
+    "naxon"
+   ],
+   "right": "nachon",
+   "meaning": "Hebrew for right or correct (נכון), as agreement or a tag",
+   "apply_everywhere": true
+  },
+  {
+   "date": "2026-11-12",
+   "wrong": [
+    "Wadi Joz"
+   ],
+   "right": "Wadi al-Joz",
+   "meaning": "Arab neighbourhood of East Jerusalem just north of the Old City walls (וואדי אל-ג'וז)",
+   "apply_everywhere": false
+  },
+  {
+   "date": "2026-11-12",
+   "wrong": [
+    "teva'oni",
+    "tiv'oni"
+   ],
+   "right": "tevoni",
+   "meaning": "vegan (טבעוני)",
+   "apply_everywhere": true
+  },
+  {
+   "date": "2026-11-12",
+   "wrong": [
+    "Derech Hevron",
+    "Hebron Derekh",
+    "Derekh Hevron",
+    "Derech Hebron"
+   ],
+   "right": "Derekh Hebron",
+   "meaning": "Hebron Road, the main road south from central Jerusalem (דרך חברון)",
+   "apply_everywhere": false
+  },
+  {
+   "date": "2026-11-23",
+   "wrong": [
+    "ze ma yesh"
+   ],
+   "right": "ze ma she'yesh",
+   "meaning": "that's what there is (זה מה שיש)",
+   "apply_everywhere": false
+  },
+  {
+   "date": "2026-11-23",
+   "wrong": [
+    "Nvidia",
+    "nvidia"
+   ],
+   "right": "NVIDIA",
+   "meaning": "the company, always in capitals",
+   "apply_everywhere": false
+  },
+  {
+   "date": "2026-11-23",
+   "wrong": [
+    "Yom Tov"
+   ],
+   "right": "yom tov",
+   "meaning": "festival; a person's name keeps capitals",
+   "apply_everywhere": false
+  },
+  {
+   "date": "2026-11-23",
+   "wrong": [
+    "Rosh yeshiva",
+    "Rosh Yeshiva"
+   ],
+   "right": "rosh yeshiva",
+   "meaning": "head of a yeshiva",
+   "apply_everywhere": false
+  },
+  {
+   "date": "2026-11-24",
+   "wrong": [
+    "pikuadon"
+   ],
+   "right": "pikadon",
+   "meaning": "deposit (פיקדון)",
+   "apply_everywhere": true
+  },
+  {
+   "date": "2026-11-25",
+   "wrong": [
+    "sitrep"
+   ],
+   "right": "SITREP",
+   "meaning": "situation report, said as one word",
+   "apply_everywhere": false
+  },
+  {
+   "date": "2026-11-26",
+   "wrong": [
+    "sitrep / sitreps"
+   ],
+   "right": "SITREP / SITREPs",
+   "meaning": "situation report(s), a short status briefing",
+   "apply_everywhere": false
+  }
+ ]
+}

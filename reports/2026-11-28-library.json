@@ -1,0 +1,1408 @@
+{
+ "generated": "2026-11-28",
+ "gtnorm_version": "0.1.0",
+ "source": {
+  "repo": "ASR-Training (private)",
+  "commit": "8de010ec",
+  "read_only": true,
+  "library_glob": "data/stories/*/ch*.md",
+  "prompts_glob": "recorder/data/task-prompts/*.json"
+ },
+ "texts": {
+  "library": 16392,
+  "task_prompts": 163424
+ },
+ "texts_with_violations": {
+  "library": 2887,
+  "task_prompts": 2821
+ },
+ "counts_per_rule": {
+  "library": {
+   "CHR-005": 2702,
+   "DATE-002": 1336,
+   "NUM-003": 500,
+   "LEX-001": 239,
+   "UNIT-001": 210,
+   "LEX-003": 76,
+   "TIME-001": 67,
+   "NUM-002": 62,
+   "NUM-009": 60,
+   "UNIT-005": 48,
+   "NUM-001": 43,
+   "CUR-001": 32,
+   "LEX-006": 29,
+   "LEX-002": 28,
+   "UNIT-002": 21,
+   "UNIT-004": 20,
+   "CUR-003": 17,
+   "TIME-002": 17,
+   "CUR-004": 14,
+   "TIME-003": 11,
+   "CHR-008": 11,
+   "UNIT-003": 10,
+   "STY-005": 7,
+   "NUM-008": 6,
+   "STY-002": 4,
+   "CUR-006": 4,
+   "STY-003": 3,
+   "CHR-013": 2,
+   "CUR-007": 1,
+   "STY-004": 1,
+   "STY-006": 1
+  },
+  "task_prompts": {
+   "NUM-001": 615,
+   "TIME-001": 381,
+   "NUM-003": 253,
+   "CHR-001": 247,
+   "NUM-008": 240,
+   "LEX-003": 210,
+   "LEX-001": 133,
+   "CHR-010": 97,
+   "CHR-003": 97,
+   "NUM-002": 76,
+   "LEX-002": 70,
+   "UNIT-005": 67,
+   "DATE-002": 67,
+   "CHR-002": 55,
+   "TIME-003": 45,
+   "CHR-006": 42,
+   "UNIT-001": 40,
+   "STY-003": 36,
+   "CHR-005": 36,
+   "LEX-006": 34,
+   "CHR-012": 32,
+   "STY-002": 23,
+   "CUR-003": 19,
+   "NUM-007": 11,
+   "TIME-002": 11,
+   "CHR-007": 10,
+   "CHR-004": 9,
+   "UNIT-004": 9,
+   "NUM-009": 8,
+   "CUR-007": 7,
+   "CHR-008": 7,
+   "CUR-002": 7,
+   "CUR-004": 5,
+   "UNIT-003": 5,
+   "NUM-004": 3,
+   "STY-005": 3,
+   "UNIT-002": 2,
+   "CHR-013": 2,
+   "DATE-001": 2,
+   "STY-004": 1,
+   "CHR-009": 1
+  }
+ },
+ "autofix_vs_flag": {
+  "library": {
+   "autofix": 3958,
+   "flag": 1624
+  },
+  "task_prompts": {
+   "autofix": 2059,
+   "flag": 959
+  }
+ },
+ "library_by_series": {
+  "a-history-of-israel": {
+   "UNIT-001": 1,
+   "NUM-003": 1
+  },
+  "after-pretraining": {
+   "CHR-005": 22,
+   "NUM-003": 1
+  },
+  "agentic-ai": {
+   "CHR-005": 8,
+   "LEX-001": 2,
+   "NUM-003": 1
+  },
+  "agentic-payments": {
+   "CHR-005": 74,
+   "DATE-002": 35,
+   "CUR-007": 1
+  },
+  "ai-analysts": {
+   "NUM-003": 25,
+   "CHR-005": 22,
+   "LEX-001": 2,
+   "CUR-003": 1,
+   "DATE-002": 1
+  },
+  "ai-mental-health": {
+   "CHR-005": 92,
+   "DATE-002": 9,
+   "TIME-001": 2,
+   "CUR-004": 1,
+   "STY-002": 1,
+   "TIME-002": 1,
+   "NUM-008": 1
+  },
+  "asr-patterns": {
+   "CHR-005": 16,
+   "UNIT-002": 3,
+   "NUM-003": 1,
+   "LEX-001": 1
+  },
+  "behind-the-mirror": {
+   "DATE-002": 3,
+   "CHR-005": 2,
+   "NUM-003": 1
+  },
+  "ben-gurion-the-man": {
+   "CHR-005": 72,
+   "DATE-002": 33,
+   "LEX-006": 7,
+   "NUM-002": 3,
+   "NUM-003": 3,
+   "TIME-002": 2,
+   "LEX-001": 1,
+   "LEX-002": 1
+  },
+  "biblical-daily-life": {
+   "CHR-005": 28,
+   "UNIT-001": 2,
+   "NUM-003": 1,
+   "LEX-001": 1,
+   "LEX-002": 1
+  },
+  "context-is-a-constraint": {
+   "CHR-005": 6,
+   "UNIT-001": 5,
+   "NUM-009": 4,
+   "LEX-001": 1,
+   "NUM-008": 1,
+   "UNIT-002": 1
+  },
+  "covid": {
+   "DATE-002": 102,
+   "CHR-005": 36,
+   "UNIT-004": 2,
+   "LEX-002": 2,
+   "CUR-004": 1,
+   "NUM-003": 1,
+   "UNIT-005": 1
+  },
+  "databases": {
+   "CHR-005": 86,
+   "DATE-002": 12,
+   "NUM-003": 2,
+   "CUR-004": 1,
+   "UNIT-001": 1
+  },
+  "decapitation-and-dispersal": {
+   "DATE-002": 410,
+   "CHR-005": 186,
+   "NUM-003": 37,
+   "UNIT-001": 6,
+   "NUM-002": 5,
+   "TIME-001": 3,
+   "LEX-001": 1,
+   "CHR-013": 1
+  },
+  "eyes-in-orbit": {
+   "DATE-002": 46,
+   "CHR-005": 30,
+   "UNIT-001": 28,
+   "UNIT-005": 5,
+   "NUM-003": 3,
+   "TIME-001": 2,
+   "CUR-003": 1
+  },
+  "ezra": {
+   "CHR-005": 8,
+   "STY-004": 1
+  },
+  "first-aid-israel": {
+   "CHR-005": 24,
+   "LEX-003": 22,
+   "NUM-003": 13,
+   "UNIT-005": 9,
+   "LEX-001": 4,
+   "TIME-001": 2,
+   "STY-002": 1,
+   "NUM-001": 1,
+   "LEX-002": 1,
+   "UNIT-001": 1
+  },
+  "herzl": {
+   "CHR-005": 56,
+   "DATE-002": 37,
+   "CUR-004": 4,
+   "CUR-003": 1,
+   "NUM-002": 1,
+   "NUM-003": 1,
+   "TIME-002": 1
+  },
+  "hf-agents-course": {
+   "CHR-005": 54,
+   "NUM-001": 6,
+   "UNIT-004": 2,
+   "UNIT-005": 2,
+   "LEX-001": 2
+  },
+  "hf-audio-course": {
+   "CHR-005": 40,
+   "NUM-001": 6,
+   "LEX-001": 2
+  },
+  "hf-mcp-course": {
+   "LEX-001": 2
+  },
+  "history-of-asr": {
+   "CHR-005": 40,
+   "NUM-003": 10,
+   "DATE-002": 2,
+   "LEX-001": 1,
+   "UNIT-001": 1
+  },
+  "history-of-dictation": {
+   "CHR-005": 42,
+   "DATE-002": 18,
+   "UNIT-001": 4,
+   "TIME-002": 1,
+   "NUM-009": 1
+  },
+  "history-of-mcp": {
+   "CHR-005": 34,
+   "DATE-002": 12,
+   "LEX-001": 1
+  },
+  "how-machines-hear": {
+   "CHR-005": 164,
+   "NUM-003": 87,
+   "NUM-002": 15,
+   "LEX-001": 6,
+   "STY-005": 3,
+   "NUM-001": 1
+  },
+  "inside-the-perimeter": {
+   "DATE-002": 12,
+   "CHR-005": 6,
+   "TIME-002": 2,
+   "UNIT-001": 1,
+   "CUR-004": 1
+  },
+  "israels-borders": {
+   "CHR-005": 36,
+   "DATE-002": 35,
+   "UNIT-001": 19,
+   "LEX-006": 7,
+   "NUM-003": 2,
+   "CUR-001": 1
+  },
+  "jerusalem-between-empires": {
+   "DATE-002": 129,
+   "CHR-005": 62,
+   "NUM-003": 9,
+   "NUM-002": 7,
+   "LEX-006": 7,
+   "TIME-003": 5,
+   "LEX-002": 2,
+   "CUR-006": 2,
+   "TIME-002": 2,
+   "UNIT-001": 2,
+   "CUR-004": 1,
+   "CUR-001": 1
+  },
+  "learning-from-examples": {
+   "CHR-005": 86,
+   "UNIT-001": 31,
+   "NUM-003": 25,
+   "NUM-002": 17,
+   "UNIT-005": 6,
+   "DATE-002": 2,
+   "NUM-001": 2,
+   "UNIT-004": 1,
+   "LEX-001": 1
+  },
+  "mains-hum": {
+   "CHR-005": 142,
+   "TIME-003": 1
+  },
+  "making-aliyah": {
+   "LEX-003": 53,
+   "DATE-002": 26,
+   "CUR-001": 25,
+   "LEX-001": 19,
+   "CHR-005": 18,
+   "LEX-002": 10,
+   "NUM-002": 8,
+   "NUM-001": 6,
+   "TIME-001": 5,
+   "NUM-003": 4,
+   "LEX-006": 4,
+   "UNIT-001": 3,
+   "CUR-004": 2,
+   "TIME-002": 2,
+   "STY-006": 1
+  },
+  "mwp-artificial-intelligence": {
+   "LEX-001": 169,
+   "NUM-003": 112,
+   "CHR-005": 60,
+   "UNIT-002": 13,
+   "UNIT-001": 12,
+   "CHR-008": 11,
+   "CUR-003": 5,
+   "STY-005": 3,
+   "UNIT-004": 1,
+   "STY-002": 1,
+   "DATE-002": 1,
+   "STY-003": 1
+  },
+  "mwp-history-and-culture": {
+   "UNIT-001": 6,
+   "CHR-005": 4,
+   "NUM-003": 2,
+   "DATE-002": 1,
+   "UNIT-003": 1,
+   "CUR-004": 1
+  },
+  "narrator-peripherals": {
+   "CHR-005": 60,
+   "NUM-003": 6,
+   "UNIT-005": 3,
+   "CUR-003": 1,
+   "UNIT-002": 1,
+   "UNIT-001": 1,
+   "NUM-001": 1
+  },
+  "personality-disorders": {
+   "NUM-003": 30,
+   "CHR-005": 24,
+   "DATE-002": 4
+  },
+  "polar-stations": {
+   "DATE-002": 52,
+   "UNIT-001": 12,
+   "UNIT-004": 11,
+   "NUM-003": 5,
+   "CHR-005": 2,
+   "UNIT-005": 1
+  },
+  "rare-words-essays": {
+   "CHR-005": 104,
+   "DATE-002": 6,
+   "NUM-003": 3,
+   "TIME-003": 2,
+   "TIME-002": 1
+  },
+  "remote-places": {
+   "UNIT-001": 33,
+   "DATE-002": 29,
+   "UNIT-005": 12,
+   "NUM-003": 11,
+   "CHR-005": 10,
+   "UNIT-003": 2,
+   "CUR-003": 2,
+   "TIME-003": 1,
+   "TIME-002": 1,
+   "UNIT-004": 1,
+   "STY-002": 1,
+   "TIME-001": 1,
+   "CUR-004": 1
+  },
+  "roaring-lion": {
+   "DATE-002": 76,
+   "CHR-005": 32,
+   "NUM-003": 4,
+   "UNIT-001": 3,
+   "TIME-003": 1,
+   "LEX-001": 1,
+   "LEX-003": 1,
+   "LEX-002": 1
+  },
+  "room-tone": {
+   "CHR-005": 10,
+   "UNIT-001": 7,
+   "UNIT-005": 5,
+   "NUM-001": 4,
+   "NUM-003": 3,
+   "NUM-008": 1,
+   "STY-005": 1
+  },
+  "second-temple-daily-life": {
+   "CHR-005": 32,
+   "LEX-001": 7,
+   "LEX-002": 5,
+   "UNIT-001": 4,
+   "LEX-006": 2,
+   "DATE-002": 2
+  },
+  "signal-to-noise": {
+   "CHR-005": 32
+  },
+  "sloths": {
+   "CHR-005": 10,
+   "NUM-003": 6,
+   "UNIT-001": 5,
+   "UNIT-005": 1,
+   "UNIT-003": 1
+  },
+  "smol-training-playbook": {
+   "CHR-005": 188,
+   "NUM-009": 52,
+   "NUM-001": 10,
+   "LEX-001": 5,
+   "TIME-001": 2,
+   "STY-003": 2,
+   "CHR-013": 1,
+   "NUM-008": 1,
+   "TIME-002": 1,
+   "UNIT-002": 1
+  },
+  "speechllm-playbook": {
+   "NUM-003": 4,
+   "NUM-001": 4,
+   "UNIT-001": 2
+  },
+  "the-flat-on-hanevi-im-street": {
+   "CHR-005": 230,
+   "UNIT-005": 3,
+   "LEX-002": 3,
+   "LEX-001": 2
+  },
+  "the-invisible-front": {
+   "DATE-002": 35,
+   "CHR-005": 16,
+   "UNIT-001": 6,
+   "NUM-003": 2,
+   "CUR-004": 1,
+   "UNIT-003": 1
+  },
+  "the-labs": {
+   "LEX-001": 6,
+   "CHR-005": 6,
+   "UNIT-002": 2,
+   "DATE-002": 2,
+   "NUM-009": 1,
+   "NUM-001": 1
+  },
+  "the-late-mr-gamliel": {
+   "CHR-005": 138,
+   "LEX-001": 2,
+   "LEX-002": 2
+  },
+  "the-long-game": {
+   "DATE-002": 39,
+   "CHR-005": 14,
+   "UNIT-001": 2,
+   "TIME-002": 2,
+   "CUR-001": 1,
+   "TIME-003": 1
+  },
+  "the-mighty-one": {
+   "DATE-002": 17,
+   "UNIT-004": 1
+  },
+  "the-office": {
+   "DATE-002": 65,
+   "CHR-005": 36,
+   "LEX-006": 2,
+   "CUR-001": 1,
+   "UNIT-001": 1,
+   "NUM-002": 1
+  },
+  "the-open-source": {
+   "CHR-005": 36,
+   "DATE-002": 21,
+   "NUM-003": 6,
+   "UNIT-001": 2
+  },
+  "the-quiet-city": {
+   "NUM-003": 55,
+   "TIME-001": 42,
+   "DATE-002": 9,
+   "CHR-005": 6,
+   "CUR-003": 6,
+   "NUM-002": 5,
+   "UNIT-003": 5,
+   "CUR-001": 3,
+   "CUR-006": 2,
+   "UNIT-001": 2,
+   "TIME-002": 1
+  },
+  "the-shell-company": {
+   "DATE-002": 24,
+   "CHR-005": 4
+  },
+  "tradecraft": {
+   "CHR-005": 16,
+   "DATE-002": 3,
+   "NUM-003": 2
+  },
+  "ultra-scale-playbook": {
+   "CHR-005": 4,
+   "NUM-008": 2,
+   "NUM-009": 2
+  },
+  "worst-of-everything": {
+   "DATE-002": 26,
+   "CHR-005": 26,
+   "NUM-003": 21,
+   "TIME-001": 8,
+   "NUM-001": 1,
+   "UNIT-004": 1
+  },
+  "writing-a-good-sitrep": {
+   "CHR-005": 110,
+   "UNIT-001": 7
+  }
+ },
+ "top_violations": [
+  {
+   "rule": "CHR-005",
+   "title": "No double quotes in text",
+   "text": "\"",
+   "suggestion": "",
+   "count": 2734,
+   "examples": [
+    "data/stories/after-pretraining/ch01.md:11 | The pre-training objective is narrow and worth stating exactly. An autoregressive model such as GPT is trained to guess how a sequence continues: whether \"I lik",
+    "data/stories/after-pretraining/ch01.md:11 | The pre-training objective is narrow and worth stating exactly. An autoregressive model such as GPT is trained to guess how a sequence continues: whether \"I lik",
+    "data/stories/after-pretraining/ch01.md:11 | The pre-training objective is narrow and worth stating exactly. An autoregressive model such as GPT is trained to guess how a sequence continues: whether \"I lik"
+   ]
+  },
+  {
+   "rule": "CHR-001",
+   "title": "No semicolons",
+   "text": "; ",
+   "suggestion": ", ",
+   "count": 247,
+   "examples": [
+    "recorder/data/task-prompts/agentic-ai.json:25",
+    "recorder/data/task-prompts/agentic-ai.json:290",
+    "recorder/data/task-prompts/agentic-ai.json:398"
+   ]
+  },
+  {
+   "rule": "NUM-001",
+   "title": "Zero to nine in ordinary counts are words",
+   "text": "3",
+   "suggestion": "three",
+   "count": 201,
+   "examples": [
+    "data/stories/hf-agents-course/ch05.md:18 | There are several common types of thought. Planning is a thought like: \"I need to break this task into 3 steps: gather data, analyze trends, generate a report.\"",
+    "data/stories/hf-agents-course/ch09.md:25 | LlamaIndex supports 3 main types of reasoning agents. Function calling agents work with AI models that can call specific functions. ReAct agents can work with a",
+    "data/stories/hf-agents-course/ch11.md:16 | We build the guestbook tool in 3 steps. First, we load and prepare the dataset, transforming the raw guest data into a format that's optimized for retrieval, a "
+   ]
+  },
+  {
+   "rule": "NUM-001",
+   "title": "Zero to nine in ordinary counts are words",
+   "text": "2",
+   "suggestion": "two",
+   "count": 201,
+   "examples": [
+    "data/stories/hf-audio-course/ch09.md:11 | This gives 2 errors in total. To get our error rate, we divide the number of errors by the total number of words in our reference, which for this example is 6. ",
+    "data/stories/hf-audio-course/ch09.md:14 | Let's take an example where we predict 10 words and the target only has 2 words. If all of our predictions were wrong, that's 10 errors, we'd have a WER of 10 d",
+    "data/stories/room-tone/ch01.md:49 | Phantom power is also limited in current. The original specification allowed a maximum of 2 milliamps, and many cheap or portable supplies cannot give more than"
+   ]
+  },
+  {
+   "rule": "CHR-003",
+   "title": "No spaced hyphen used as a dash",
+   "text": " -- ",
+   "suggestion": ", ",
+   "count": 91,
+   "examples": [
+    "recorder/data/task-prompts/break-sentences.json:0",
+    "recorder/data/task-prompts/break-sentences.json:1",
+    "recorder/data/task-prompts/break-sentences.json:2"
+   ]
+  },
+  {
+   "rule": "NUM-001",
+   "title": "Zero to nine in ordinary counts are words",
+   "text": "5",
+   "suggestion": "five",
+   "count": 89,
+   "examples": [
+    "data/stories/hf-audio-course/ch07.md:28 | So far, we've focused on transcribing short audio samples of less than 30 seconds. One of the appeals of Whisper is its ability to work on long audio samples. T",
+    "data/stories/room-tone/ch10.md:26 | The company adds that length is not the point. It says it has seen people use only 30 seconds and get excellent results, while others used 10 minutes and did wo",
+    "data/stories/speechllm-playbook/ch05.md:12 | The split exists so that the expensive backbone runs only once per frame while the cheap decoder fills in the detail, keeping latency low enough for real-time u"
+   ]
+  },
+  {
+   "rule": "LEX-001",
+   "title": "Decided forms",
+   "text": "fine tuning",
+   "suggestion": "fine-tuning",
+   "count": 85,
+   "examples": [
+    "data/stories/mwp-artificial-intelligence/ch00002.md:28 | The development phase and the deployment phase need different tools, and mixing them up is the most common mistake. For fine tuning, PyTorch on ROCm is the righ",
+    "data/stories/mwp-artificial-intelligence/ch00002.md:47 | For a solo user, the fine tuned small model is the clear strategic winner. The remaining question is how a few hours of data, a tiny fraction of the original tr",
+    "data/stories/mwp-artificial-intelligence/ch00003.md:9 | A fine tuning run can take months of work. You collect the data, clean it, train the model, and at the end one large file appears, usually named model.safetenso"
+   ]
+  },
+  {
+   "rule": "NUM-002",
+   "title": "10 and above in digits",
+   "text": "ten",
+   "suggestion": "10",
+   "count": 74,
+   "examples": [
+    "data/stories/ben-gurion-the-man/ch04.md:73 | The Alexandroni Brigade under Dan Even surrounded Kfar Vitkin, and three corvettes took station offshore. Even's written ultimatum to Begin ended: \"You have ten",
+    "data/stories/decapitation-and-dispersal/ch08.md:56 | Hours later Israel launched Operation Eternal Darkness. It said this was the most powerful attack of the campaign, with over 100 targets hit in ten minutes. Loc",
+    "data/stories/how-machines-hear/ch03.md:27 | A made-up case shows the size of the problem. Say the signal is halved at every step. After ten steps it has been multiplied by 0.5 ten times, which leaves one "
+   ]
+  },
+  {
+   "rule": "NUM-001",
+   "title": "Zero to nine in ordinary counts are words",
+   "text": "4",
+   "suggestion": "four",
+   "count": 73,
+   "examples": [
+    "data/stories/first-aid-israel/ch02.md:73 | By the programme's own tracking, the public had activated the stands more than 80 times, bystanders correctly identified cardiac arrest in 43 of those cases, 10",
+    "data/stories/hf-agents-course/ch09.md:22 | One evaluates relevancy, checking whether the answer is relevant to the question. And one evaluates correctness, checking whether the answer is correct. Definin",
+    "data/stories/hf-audio-course/ch12.md:25 | As codebooks are integer vectors, they can be learned by transformer models, which are very efficient in this task. This is what Bark was specifically trained t"
+   ]
+  },
+  {
+   "rule": "NUM-003",
+   "title": "Percentages as N%",
+   "text": "3 percent",
+   "suggestion": "3%",
+   "count": 50,
+   "examples": [
+    "recorder/data/task-prompts/stats-dataviz.json:4750",
+    "recorder/data/task-prompts/trading-markets.json:22",
+    "recorder/data/task-prompts/trading-markets.json:25"
+   ]
+  },
+  {
+   "rule": "CHR-002",
+   "title": "No em or en dashes",
+   "text": "—",
+   "suggestion": ", ",
+   "count": 49,
+   "examples": [
+    "recorder/data/task-prompts/asr-technical.json:4970",
+    "recorder/data/task-prompts/tanach.json:19",
+    "recorder/data/task-prompts/tanach.json:19"
+   ]
+  },
+  {
+   "rule": "NUM-003",
+   "title": "Percentages as N%",
+   "text": "2 percent",
+   "suggestion": "2%",
+   "count": 47,
+   "examples": [
+    "data/stories/mwp-artificial-intelligence/ch00002.md:22 | First is compatibility, which means simply getting the library to see and use the hardware correctly. Second is optimisation, and this is where the most frustra",
+    "data/stories/personality-disorders/ch07.md:97 | The persistence of these attachment bonds leads to confusion of pain and love. That confusion is the inheritance of the child described here and the trap of the",
+    "recorder/data/task-prompts/network-servers.json:2564"
+   ]
+  },
+  {
+   "rule": "CHR-010",
+   "title": "No accented letters",
+   "text": "á",
+   "suggestion": "a",
+   "count": 47,
+   "examples": [
+    "recorder/data/task-prompts/irish-english.json:66",
+    "recorder/data/task-prompts/irish-english.json:67",
+    "recorder/data/task-prompts/irish-english.json:71"
+   ]
+  },
+  {
+   "rule": "STY-003",
+   "title": "A sentence ends with . ? or !",
+   "text": "",
+   "suggestion": null,
+   "count": 39,
+   "examples": [
+    "data/stories/mwp-artificial-intelligence/ch00049.md:23 | The tools at the centre of this are ordinary production tools as well as weapons. The same systems that generate content are the systems people try to exploit, ",
+    "data/stories/smol-training-playbook/ch02.md:13 | Let's have a quick look at each. There's plenty of research one can do in the LLM space. What LLM research projects have in common is that you normally start wi",
+    "data/stories/smol-training-playbook/ch03.md:14 | Multilingual model means large tokenizer vocab. Super long context means hybrid architecture. Besides decisions driven by the use case, there are also some choi"
+   ]
+  },
+  {
+   "rule": "LEX-001",
+   "title": "Decided forms",
+   "text": "Nvidia",
+   "suggestion": "NVIDIA",
+   "count": 37,
+   "examples": [
+    "data/stories/ai-analysts/ch03.md:17 | Its flagship model forecasts demand for AI accelerators and high-bandwidth memory across Nvidia, AMD, Google, AWS, Meta, Microsoft, Intel and every major Chines",
+    "data/stories/ai-analysts/ch03.md:37 | The report is a long read through research breakthroughs, funding rounds, hardware and policy, released free each autumn. What makes the State of AI Report unus",
+    "data/stories/history-of-mcp/ch08.md:34 | OpenAI contributed Open Responses, an open specification for interoperable model interfaces, already backed by AWS Bedrock, Databricks, Ollama, Nvidia and vLLM."
+   ]
+  },
+  {
+   "rule": "DATE-002",
+   "title": "Month before day",
+   "text": "28 February",
+   "suggestion": "February 28",
+   "count": 36,
+   "examples": [
+    "data/stories/covid/ch02.md:19 | Iran took a different path to the same place. It reported its first confirmed cases in Qom on 19 February 2020 and cancelled Friday prayers, concerts and univer",
+    "data/stories/decapitation-and-dispersal/ch02.md:69 | Then came a smaller and stranger attack. Israeli operators compromised BadeSaba Calendar, an Iranian prayer app with more than five million downloads. It was ha",
+    "data/stories/decapitation-and-dispersal/ch02.md:95 | So on the eve of 28 February, the picture was assembled and the clock was set. Israel and America knew a great deal about where the men at the top would be. The"
+   ]
+  },
+  {
+   "rule": "LEX-001",
+   "title": "Decided forms",
+   "text": "fine tune",
+   "suggestion": "fine-tune",
+   "count": 36,
+   "examples": [
+    "data/stories/mwp-artificial-intelligence/ch00002.md:43 | This leads to the core strategic decision. Why fine tune a smaller model such as small or tiny for local use, rather than pouring the same data into a huge larg",
+    "data/stories/mwp-artificial-intelligence/ch00002.md:55 | It learns when to apply the patch. Punctuation is super personal. You can try to fine tune it to use dashes the way you do or your specific comma frequency. You",
+    "data/stories/mwp-artificial-intelligence/ch00002.md:56 | So you risk confusing the model. You risk compromising the core transcription task by trying to make it a master of your personal writing style too. There is a "
+   ]
+  },
+  {
+   "rule": "DATE-002",
+   "title": "Month before day",
+   "text": "1 March",
+   "suggestion": "March 1",
+   "count": 35,
+   "examples": [
+    "data/stories/covid/ch05.md:47 | Ghana received the first shipment on 24 February, 600,000 doses of the Oxford-AstraZeneca vaccine landing in Accra, and within a week drones were flying them to",
+    "data/stories/decapitation-and-dispersal/ch03.md:45 | Shortly before midnight in Iran on 28 February, an unnamed Israeli official said that Khamenei had been killed in the airstrikes and that his body had been iden",
+    "data/stories/decapitation-and-dispersal/ch03.md:51 | Also confirmed killed were Salah Asadi, head of intelligence for Iran's emergency command, and a senior official from Khamenei's military office. On 1 March sta"
+   ]
+  },
+  {
+   "rule": "NUM-001",
+   "title": "Zero to nine in ordinary counts are words",
+   "text": "6",
+   "suggestion": "six",
+   "count": 33,
+   "examples": [
+    "data/stories/making-aliyah/ch12.md:88 | A toshav chozer who lived abroad over 6 years, and was not employed by an Israeli company in the last five, may import a car up to 48 months old, but not at a r",
+    "data/stories/smol-training-playbook/ch12.md:20 | This allows us to set principled defaults rather than relying entirely on hyperparameter sweeps. To apply scaling laws in this context, we need a way to quantif",
+    "recorder/data/task-prompts/agentic-ai.json:1161"
+   ]
+  },
+  {
+   "rule": "TIME-001",
+   "title": "AM and PM in capitals with a space",
+   "text": "6 pm",
+   "suggestion": "6 PM",
+   "count": 33,
+   "examples": [
+    "recorder/data/task-prompts/israeli-streets.json:104",
+    "recorder/data/task-prompts/israeli-streets.json:158",
+    "recorder/data/task-prompts/israeli-streets.json:180"
+   ]
+  }
+ ],
+ "conflicts": {
+  "model_sizes": {
+   "note": "a model or parameter size ('3B vs three B')",
+   "forms": {
+    "3B (digits+B)": {
+     "counts": {
+      "library": 278,
+      "task_prompts": 115
+     },
+     "examples": [
+      "data/stories/after-pretraining/ch04.md:35 | or beating preference-based methods across model sizes from 1B to 30B, while learning only from that binary signal. That i",
+      "data/stories/after-pretraining/ch04.md:53 | a-Hard, and ranks first on Chatbot Arena among models under 10B parameters using real user votes. So the frozen copy is gon",
+      "data/stories/after-pretraining/ch04.md:59 | ch follows from DPO needing no generations mid-loop. Zephyr-7B came out of that run with no human annotation anywhere in t",
+      "data/stories/after-pretraining/ch04.md:61 | On MT-Bench the authors report Zephyr-7B ahead of a much larger open-access chat model, which they d",
+      "data/stories/after-pretraining/ch05.md:21 | nside the batch rather than against a learned prediction. A 7B maths model, where this method was introduced, started from"
+     ]
+    },
+    "3 B (spaced)": {
+     "counts": {
+      "library": 1,
+      "task_prompts": 0
+     },
+     "examples": [
+      "data/stories/roaring-lion/ch03.md:17 | On 16 October 2024 B-2s hit five underground weapons stores in Yemen, during the"
+     ]
+    },
+    "three B (words)": {
+     "counts": {
+      "library": 1,
+      "task_prompts": 0
+     },
+     "examples": [
+      "data/stories/roaring-lion/ch03.md:29 | ton time on 22 June, which was 2:10 in the morning in Iran, six B-2s began dropping on Fordow under the code name Operation M"
+     ]
+    },
+    "3 billion parameters (digits)": {
+     "counts": {
+      "library": 58,
+      "task_prompts": 0
+     },
+     "examples": [
+      "data/stories/after-pretraining/ch01.md:9 | penAI reported that human raters preferred the answers of a 1.3 billion parameter model to those of GPT-3 at 175 billion parameters, roug",
+      "data/stories/after-pretraining/ch01.md:23 | o the same problem. They started with a pretrained model of 137 billion parameters and fine-tuned it on more than 60 language tasks, each",
+      "data/stories/after-pretraining/ch01.md:27 |  starting model by a wide margin, and it also beat GPT-3 at 175 billion parameters on 20 of the 25 tasks they evaluated.",
+      "data/stories/after-pretraining/ch01.md:35 | If 60 tasks and 137 billion parameters buy you generalisation, how much of that is the volume",
+      "data/stories/after-pretraining/ch01.md:37 | The LIMA team started from a 65 billion parameter Llama model and fine-tuned it on 1,000 prompts with wri"
+     ]
+    },
+    "three billion parameters (words)": {
+     "counts": {
+      "library": 6,
+      "task_prompts": 0
+     },
+     "examples": [
+      "data/stories/history-of-asr/ch08.md:74 | graphics card with 12 gigabytes of video memory could run a three-billion-parameter synthesis model locally.",
+      "data/stories/learning-from-examples/ch08.md:11 | ed in a 16-bit format, which takes two bytes per parameter. Seven billion parameters times two bytes comes to 14 gigabytes. That is the eas",
+      "data/stories/learning-from-examples/ch10.md:12 | ly loaded in a 16-bit format. Sixteen bits is two bytes. So one billion parameters need two gigabytes, and 7 billion parameters need 14.",
+      "data/stories/the-labs/ch03.md:19 |  published model was Mistral 7B v0.1, a language model with seven billion parameters, built for speed as much as accuracy. The paper claims",
+      "data/stories/the-labs/ch05.md:17 |  AI took the other end of the scale with Mistral 7B v0.1, a seven-billion-parameter model built for performance and efficiency. Those are t"
+     ]
+    },
+    "3b (lower case)": {
+     "counts": {
+      "library": 0,
+      "task_prompts": 0
+     },
+     "examples": []
+    }
+   },
+   "conflict": true
+  },
+  "percent": {
+   "note": "a percentage",
+   "forms": {
+    "40%": {
+     "counts": {
+      "library": 631,
+      "task_prompts": 369
+     },
+     "examples": [
+      "data/stories/after-pretraining/ch01.md:41 | s were judged equivalent to GPT-4 or strictly preferred in 43% of cases. Against Bard the figure rose to 58%, and against ",
+      "data/stories/after-pretraining/ch01.md:55 | ost annotation-free. Applied to plain GPT-3, they report a 33% absolute improvement on a large benchmark of natural langua",
+      "data/stories/after-pretraining/ch01.md:57 | of public instruction datasets. That last comparison left a 5% absolute gap behind InstructGPT-001, so paid human work sti",
+      "data/stories/after-pretraining/ch04.md:53 | t on a 9-billion-parameter open-weights model, reports a 72.4% length-controlled win rate on AlpacaEval 2 and 59.1% on Are",
+      "data/stories/after-pretraining/ch05.md:21 | mixed with ordinary language and code. The paper reports 51.7% on the competition-level MATH benchmark, with no external t"
+     ]
+    },
+    "40 percent": {
+     "counts": {
+      "library": 469,
+      "task_prompts": 246
+     },
+     "examples": [
+      "data/stories/agentic-ai/ch03.md:21 | e examples alone has produced accuracy shifts of more than 40 percent. So a prompt that worked yesterday can fail after someone t",
+      "data/stories/ai-analysts/ch01.md:33 | s. By 2008 it reported $1.3 billion in revenue and claimed 40 percent of the IT research market, four times its nearest competito",
+      "data/stories/ai-analysts/ch01.md:37 | ital took it private in 1990, and margins were pushed from 10 percent to 30 percent by refocusing on pricing data. It went public",
+      "data/stories/ai-analysts/ch03.md:51 | Generative AI attracted $33.9 billion globally, an 18.7 percent rise on 2023, and 78 percent of organisations reported usin",
+      "data/stories/ai-analysts/ch03.md:53 | er 2022 and October 2024, hardware costs are falling about 30 percent a year, and energy efficiency is improving by 40 percent a "
+     ]
+    },
+    "forty percent (words)": {
+     "counts": {
+      "library": 36,
+      "task_prompts": 7
+     },
+     "examples": [
+      "data/stories/a-history-of-israel/ch02.md:32 | ht by about 30 centimetres, a gradient of six hundredths of one percent. That is the whole engine. Water walks downhill through the",
+      "data/stories/after-pretraining/ch02.md:11 | simulated robot locomotion. They gave feedback on less than one percent of the agent's interactions with its environment. In many o",
+      "data/stories/decapitation-and-dispersal/ch02.md:75 | n. Iran's own internet connectivity fell to between one and four per cent of normal for more than 60 hours. These effects reached far",
+      "data/stories/decapitation-and-dispersal/ch12.md:12 | Forty per cent of those asked said Iran had won. Only 15 per cent said Isr",
+      "data/stories/herzl/ch02.md:79 |  gives the Trust's capital as 250,000 pounds, about half of one percent of the company Herzl had imagined. Another says 395,000 pou"
+     ]
+    }
+   },
+   "conflict": true
+  },
+  "shekels": {
+   "note": "a shekel amount",
+   "forms": {
+    "50 NIS": {
+     "counts": {
+      "library": 36,
+      "task_prompts": 97
+     },
+     "examples": [
+      "data/stories/databases/ch03.md:19 | slow walk-through. Suppose the shop wants every order over 50 NIS together with the name of the customer who placed it.",
+      "data/stories/databases/ch03.md:21 | h ID 3. Orders holds two rows: order 101 for customer 1 at 60 NIS, and order 102 for customer 2 at 20 NIS.",
+      "data/stories/databases/ch03.md:23 | rk asks for names joined to orders where the total is over 50 NIS. Underneath, the database forms every pairing of an order w",
+      "data/stories/databases/ch03.md:25 | es the O'Toole pair. One row comes back, Mrs Byrne and her 60 NIS.",
+      "data/stories/making-aliyah/ch01.md:81 | Either approval from the bet din costs 251 NIS to open a file, as of September 2026, and is followed by a "
+     ]
+    },
+    "50 shekels": {
+     "counts": {
+      "library": 27,
+      "task_prompts": 0
+     },
+     "examples": [
+      "data/stories/making-aliyah/ch06.md:49 | f the rent for the whole lease. For a one-year lease at 5,000 shekels a month, as an example, three months' rent is 15,000 and on",
+      "data/stories/making-aliyah/ch06.md:79 |  areas get an addition. The same table showed totals of 1,336 shekels for a single oleh, 2,000 for a couple and 2,239 for a singl",
+      "data/stories/making-aliyah/ch07.md:19 | e card, and as of September 2026 it lasts a year and costs 11 shekels.",
+      "data/stories/making-aliyah/ch07.md:33 | if you wear them. The optician sets the fee, roughly 50 to 80 shekels as of September 2026.",
+      "data/stories/making-aliyah/ch07.md:53 | 2026. The fee for the instructor's car during the test is 229 shekels, paid to the instructor directly. The test fee is 152 sheke"
+     ]
+    },
+    "NIS 50 / ILS / ₪": {
+     "counts": {
+      "library": 0,
+      "task_prompts": 0
+     },
+     "examples": []
+    }
+   },
+   "conflict": true
+  },
+  "thousands_in_k": {
+   "note": "a thousand count ('16k' vs '16,000')",
+   "forms": {
+    "16k": {
+     "counts": {
+      "library": 0,
+      "task_prompts": 3
+     },
+     "examples": [
+      "recorder/data/task-prompts/hardware.json:19 | 10k",
+      "recorder/data/task-prompts/voice-commands.json:16608 | 48k",
+      "recorder/data/task-prompts/voice-commands.json:16609 | 44k"
+     ]
+    },
+    "16,000": {
+     "counts": {
+      "library": 869,
+      "task_prompts": 139
+     },
+     "examples": [
+      "data/stories/a-history-of-israel/ch02.md:56 | nd a grandson of King Jeconiah, led the rebuilding and gave 1,000 golden darics himself. The altar went up first, on its old ",
+      "data/stories/after-pretraining/ch01.md:37 | rom a 65 billion parameter Llama model and fine-tuned it on 1,000 prompts with written responses. They used the ordinary supe",
+      "data/stories/after-pretraining/ch01.md:43 | history, and it generalised well to tasks absent from those 1,000 prompts. A handful of demonstrations of a layout were enoug",
+      "data/stories/after-pretraining/ch03.md:29 |  worked comparison makes the saving plain. Suppose you want 10,000 pairs judged. With people, that is 10,000 decisions, each t",
+      "data/stories/after-pretraining/ch03.md:35 | idelines for Claude to follow, and the 2026 version runs to 23,000 words, up from 2,700 in 2023, with fuller explanations of h"
+     ]
+    }
+   },
+   "conflict": true
+  },
+  "am_pm": {
+   "note": "a clock time with AM/PM",
+   "forms": {
+    "7 PM": {
+     "counts": {
+      "library": 21,
+      "task_prompts": 337
+     },
+     "examples": [
+      "data/stories/hf-mcp-course/ch10.md:24 | Finally, at 2 AM on Sunday, they discovered that the backend team had fixed ",
+      "data/stories/mains-hum/ch01.md:14 | or a solicitor, and the investigator lands in our office at 2 PM.\"",
+      "data/stories/mains-hum/ch01.md:18 | \"Which hour?\" said Nuala. \"Sunday, 1 AM to 2 AM, and the boat hit a drifting buoy at 1:41.\" She was",
+      "data/stories/mains-hum/ch01.md:26 | There was the 1 AM file, exactly where it should be, and she played enough of ",
+      "data/stories/mains-hum/ch01.md:32 |  colder. On Sunday the 25th the clocks had gone back, so at 2 AM the whole country had jumped back to 1 AM and lived that ho"
+     ]
+    },
+    "7PM": {
+     "counts": {
+      "library": 3,
+      "task_prompts": 271
+     },
+     "examples": [
+      "data/stories/ai-mental-health/ch01.md:49 | nician but by being a better doorway: private, available at 3am, and willing to ask the obvious questions. It succeeded by ",
+      "data/stories/making-aliyah/ch11.md:105 | N Answers takes questions on star 3680, Sunday to Thursday, 9am to 5pm, as of its page updated in November 2026. NBN also a",
+      "recorder/data/task-prompts/acronyms.json:40 | 9AM"
+     ]
+    },
+    "7 pm / 7 p.m.": {
+     "counts": {
+      "library": 64,
+      "task_prompts": 121
+     },
+     "examples": [
+      "data/stories/ai-mental-health/ch05.md:15 | data with Loris. The box you ticked to get a human being at 3 a.m.",
+      "data/stories/decapitation-and-dispersal/ch08.md:26 |  a place without referees. Israel answered within hours. At 3 a.m. its jets struck Beirut, and it ordered the evacuation of 50",
+      "data/stories/decapitation-and-dispersal/ch09.md:89 |  hours, or Iran would \"face hell\", and later extended it to 8 p.m. Eastern on 7 April.",
+      "data/stories/decapitation-and-dispersal/ch10.md:49 | ich Central Command said would begin on Monday 13 April at 10 a.m. Eastern time, or 5:30 in the afternoon in Iran. It would ap",
+      "data/stories/eyes-in-orbit/ch05.md:51 | t of Hawaii to their rendezvous point. On 20 February at 1:00 p.m. EST, Secretary of Defense Robert Gates, consulting the Whit"
+     ]
+    }
+   },
+   "conflict": true
+  },
+  "kilometres": {
+   "note": "a distance",
+   "forms": {
+    "5 km": {
+     "counts": {
+      "library": 35,
+      "task_prompts": 22
+     },
+     "examples": [
+      "data/stories/eyes-in-orbit/ch04.md:17 |  A satellite in low Earth orbit must travel at roughly 27,000 km/h to stay up at all. That is about 7,500 metres every secon",
+      "data/stories/eyes-in-orbit/ch04.md:19 | d you come home the hard way. So the satellite runs at 27,000 km/h and completes one circuit of the planet in about 90 minut",
+      "data/stories/eyes-in-orbit/ch04.md:43 | h, a spacecraft must sit in geostationary orbit, about 35,000 km up. From there, even a very large telescope resolves the gr",
+      "data/stories/eyes-in-orbit/ch04.md:57 | north, where the ground is already moving east at about 1,420 km/h. An eastward launch starts with that speed in the bank. B",
+      "data/stories/eyes-in-orbit/ch04.md:59 | what is called a retrograde orbit. Instead of beginning 1,420 km/h to the east for free, the rocket begins effectively 1,420"
+     ]
+    },
+    "5 kilometres/kilometers": {
+     "counts": {
+      "library": 111,
+      "task_prompts": 19
+     },
+     "examples": [
+      "data/stories/biblical-daily-life/ch07.md:29 | he judges, the story goes, the Tabernacle stood at Shiloh, 31 kilometres north of Yerushalayim, and families walked there for the fe",
+      "data/stories/databases/ch02.md:63 | Meanwhile, 600 kilometres up the coast, the academic world was not standing still. Mi",
+      "data/stories/decapitation-and-dispersal/ch04.md:9 | On 1 March the sirens sounded in Beit Shemesh, a town 29 kilometres from Jerusalem, and people did what Israelis have been trai",
+      "data/stories/decapitation-and-dispersal/ch06.md:49 | s facility called Min Zadai as hit. The strikes fell about 12 kilometres from a nuclear power plant on Iran's southern coast, and th",
+      "data/stories/decapitation-and-dispersal/ch09.md:17 | self. The Strait is a narrow seaway between Iran and Oman, 34 kilometres wide at its narrowest. Ships use two one-way lanes, one goi"
+     ]
+    }
+   },
+   "conflict": true
+  },
+  "temperature": {
+   "note": "a temperature",
+   "forms": {
+    "27C": {
+     "counts": {
+      "library": 6,
+      "task_prompts": 40
+     },
+     "examples": [
+      "data/stories/agentic-ai/ch02.md:17 | tput. Only now does it write \"The weather in Paris today is 25C.\" Two requests to the model, one lookup by your program, an",
+      "data/stories/eyes-in-orbit/ch08.md:28 | 7 China destroyed one of its own weather satellites, Fengyun-1C, with a missile the American Defence Intelligence Agency's ",
+      "data/stories/eyes-in-orbit/ch08.md:30 | Fengyun-1C was orbiting at 860 kilometres, high above anything the old",
+      "data/stories/eyes-in-orbit/ch08.md:36 | aft, collided with what is believed to be a piece of Fengyun-1C.",
+      "data/stories/the-invisible-front/ch02.md:55 | one loitering outside missile range, which relayed them to E-2C Hawkeye aircraft orbiting off the coast."
+     ]
+    },
+    "27 degrees": {
+     "counts": {
+      "library": 64,
+      "task_prompts": 69
+     },
+     "examples": [
+      "data/stories/covid/ch04.md:49 | frigerator temperatures. Moderna's vials could sit at minus 20 degrees, closer to a household freezer, which made them somewhat ea",
+      "data/stories/eyes-in-orbit/ch01.md:37 | Two cameras, one tilted 15 degrees forward and one 15 degrees aft, gave stereo pairs so analys",
+      "data/stories/eyes-in-orbit/ch04.md:31 | straight down might deliver 50 or 60 centimetres when aimed 40 degrees to the side. A building's height becomes hard to measure. I",
+      "data/stories/eyes-in-orbit/ch04.md:57 | Palmachim sits at 31.88 degrees north, where the ground is already moving east at about 1,4",
+      "data/stories/eyes-in-orbit/ch04.md:61 |  is written into the orbit. Ofeq flies at an inclination of 143 degrees, steeply tilted against the Earth's spin. Most American and"
+     ]
+    },
+    "27 degrees Celsius": {
+     "counts": {
+      "library": 8,
+      "task_prompts": 5
+     },
+     "examples": [
+      "data/stories/covid/ch04.md:47 | The Pfizer vials needed storage between minus 80 and minus 60 degrees Celsius, colder than most hospital freezers and far colder than the",
+      "data/stories/covid/ch05.md:29 | The Pfizer vials needed storage between minus 80 and minus 60 degrees Celsius, and a country the size of a small American state could con",
+      "data/stories/hf-agents-course/ch05.md:11 |  from the API: current weather in New York, partly cloudy, 15 degrees Celsius, 60% humidity. This observation is then added to the prompt",
+      "data/stories/hf-agents-course/ch06.md:20 | example, if a weather API returns the data \"partly cloudy, 15 degrees Celsius, 60% humidity\", this observation is appended to the agent's",
+      "data/stories/learning-from-examples/ch01.md:9 | rs of temperatures sit in a table. Zero degrees Celsius is 32 degrees Fahrenheit. Ten degrees Celsius is 50. Twenty degrees Celsius is 68. T"
+     ]
+    }
+   },
+   "conflict": true
+  },
+  "dollars": {
+   "note": "a dollar amount",
+   "forms": {
+    "$20": {
+     "counts": {
+      "library": 296,
+      "task_prompts": 943
+     },
+     "examples": [
+      "data/stories/after-pretraining/ch06.md:41 | owing demonstrations produced by an OpenAI model, for under $500. They restricted it to research use, because OpenAI's ter",
+      "data/stories/agentic-payments/ch01.md:45 |  costs are indifferent to size. A fee structure built for a $90 supermarket run charges the same fixed slice on a payment ",
+      "data/stories/agentic-payments/ch01.md:57 | programmable and can hold rules like \"if the price is under $20, execute\". But most people do not use crypto, do not want ",
+      "data/stories/agentic-payments/ch01.md:59 | it and a permitted use. A manager could give a contractor a $500 card that only worked for software subscriptions. The con",
+      "data/stories/agentic-payments/ch02.md:67 | rs. Now suppose the human had said \"find me something under $100\" and the agent spent $400. The token was valid. The merch"
+     ]
+    },
+    "20 dollars": {
+     "counts": {
+      "library": 9,
+      "task_prompts": 6
+     },
+     "examples": [
+      "data/stories/eyes-in-orbit/ch03.md:61 |  including launch, ranged from $1.25 to $1.75 billion in 1990 dollars. In April 2014 the NRO valued the last two legacy satellite",
+      "data/stories/herzl/ch02.md:37 | marks, which he put at about 50,000,000 pounds or 200,000,000 dollars. The Company would control virtually all the land in Palest",
+      "data/stories/mwp-artificial-intelligence/ch00005.md:41 | e a few hours of audio a month, your bill might be five to 20 dollars. The problem is that the pricing curve is steep. A heavy us",
+      "data/stories/mwp-artificial-intelligence/ch00005.md:42 | er like Hetzner is much more stable in cost, perhaps 35 to 50 dollars a month. The predictable cost is great, but the tradeoff is",
+      "data/stories/mwp-artificial-intelligence/ch00005.md:43 |  engine, the only ongoing cost is electricity, maybe 15 to 30 dollars a month. For that you get instant inference speed, total pr"
+     ]
+    },
+    "twenty dollars (words)": {
+     "counts": {
+      "library": 2,
+      "task_prompts": 0
+     },
+     "examples": [
+      "data/stories/jerusalem-between-empires/ch05.md:56 | The Jerusalem YMCA began with a fund of one million dollars, raised in 1924 by Archibald Clinton Harte, general secreta",
+      "data/stories/jerusalem-between-empires/ch05.md:72 |  made to John D. Rockefeller Junior, who agreed to give two million dollars."
+     ]
+    }
+   },
+   "conflict": true
+  }
+ },
+ "open_decision_evidence": {
+  "OD-01": {
+   "library": {
+    "digit 1-9 + million/billion": 117,
+    "word one-nine + million/billion": 47,
+    "N billion parameters (digits)": 58,
+    "N billion parameters (words)": 5,
+    "size as digits+B (3B)": 278
+   },
+   "task_prompts": {
+    "digit 1-9 + million/billion": 14,
+    "word one-nine + million/billion": 1,
+    "N billion parameters (digits)": 0,
+    "N billion parameters (words)": 0,
+    "size as digits+B (3B)": 115
+   }
+  },
+  "OD-02": {
+   "library": {
+    "decimal in words": 0,
+    "decimal in digits": 1258
+   },
+   "task_prompts": {
+    "decimal in words": 11,
+    "decimal in digits": 1088
+   }
+  },
+  "OD-03": {
+   "library": {
+    "screen starts with digits": 25,
+    "screen starts with a number word of 10+": 7
+   },
+   "task_prompts": {
+    "screen starts with digits": 143,
+    "screen starts with a number word of 10+": 6
+   }
+  },
+  "OD-04": {
+   "library": {
+    "digit ordinal 10+ (21st)": 139,
+    "digit ordinal under 10 (3rd)": 20,
+    "word ordinal 10+ (twenty-first)": 39
+   },
+   "task_prompts": {
+    "digit ordinal 10+ (21st)": 357,
+    "digit ordinal under 10 (3rd)": 126,
+    "word ordinal 10+ (twenty-first)": 36
+   }
+  },
+  "OD-05": {
+   "library": {
+    "digit range 1-9 to 10+": 69,
+    "mixed range word to digits": 33,
+    "word range": 1
+   },
+   "task_prompts": {
+    "digit range 1-9 to 10+": 35,
+    "mixed range word to digits": 0,
+    "word range": 3
+   }
+  },
+  "OD-06": {
+   "library": {
+    "N grams": 6,
+    "N g": 0,
+    "N hertz words": 53,
+    "N kHz/MHz/GHz": 87,
+    "N milliseconds": 65,
+    "N ms": 13,
+    "N litres/liters": 4
+   },
+   "task_prompts": {
+    "N grams": 16,
+    "N g": 13,
+    "N hertz words": 15,
+    "N kHz/MHz/GHz": 48,
+    "N milliseconds": 5,
+    "N ms": 13,
+    "N litres/liters": 12
+   }
+  },
+  "OD-07": {
+   "library": {
+    "27C form": 6,
+    "N degrees": 72
+   },
+   "task_prompts": {
+    "27C form": 40,
+    "N degrees": 75
+   }
+  },
+  "OD-08": {
+   "library": {
+    "-our (colour, behaviour)": 373,
+    "-or (color, behavior)": 45,
+    "-ise (organise, optimise)": 614,
+    "-ize (organize, optimize)": 383,
+    "programme": 224,
+    "metre/litre": 427,
+    "meter/liter": 63
+   },
+   "task_prompts": {
+    "-our (colour, behaviour)": 1596,
+    "-or (color, behavior)": 603,
+    "-ise (organise, optimise)": 691,
+    "-ize (organize, optimize)": 597,
+    "programme": 47,
+    "metre/litre": 116,
+    "meter/liter": 126
+   }
+  },
+  "OD-09": {
+   "library": {
+    "N cents/agorot/pence": 1,
+    "$0.NN": 0
+   },
+   "task_prompts": {
+    "N cents/agorot/pence": 7,
+    "$0.NN": 3
+   }
+  },
+  "OD-10": {
+   "library": {
+    "Derekh": 1,
+    "Derech": 0,
+    "derech": 6,
+    "derekh": 0
+   },
+   "task_prompts": {
+    "Derekh": 209,
+    "Derech": 35,
+    "derech": 2,
+    "derekh": 0
+   }
+  },
+  "OD-11": {
+   "library": {
+    "dotted tech tokens (Next.js, llama.cpp)": 27,
+    "spoken 'dot js/md/json'": 1,
+    "digit-in-word tokens (n8n, K8s)": 133
+   },
+   "task_prompts": {
+    "dotted tech tokens (Next.js, llama.cpp)": 326,
+    "spoken 'dot js/md/json'": 9,
+    "digit-in-word tokens (n8n, K8s)": 871
+   }
+  },
+  "OD-12": {
+   "library": {
+    "e.g./i.e.": 2,
+    "etc.": 3,
+    "vs/vs.": 0,
+    "Dr./Mr./Mrs./St.": 44,
+    "Dr/Mr without stop": 67
+   },
+   "task_prompts": {
+    "e.g./i.e.": 11,
+    "etc.": 24,
+    "vs/vs.": 1,
+    "Dr./Mr./Mrs./St.": 195,
+    "Dr/Mr without stop": 609
+   }
+  },
+  "OD-13": {
+   "library": {
+    "lexicon terms with ch": 276,
+    "lexicon terms with kh": 6
+   },
+   "task_prompts": {
+    "lexicon terms with ch": 276,
+    "lexicon terms with kh": 6
+   }
+  },
+  "OD-14": {
+   "library": {
+    "English forms": 1,
+    "Hebrew forms": 2
+   },
+   "task_prompts": {
+    "English forms": 41,
+    "Hebrew forms": 52
+   }
+  },
+  "OD-15": {
+   "library": {
+    "unsure terms, any casing": 7
+   },
+   "task_prompts": {
+    "unsure terms, any casing": 247
+   }
+  },
+  "OD-16": {
+   "library": {
+    "Meytal": 0,
+    "Meital": 0
+   },
+   "task_prompts": {
+    "Meytal": 12,
+    "Meital": 13
+   }
+  },
+  "OD-17": {
+   "library": {
+    "NB-parameter": 7,
+    "NB parameter": 35,
+    "N billion-parameter": 0,
+    "N billion parameter (no s)": 13
+   },
+   "task_prompts": {
+    "NB-parameter": 0,
+    "NB parameter": 4,
+    "N billion-parameter": 0,
+    "N billion parameter (no s)": 0
+   }
+  },
+  "OD-18": {
+   "library": {
+    "1,000-9,999 with comma": 638,
+    "4-digit not a year (1000-1899, 2100-9999)": 252
+   },
+   "task_prompts": {
+    "1,000-9,999 with comma": 189,
+    "4-digit not a year (1000-1899, 2100-9999)": 574
+   }
+  },
+  "OD-19": {
+   "library": {
+    "the 1990s": 289,
+    "the nineties (words)": 0
+   },
+   "task_prompts": {
+    "the 1990s": 50,
+    "the nineties (words)": 5
+   }
+  },
+  "OD-20": {
+   "library": {
+    "NxN": 0,
+    "24-hour time 13:00-23:59": 43,
+    "fraction digits (1/2)": 6
+   },
+   "task_prompts": {
+    "NxN": 21,
+    "24-hour time 13:00-23:59": 177,
+    "fraction digits (1/2)": 99
+   }
+  },
+  "OD-21": {
+   "library": {
+    "OK": 5,
+    "Okay/okay": 3
+   },
+   "task_prompts": {
+    "OK": 6,
+    "Okay/okay": 162
+   }
+  }
+ },
+ "notes": [
+  "CHR-005 (double quotes) dominates the Library: dialogue and quoted terms in the source screens. The capture app shows them and publishes them only in text_full; the publisher's to_vocab drops them from text. So these are expected in screen text and are not errors in published targets.",
+  "DATE-002 counts British day-month dates (19 February 2020) in book text; the rule is flag-only until Daniel confirms month-first as a general rule.",
+  "The Library was read from the working tree at run time, which may include chapters not yet committed."
+ ],
+ "seconds": 252.2
+}

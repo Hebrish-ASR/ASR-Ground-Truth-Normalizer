@@ -1,0 +1,1466 @@
+{
+ "note": "Exact, case-sensitive rewrites on word boundaries (never inside a file name, URL or path). A `to` starting lower case keeps a capital at sentence start. `protect`: longer names a rewrite must not touch. `keep_apart`: forms that are different words, names or pronunciations; nothing rewrites them.",
+ "rewrites": [
+  {
+   "from": "MAMAD",
+   "to": "Mamad",
+   "date": "2026-11-04",
+   "why": "Daniel: Mamad throughout"
+  },
+  {
+   "from": "mamad",
+   "to": "Mamad",
+   "date": "2026-11-04",
+   "why": "Daniel: Mamad throughout"
+  },
+  {
+   "from": "Pinui Binui",
+   "to": "pinui binui",
+   "date": "2026-11-04",
+   "why": "common noun"
+  },
+  {
+   "from": "Nvidia",
+   "to": "NVIDIA",
+   "date": "2026-11-04",
+   "why": "company styling"
+  },
+  {
+   "from": "text to speech",
+   "to": "text-to-speech",
+   "date": "2026-11-04",
+   "why": "one form"
+  },
+  {
+   "from": "Text to speech",
+   "to": "Text-to-speech",
+   "date": "2026-11-04",
+   "why": "one form"
+  },
+  {
+   "from": "docker compose",
+   "to": "Docker Compose",
+   "date": "2026-11-04",
+   "why": "tech casing"
+  },
+  {
+   "from": "Docker compose",
+   "to": "Docker Compose",
+   "date": "2026-11-04",
+   "why": "tech casing"
+  },
+  {
+   "from": "docker-compose",
+   "to": "Docker Compose",
+   "date": "2026-11-04",
+   "why": "tech casing"
+  },
+  {
+   "from": "gpt-oss",
+   "to": "GPT-OSS",
+   "date": "2026-11-04",
+   "why": "tech casing"
+  },
+  {
+   "from": "ashkenazi",
+   "to": "Ashkenazi",
+   "date": "2026-11-04",
+   "why": "proper noun"
+  },
+  {
+   "from": "aPI",
+   "to": "API",
+   "date": "2026-11-04",
+   "why": "typo"
+  },
+  {
+   "from": "iD",
+   "to": "ID",
+   "date": "2026-11-04",
+   "why": "typo"
+  },
+  {
+   "from": "cSS",
+   "to": "CSS",
+   "date": "2026-11-04",
+   "why": "typo"
+  },
+  {
+   "from": "api",
+   "to": "API",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "mcp",
+   "to": "MCP",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "gpt",
+   "to": "GPT",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "docker",
+   "to": "Docker",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "ssh",
+   "to": "SSH",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "knesset",
+   "to": "Knesset",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Deepseek",
+   "to": "DeepSeek",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "LLaMA",
+   "to": "Llama",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "kiddush",
+   "to": "Kiddush",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Whatsapp",
+   "to": "WhatsApp",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "json",
+   "to": "JSON",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "cli",
+   "to": "CLI",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Pc",
+   "to": "PC",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "mincha",
+   "to": "Mincha",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Pikud Haoref",
+   "to": "Pikud HaOref",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Rishon Lezion",
+   "to": "Rishon LeZion",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Rosh HaShana",
+   "to": "Rosh Hashana",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "yaml",
+   "to": "YAML",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "aider",
+   "to": "Aider",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Ten VAD",
+   "to": "TEN VAD",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Open-WebUI",
+   "to": "Open WebUI",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "FLUX",
+   "to": "Flux",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "mariadb",
+   "to": "MariaDB",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Rav-Kav",
+   "to": "Rav Kav",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Ben Zvi",
+   "to": "Ben-Zvi",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "nginx",
+   "to": "Nginx",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "websocket",
+   "to": "WebSocket",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Micro USB",
+   "to": "Micro-USB",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Mini USB",
+   "to": "Mini-USB",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "zfs",
+   "to": "ZFS",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "DeepSeek R1",
+   "to": "DeepSeek-R1",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "gpt-4o",
+   "to": "GPT-4o",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "GitHub gist",
+   "to": "GitHub Gist",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Rosh hashanah",
+   "to": "Rosh Hashanah",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "wav2vec",
+   "to": "Wav2Vec",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "protobuf",
+   "to": "Protobuf",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Esp32",
+   "to": "ESP32",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Google Cloud console",
+   "to": "Google Cloud Console",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Beit HaMikdash",
+   "to": "Beit Hamikdash",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Oauth2",
+   "to": "OAuth2",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "buildkit",
+   "to": "BuildKit",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "SQL server",
+   "to": "SQL Server",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Llama-3",
+   "to": "Llama 3",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Asus",
+   "to": "ASUS",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "tdt",
+   "to": "TDT",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Whisper large",
+   "to": "Whisper Large",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "ufw",
+   "to": "UFW",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "kachol-lavan",
+   "to": "Kachol Lavan",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "dnf",
+   "to": "DNF",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "DeepSeek-V3",
+   "to": "DeepSeek V3",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Cloudflare tunnel",
+   "to": "Cloudflare Tunnel",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Ben Haim",
+   "to": "Ben-Haim",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Iphone",
+   "to": "iPhone",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "readme",
+   "to": "README",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "yADM",
+   "to": "YADM",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "fine tuning",
+   "to": "fine-tuning",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "fine tune",
+   "to": "fine-tune",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "speech to text",
+   "to": "speech-to-text",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "retrieval augmented generation",
+   "to": "retrieval-augmented generation",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "push to talk",
+   "to": "push-to-talk",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "low pass filter",
+   "to": "low-pass filter",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "teudat Zehut",
+   "to": "teudat zehut",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Rosh yeshiva",
+   "to": "rosh yeshiva",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Shalom bayit",
+   "to": "shalom bayit",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Shalom zachar",
+   "to": "shalom zachar",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Tzav rishon",
+   "to": "tzav rishon",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Rosh tzevet",
+   "to": "rosh tzevet",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Rosh gadol",
+   "to": "rosh gadol",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Tzav yerusha",
+   "to": "tzav yerusha",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Tzav kiyum tzava'a",
+   "to": "tzav kiyum tzava'a",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "le'ilui Nishmat",
+   "to": "le'ilui nishmat",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Lokshen",
+   "to": "lokshen",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Z alias",
+   "to": "z alias",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "N-gram",
+   "to": "n-gram",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Pytest",
+   "to": "pytest",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Espanso",
+   "to": "espanso",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Halacha",
+   "to": "halacha",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Tzitzit",
+   "to": "tzitzit",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Chametz",
+   "to": "chametz",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Chazan",
+   "to": "chazan",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Beit Din",
+   "to": "beit din",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Beit Midrash",
+   "to": "beit midrash",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Eruv",
+   "to": "eruv",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Sefer Torah",
+   "to": "sefer Torah",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Yom Tov",
+   "to": "yom tov",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Beer Sheva",
+   "to": "Be'er Sheva",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Raanana",
+   "to": "Ra'anana",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Modiin",
+   "to": "Modi'in",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Meytal",
+   "to": "Meital",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Azulay",
+   "to": "Azoulay",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Rechavia",
+   "to": "Rehavia",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "Nes Tziona",
+   "to": "Ness Ziona",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "kupat holim",
+   "to": "kupat cholim",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "derekh",
+   "to": "derech",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "mikveh",
+   "to": "mikve",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "chozeh",
+   "to": "choze",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "lehem",
+   "to": "lechem",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "mivtsa",
+   "to": "mivtza",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "hamsin",
+   "to": "chamsin",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "adrikhal",
+   "to": "adrichal",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "heshbon",
+   "to": "cheshbon",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "chalitzah",
+   "to": "chalitza",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "yafe",
+   "to": "yafeh",
+   "date": "2026-11-09",
+   "why": "clean Sabich baseline: existing convention (Daniel: all recommendations accepted)"
+  },
+  {
+   "from": "nvidia",
+   "to": "NVIDIA",
+   "date": "2026-11-23",
+   "why": "Daniel, 2026-11-23: NVIDIA always in capitals"
+  },
+  {
+   "from": "NVidia",
+   "to": "NVIDIA",
+   "date": "2026-11-23",
+   "why": "Daniel, 2026-11-23: NVIDIA always in capitals"
+  },
+  {
+   "from": "nVidia",
+   "to": "NVIDIA",
+   "date": "2026-11-23",
+   "why": "Daniel, 2026-11-23: NVIDIA always in capitals"
+  },
+  {
+   "from": "Yom tov",
+   "to": "yom tov",
+   "date": "2026-11-23",
+   "why": "Daniel, 2026-11-23: lower case"
+  },
+  {
+   "from": "Rosh Yeshiva",
+   "to": "rosh yeshiva",
+   "date": "2026-11-23",
+   "why": "Daniel, 2026-11-23: lower case"
+  },
+  {
+   "from": "linux",
+   "to": "Linux",
+   "date": "2026-11-23",
+   "why": "known-issues patch 2026-11-23: the form most takes and the term lists use"
+  },
+  {
+   "from": "ssd",
+   "to": "SSD",
+   "date": "2026-11-23",
+   "why": "known-issues patch 2026-11-23: the form most takes and the term lists use"
+  },
+  {
+   "from": "wayland",
+   "to": "Wayland",
+   "date": "2026-11-23",
+   "why": "known-issues patch 2026-11-23: the form most takes and the term lists use"
+  },
+  {
+   "from": "NGINX",
+   "to": "Nginx",
+   "date": "2026-11-23",
+   "why": "known-issues patch 2026-11-23: the form most takes and the term lists use"
+  },
+  {
+   "from": "captcha",
+   "to": "CAPTCHA",
+   "date": "2026-11-23",
+   "why": "known-issues patch 2026-11-23: the form most takes and the term lists use"
+  },
+  {
+   "from": "eslint",
+   "to": "ESLint",
+   "date": "2026-11-23",
+   "why": "known-issues patch 2026-11-23: the form most takes and the term lists use"
+  },
+  {
+   "from": "btrfs",
+   "to": "Btrfs",
+   "date": "2026-11-23",
+   "why": "known-issues patch 2026-11-23: the form most takes and the term lists use"
+  },
+  {
+   "from": "pydantic",
+   "to": "Pydantic",
+   "date": "2026-11-23",
+   "why": "known-issues patch 2026-11-23: the form most takes and the term lists use"
+  },
+  {
+   "from": "neovim",
+   "to": "Neovim",
+   "date": "2026-11-23",
+   "why": "known-issues patch 2026-11-23: the form most takes and the term lists use"
+  },
+  {
+   "from": "Zoxide",
+   "to": "zoxide",
+   "date": "2026-11-23",
+   "why": "known-issues patch 2026-11-23: the form most takes and the term lists use"
+  },
+  {
+   "from": "SafeTensors",
+   "to": "safetensors",
+   "date": "2026-11-23",
+   "why": "known-issues patch 2026-11-23: the form most takes and the term lists use"
+  },
+  {
+   "from": "micro USB",
+   "to": "Micro-USB",
+   "date": "2026-11-23",
+   "why": "known-issues patch 2026-11-23: the form most takes and the term lists use"
+  },
+  {
+   "from": "mini USB",
+   "to": "Mini-USB",
+   "date": "2026-11-23",
+   "why": "known-issues patch 2026-11-23: the form most takes and the term lists use"
+  },
+  {
+   "from": "USB Type C",
+   "to": "USB Type-C",
+   "date": "2026-11-23",
+   "why": "known-issues patch 2026-11-23: the form most takes and the term lists use"
+  },
+  {
+   "from": "USB C",
+   "to": "USB-C",
+   "date": "2026-11-23",
+   "why": "known-issues patch 2026-11-23: the form most takes and the term lists use"
+  },
+  {
+   "from": "Mada",
+   "to": "MADA",
+   "date": "2026-11-23",
+   "why": "known-issues patch 2026-11-23: the form most takes and the term lists use"
+  },
+  {
+   "from": "Rav kav",
+   "to": "Rav Kav",
+   "date": "2026-11-23",
+   "why": "known-issues patch 2026-11-23: the form most takes and the term lists use"
+  },
+  {
+   "from": "TAMA",
+   "to": "Tama",
+   "date": "2026-11-23",
+   "why": "known-issues patch 2026-11-23: the form most takes and the term lists use"
+  },
+  {
+   "from": "real time factor",
+   "to": "real-time factor",
+   "date": "2026-11-23",
+   "why": "known-issues patch 2026-11-23: the form most takes and the term lists use"
+  },
+  {
+   "from": "Reinforcement Learning from Human Feedback",
+   "to": "reinforcement learning from human feedback",
+   "date": "2026-11-23",
+   "why": "known-issues patch 2026-11-23: the form most takes and the term lists use"
+  },
+  {
+   "from": "Misrad HaBriut",
+   "to": "Misrad Habriut",
+   "date": "2026-11-23",
+   "why": "known-issues patch 2026-11-23: the form most takes and the term lists use"
+  },
+  {
+   "from": "Misrad habriut",
+   "to": "Misrad Habriut",
+   "date": "2026-11-23",
+   "why": "known-issues patch 2026-11-23: the form most takes and the term lists use"
+  },
+  {
+   "from": "rofeh",
+   "to": "rofe",
+   "date": "2026-11-23",
+   "why": "known-issues patch 2026-11-23: the form most takes and the term lists use"
+  },
+  {
+   "from": "seuda",
+   "to": "seudah",
+   "date": "2026-11-23",
+   "why": "known-issues patch 2026-11-23: the form most takes and the term lists use"
+  },
+  {
+   "from": "hatzer",
+   "to": "chatzer",
+   "date": "2026-11-23",
+   "why": "known-issues patch 2026-11-23: the form most takes and the term lists use"
+  },
+  {
+   "from": "shlimazel",
+   "to": "schlimazel",
+   "date": "2026-11-23",
+   "why": "known-issues patch 2026-11-23: the form most takes and the term lists use"
+  },
+  {
+   "from": "bituach leumi",
+   "to": "Bituach Leumi",
+   "date": "2026-11-23",
+   "why": "known-issues patch 2026-11-23: the form most takes and the term lists use"
+  },
+  {
+   "from": "Bituach leumi",
+   "to": "Bituach Leumi",
+   "date": "2026-11-23",
+   "why": "known-issues patch 2026-11-23: the form most takes and the term lists use"
+  },
+  {
+   "from": "ichud hatzalah",
+   "to": "Ichud Hatzalah",
+   "date": "2026-11-23",
+   "why": "known-issues patch 2026-11-23: the form most takes and the term lists use"
+  },
+  {
+   "from": "Shabbaton",
+   "to": "shabbaton",
+   "date": "2026-11-23",
+   "why": "known-issues patch 2026-11-23: the form most takes and the term lists use"
+  },
+  {
+   "from": "sitrep",
+   "to": "SITREP",
+   "date": "2026-11-26",
+   "why": "Daniel, 2026-11-26: SITREPs should be written like this (all caps, lower-case plural s)"
+  },
+  {
+   "from": "Sitrep",
+   "to": "SITREP",
+   "date": "2026-11-26",
+   "why": "Daniel, 2026-11-26: SITREPs should be written like this (all caps, lower-case plural s)"
+  },
+  {
+   "from": "SitRep",
+   "to": "SITREP",
+   "date": "2026-11-26",
+   "why": "Daniel, 2026-11-26: SITREPs should be written like this (all caps, lower-case plural s)"
+  },
+  {
+   "from": "sitreps",
+   "to": "SITREPs",
+   "date": "2026-11-26",
+   "why": "Daniel, 2026-11-26: SITREPs should be written like this (all caps, lower-case plural s)"
+  },
+  {
+   "from": "Sitreps",
+   "to": "SITREPs",
+   "date": "2026-11-26",
+   "why": "Daniel, 2026-11-26: SITREPs should be written like this (all caps, lower-case plural s)"
+  },
+  {
+   "from": "SitReps",
+   "to": "SITREPs",
+   "date": "2026-11-26",
+   "why": "Daniel, 2026-11-26: SITREPs should be written like this (all caps, lower-case plural s)"
+  },
+  {
+   "from": "SITREPS",
+   "to": "SITREPs",
+   "date": "2026-11-26",
+   "why": "Daniel, 2026-11-26: SITREPs should be written like this (all caps, lower-case plural s)"
+  }
+ ],
+ "keep_apart": [
+  {
+   "key": "Chana",
+   "why": "Hannah (Pardes Hannah, people) and Chana are different names",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "Avraham",
+   "why": "Abraham is a modern person's public spelling (Yuval Abraham); biblical Avraham",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "Yitzhak",
+   "why": "referent rule: Yitzchak for biblical and rabbinic figures, a modern person's own spelling (Yitzhak Navon, Itzhak Balti)",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "Cohen",
+   "why": "kohen (priest) vs Cohen (surname)",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "Chaim",
+   "why": "chaim (life) vs Haim surnames",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "Yafo",
+   "why": "Jaffa Street is said differently",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "Dani",
+   "why": "Dani and Danny are different people",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "Tzvi",
+   "why": "Ben-Zvi, Zvi: established name spellings",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "Be'er Sheva",
+   "why": "Beersheba is said differently; Beer Sheva is rewritten",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "Re'uven",
+   "why": "Reuven Rivlin and biblical Reuven",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "Natan",
+   "why": "Nathan Hale, Nathan Birnbaum",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "Hadad",
+   "why": "Yossef Haddad's own spelling",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "Mizrahi",
+   "why": "Mizrahi Tefahot vs mizrachi",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "Tzfat",
+   "why": "Safed is said differently",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "Tveria",
+   "why": "Tiberias is said differently",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "Mevaseret Zion",
+   "why": "Mevaseret alone is a different form",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "RAM",
+   "why": "Ram is a name",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "ROI",
+   "why": "Roi is a name",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "ROM",
+   "why": "Rom is a street name",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "Uri",
+   "why": "URI is a different word",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "IT",
+   "why": "It in quoted speech",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "ANN",
+   "why": "Ann is a name",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "HA",
+   "why": "different word",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "cham",
+   "why": "Cham, son of Noach",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "Nazir",
+   "why": "tractate vs a nazir",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "Chullin",
+   "why": "tractate vs status",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "Terumah",
+   "why": "parsha vs produce",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "SPA",
+   "why": "Spa vs SPA",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "Lod",
+   "why": "LOD vs the city",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "Dart",
+   "why": "DART vs Dart",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "Ernie",
+   "why": "ERNIE vs Ernie",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "Youse",
+   "why": "Irish youse",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "HTTPS",
+   "why": "https in web addresses",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "Arm",
+   "why": "Arm vs ARM",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "Shai",
+   "why": "shai (gift) vs Shai",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "yashar",
+   "why": "Yashar party vs yashar",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "sderot",
+   "why": "Sderot (city) vs sderot",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "shira",
+   "why": "Shira is a name",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "yedidim",
+   "why": "Yedidim the organisation",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "hatzalah",
+   "why": "United Hatzalah",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "moked",
+   "why": "Moked 106",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "ohel",
+   "why": "Ohel the organisation",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "saba",
+   "why": "forms of address",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "savta",
+   "why": "form of address",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "ima",
+   "why": "form of address",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "aba",
+   "why": "form of address",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "git",
+   "why": "Git is the tool's own name",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "ffmpeg",
+   "why": "FFmpeg is the project's own name",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "inference",
+   "why": "Auto-Inference is a name",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "skill",
+   "why": "product name",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "gas",
+   "why": "Gas (Gath) in Tanach",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "maon",
+   "why": "Maon in a verse",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "cheshbon",
+   "why": "Cheshbon the city; heshbon is rewritten",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "changelog",
+   "why": "Keep a Changelog",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "foot pedal",
+   "why": "Foot Pedal 1126",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "segula",
+   "why": "Segula the place",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "sufa",
+   "why": "Sufa the unit",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "erev tov",
+   "why": "Erev Tov the show",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "perach",
+   "why": "Perach is a name",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "ethernet",
+   "why": "both standard",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "mamba",
+   "why": "Mamba the architecture",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "open source model",
+   "why": "open-source as adjective is correct",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "Streamable HTTP",
+   "why": "transport name",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "baz",
+   "why": "Baz the aircraft",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "shaban",
+   "why": "a name",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "WAV",
+   "why": "file extensions",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "Ben Yehuda",
+   "why": "Ben-Yehuda the person vs the street",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "Shalom",
+   "why": "shalom the greeting",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "Bikkurim",
+   "why": "tractate vs offering",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "Negaim",
+   "why": "tractate vs condition",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "Muktzeh",
+   "why": "left as is",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "shehecheyanu",
+   "why": "named blessings left as is",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "shehakol",
+   "why": "named blessings left as is",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "hamotzi",
+   "why": "named blessings left as is",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "asher yatzar",
+   "why": "named blessings left as is",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "zram",
+   "why": "both styles",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "Ethernet cable",
+   "why": "both standard",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "Fal",
+   "why": "fal written lowercase by the company",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "DBT",
+   "why": "dbt is the tool's own name",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "Maaser Sheni",
+   "why": "tractate vs tithe",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "Ben-Yosef",
+   "why": "names",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "-y",
+   "why": "command flag",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "PR",
+   "why": "pr in paths",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "elite",
+   "why": "the elite unit vs the Elite brand",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "caracal",
+   "why": "the animal vs the Caracal battalion",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "mosh",
+   "why": "mosh pit vs Mosh the tool",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "peah",
+   "why": "peah (the corner) vs tractate Peah",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "Asaf",
+   "why": "Assaf Harofeh hospital",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "Itai",
+   "why": "Itay Cohen's own spelling (referent rule)",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "Ze'ev",
+   "why": "Zeev Elkin's own spelling",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "Bar Ilan",
+   "why": "Meir Bar-Ilan, Bar-Ilan University",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "Tapo",
+   "why": "TAPO (a method) vs Tapo (the brand)",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "Helm",
+   "why": "HELM (benchmark) vs Helm (Kubernetes)",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "MCP gateway",
+   "why": "Docker MCP Gateway is a product",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "AI safety",
+   "why": "Center for AI Safety",
+   "date": "2026-11-09"
+  },
+  {
+   "key": "Bluetooth Proxy",
+   "why": "generic noun",
+   "date": "2026-11-09"
+  }
+ ],
+ "protect": [
+  "Yom Tov Lipmann",
+  "Yom Tov Lipman",
+  "Yom Tov Assevilli",
+  "Yom Tov Asevilli",
+  "Yom Tov ben",
+  "Tosafot Yom Tov",
+  "Tosafos Yom Tov",
+  "Tosfos Yom Tov",
+  "Tosfot Yom Tov",
+  "Tosefot Yom Tov",
+  "Rabbi Yom Tov",
+  "Rav Yom Tov",
+  "TAMA Corporation",
+  "beit knesset",
+  "Beit knesset",
+  "batei knesset",
+  "Batei knesset",
+  "dot json",
+  "dot yaml",
+  "dot md readme",
+  "Kiryat Mada",
+  "Meytal",
+  "Type C plug"
+ ]
+}

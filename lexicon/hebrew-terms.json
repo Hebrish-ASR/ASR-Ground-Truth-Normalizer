@@ -1,0 +1,7469 @@
+{
+ "note": "Canonical romanized Hebrew spellings (term) and the spellings to avoid (variants). Exported 2026-10-14 from the public Hebrew-Latin-Token-Classifier lexicon (data/terms.csv). Terms are lower case; casing lives in hebrew-term-casing.json.",
+ "terms": [
+  {
+   "term": "shapira",
+   "category": "beverages",
+   "variants": [
+    "shapirah"
+   ]
+  },
+  {
+   "term": "cheshbon",
+   "category": "bureaucracy",
+   "variants": [
+    "kheshbon",
+    "heshbon"
+   ]
+  },
+  {
+   "term": "cheshbonit",
+   "category": "bureaucracy",
+   "variants": [
+    "kheshbonit",
+    "heshbonit"
+   ]
+  },
+  {
+   "term": "chiyuv",
+   "category": "bureaucracy",
+   "variants": [
+    "khiyuv",
+    "hiyuv"
+   ]
+  },
+  {
+   "term": "hafka'a",
+   "category": "bureaucracy",
+   "variants": [
+    "hafkaa",
+    "hafkaah"
+   ]
+  },
+  {
+   "term": "havara banka'it",
+   "category": "bureaucracy",
+   "variants": [
+    "havara bankait"
+   ]
+  },
+  {
+   "term": "kartis ashrai",
+   "category": "bureaucracy",
+   "variants": [
+    "kartis ashraih"
+   ]
+  },
+  {
+   "term": "kartis chov",
+   "category": "bureaucracy",
+   "variants": [
+    "kartis khov",
+    "kartis hov"
+   ]
+  },
+  {
+   "term": "kartis nekudot",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "kaspomat",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "kizuz",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "mas keniyot",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "mas rechush",
+   "category": "bureaucracy",
+   "variants": [
+    "mas rechus",
+    "mas rekhush",
+    "mas rehush"
+   ]
+  },
+  {
+   "term": "mas shevach",
+   "category": "bureaucracy",
+   "variants": [
+    "mas shevac",
+    "mas shevakh",
+    "mas shevah"
+   ]
+  },
+  {
+   "term": "mas zikui",
+   "category": "bureaucracy",
+   "variants": [
+    "mas zikuih"
+   ]
+  },
+  {
+   "term": "mashkanta",
+   "category": "bureaucracy",
+   "variants": [
+    "mashkantah"
+   ]
+  },
+  {
+   "term": "meshicha",
+   "category": "bureaucracy",
+   "variants": [
+    "meshichah",
+    "meshikha",
+    "meshiha"
+   ]
+  },
+  {
+   "term": "osek murshe",
+   "category": "bureaucracy",
+   "variants": [
+    "osek mursheh"
+   ]
+  },
+  {
+   "term": "osek patur",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "ov",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "ribit",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 101",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 106",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 126",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1301",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1302",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1303",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1304",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1305",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1306",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1307",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1308",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1309",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1310",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1311",
+   "category": "bureaucracy",
+   "variants": [
+    "tofes 1331"
+   ]
+  },
+  {
+   "term": "tofes 1312",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1313",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1314",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1315",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1316",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1317",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1318",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1319",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1320",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1321",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1322",
+   "category": "bureaucracy",
+   "variants": [
+    "tofes 1332"
+   ]
+  },
+  {
+   "term": "tofes 1323",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1324",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1325",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1326",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1327",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1328",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1329",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1330",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1333",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1334",
+   "category": "bureaucracy",
+   "variants": [
+    "tofes 1344"
+   ]
+  },
+  {
+   "term": "tofes 1335",
+   "category": "bureaucracy",
+   "variants": [
+    "tofes 1355"
+   ]
+  },
+  {
+   "term": "tofes 1336",
+   "category": "bureaucracy",
+   "variants": [
+    "tofes 1366"
+   ]
+  },
+  {
+   "term": "tofes 1337",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1338",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1339",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1340",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1341",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1342",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1343",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1345",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1346",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1347",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1348",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1349",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1350",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1351",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1352",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1353",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1354",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1356",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1357",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1358",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1359",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1360",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1361",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1362",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1363",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1364",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1365",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1367",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1368",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1369",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "tofes 1370",
+   "category": "bureaucracy",
+   "variants": []
+  },
+  {
+   "term": "vaad bayit",
+   "category": "bureaucracy",
+   "variants": [
+    "va'ad bayit"
+   ]
+  },
+  {
+   "term": "zikui",
+   "category": "bureaucracy",
+   "variants": [
+    "zikuih"
+   ]
+  },
+  {
+   "term": "dmei gan",
+   "category": "childcare",
+   "variants": []
+  },
+  {
+   "term": "gan chova",
+   "category": "childcare",
+   "variants": [
+    "gan chovah",
+    "gan khova",
+    "gan hova"
+   ]
+  },
+  {
+   "term": "hatzaga",
+   "category": "childcare",
+   "variants": [
+    "hatzagah",
+    "hatsaga",
+    "hazaga"
+   ]
+  },
+  {
+   "term": "hoda'a",
+   "category": "childcare",
+   "variants": [
+    "hodaa",
+    "hodaah"
+   ]
+  },
+  {
+   "term": "kadur",
+   "category": "childcare",
+   "variants": []
+  },
+  {
+   "term": "kaduregel",
+   "category": "childcare",
+   "variants": []
+  },
+  {
+   "term": "kadursal",
+   "category": "childcare",
+   "variants": []
+  },
+  {
+   "term": "luach zmanim",
+   "category": "childcare",
+   "variants": [
+    "luakh zmanim",
+    "luah zmanim"
+   ]
+  },
+  {
+   "term": "maon yom",
+   "category": "childcare",
+   "variants": []
+  },
+  {
+   "term": "matana",
+   "category": "childcare",
+   "variants": [
+    "matanah"
+   ]
+  },
+  {
+   "term": "mesiba",
+   "category": "childcare",
+   "variants": [
+    "mesibah"
+   ]
+  },
+  {
+   "term": "mishpachton",
+   "category": "childcare",
+   "variants": [
+    "mishpakhton",
+    "mishpahton"
+   ]
+  },
+  {
+   "term": "moadon",
+   "category": "childcare",
+   "variants": [
+    "mo'adon"
+   ]
+  },
+  {
+   "term": "peilut",
+   "category": "childcare",
+   "variants": []
+  },
+  {
+   "term": "pinkas",
+   "category": "childcare",
+   "variants": []
+  },
+  {
+   "term": "sadna",
+   "category": "childcare",
+   "variants": [
+    "sadnah"
+   ]
+  },
+  {
+   "term": "tachposet",
+   "category": "childcare",
+   "variants": [
+    "takhposet",
+    "tahposet"
+   ]
+  },
+  {
+   "term": "tza'atzua",
+   "category": "childcare",
+   "variants": [
+    "tzaatzua",
+    "tzaatzuah",
+    "tsaatsua",
+    "zaazua"
+   ]
+  },
+  {
+   "term": "tza'atzuim",
+   "category": "childcare",
+   "variants": [
+    "tzaatzuim",
+    "tsaatsuim",
+    "zaazuim"
+   ]
+  },
+  {
+   "term": "achi",
+   "category": "colloquial",
+   "variants": [
+    "achih",
+    "akhi",
+    "ahi"
+   ]
+  },
+  {
+   "term": "achla",
+   "category": "colloquial",
+   "variants": [
+    "achlah",
+    "akhla",
+    "ahla"
+   ]
+  },
+  {
+   "term": "achoti",
+   "category": "colloquial",
+   "variants": [
+    "achotih",
+    "akhoti",
+    "ahoti"
+   ]
+  },
+  {
+   "term": "achshav",
+   "category": "colloquial",
+   "variants": [
+    "akhshav",
+    "ahshav"
+   ]
+  },
+  {
+   "term": "af ehad",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "af paam",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "ahalan",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "ahoi",
+   "category": "colloquial",
+   "variants": [
+    "ahoih"
+   ]
+  },
+  {
+   "term": "al hapanim",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "aleichem shalom",
+   "category": "colloquial",
+   "variants": [
+    "aleikhem shalom",
+    "aleihem shalom"
+   ]
+  },
+  {
+   "term": "aruchat boker",
+   "category": "colloquial",
+   "variants": [
+    "arukhat boker",
+    "aruhat boker"
+   ]
+  },
+  {
+   "term": "aruchat erev",
+   "category": "colloquial",
+   "variants": [
+    "arukhat erev",
+    "aruhat erev"
+   ]
+  },
+  {
+   "term": "aruchat tzohorayim",
+   "category": "colloquial",
+   "variants": [
+    "arukhat tzohorayim",
+    "aruhat tzohorayim",
+    "aruchat tsohorayim",
+    "aruchat zohorayim"
+   ]
+  },
+  {
+   "term": "b'kitzur",
+   "category": "colloquial",
+   "variants": [
+    "bkitzur",
+    "bkitsur",
+    "bkizur"
+   ]
+  },
+  {
+   "term": "baali",
+   "category": "colloquial",
+   "variants": [
+    "baalih"
+   ]
+  },
+  {
+   "term": "bachur",
+   "category": "colloquial",
+   "variants": [
+    "bakhur",
+    "bahur"
+   ]
+  },
+  {
+   "term": "bachura",
+   "category": "colloquial",
+   "variants": [
+    "bachurah",
+    "bakhura",
+    "bahura"
+   ]
+  },
+  {
+   "term": "baruch hashem",
+   "category": "colloquial",
+   "variants": [
+    "barukh hashem",
+    "baruh hashem"
+   ]
+  },
+  {
+   "term": "basari",
+   "category": "colloquial",
+   "variants": [
+    "basarih"
+   ]
+  },
+  {
+   "term": "baz",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "be'emet",
+   "category": "colloquial",
+   "variants": [
+    "beemet"
+   ]
+  },
+  {
+   "term": "be'erech",
+   "category": "colloquial",
+   "variants": [
+    "beerech",
+    "beerec",
+    "beerekh",
+    "beereh"
+   ]
+  },
+  {
+   "term": "be'etzem",
+   "category": "colloquial",
+   "variants": [
+    "beetzem",
+    "beetsem",
+    "beezem"
+   ]
+  },
+  {
+   "term": "be'ikar",
+   "category": "colloquial",
+   "variants": [
+    "beikar"
+   ]
+  },
+  {
+   "term": "bediuk",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "bekarov",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "bekeitzur",
+   "category": "colloquial",
+   "variants": [
+    "bekeitsur",
+    "bekeizur"
+   ]
+  },
+  {
+   "term": "bichlal",
+   "category": "colloquial",
+   "variants": [
+    "bikhlal",
+    "bihlal"
+   ]
+  },
+  {
+   "term": "bo'i",
+   "category": "colloquial",
+   "variants": [
+    "boi",
+    "boih"
+   ]
+  },
+  {
+   "term": "bo'u",
+   "category": "colloquial",
+   "variants": [
+    "bou",
+    "bouh"
+   ]
+  },
+  {
+   "term": "boker",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "boker or",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "boker tov",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "chalavi",
+   "category": "colloquial",
+   "variants": [
+    "chalavih",
+    "khalavi",
+    "halavi"
+   ]
+  },
+  {
+   "term": "cham",
+   "category": "colloquial",
+   "variants": [
+    "kham",
+    "ham"
+   ]
+  },
+  {
+   "term": "chamud",
+   "category": "colloquial",
+   "variants": [
+    "khamud",
+    "hamud"
+   ]
+  },
+  {
+   "term": "chamuda",
+   "category": "colloquial",
+   "variants": [
+    "chamudah",
+    "khamuda",
+    "hamuda"
+   ]
+  },
+  {
+   "term": "chamutz",
+   "category": "colloquial",
+   "variants": [
+    "khamutz",
+    "hamutz",
+    "chamuts",
+    "chamuz"
+   ]
+  },
+  {
+   "term": "chatan",
+   "category": "colloquial",
+   "variants": [
+    "khatan",
+    "hatan"
+   ]
+  },
+  {
+   "term": "chaval",
+   "category": "colloquial",
+   "variants": [
+    "khaval",
+    "haval"
+   ]
+  },
+  {
+   "term": "chaval al hazman",
+   "category": "colloquial",
+   "variants": [
+    "khaval al hazman",
+    "haval al hazman"
+   ]
+  },
+  {
+   "term": "chaver",
+   "category": "colloquial",
+   "variants": [
+    "khaver",
+    "haver"
+   ]
+  },
+  {
+   "term": "chavera",
+   "category": "colloquial",
+   "variants": [
+    "chaverah",
+    "khavera",
+    "havera"
+   ]
+  },
+  {
+   "term": "chaverim",
+   "category": "colloquial",
+   "variants": [
+    "khaverim",
+    "haverim"
+   ]
+  },
+  {
+   "term": "chazak",
+   "category": "colloquial",
+   "variants": [
+    "khazak",
+    "hazak"
+   ]
+  },
+  {
+   "term": "chevra",
+   "category": "colloquial",
+   "variants": [
+    "chevrah",
+    "khevra",
+    "hevra"
+   ]
+  },
+  {
+   "term": "chevre",
+   "category": "colloquial",
+   "variants": [
+    "chevreh",
+    "khevre",
+    "hevre"
+   ]
+  },
+  {
+   "term": "chodesh",
+   "category": "colloquial",
+   "variants": [
+    "chodes",
+    "khodesh",
+    "hodesh"
+   ]
+  },
+  {
+   "term": "chodesh tov",
+   "category": "colloquial",
+   "variants": [
+    "khodesh tov",
+    "hodesh tov"
+   ]
+  },
+  {
+   "term": "dai",
+   "category": "colloquial",
+   "variants": [
+    "daih"
+   ]
+  },
+  {
+   "term": "daka",
+   "category": "colloquial",
+   "variants": [
+    "dakah"
+   ]
+  },
+  {
+   "term": "dod",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "doda",
+   "category": "colloquial",
+   "variants": [
+    "dodah"
+   ]
+  },
+  {
+   "term": "efshar",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "eize",
+   "category": "colloquial",
+   "variants": [
+    "eizeh"
+   ]
+  },
+  {
+   "term": "eize kef",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "eizo",
+   "category": "colloquial",
+   "variants": [
+    "eizoh"
+   ]
+  },
+  {
+   "term": "emet",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "erev",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "erev tov",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "etmol",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "gever",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "gveret",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "hakol tov",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "hayom",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "ima",
+   "category": "colloquial",
+   "variants": [
+    "imah"
+   ]
+  },
+  {
+   "term": "isha",
+   "category": "colloquial",
+   "variants": [
+    "ishah"
+   ]
+  },
+  {
+   "term": "ishti",
+   "category": "colloquial",
+   "variants": [
+    "ishtih"
+   ]
+  },
+  {
+   "term": "kafe",
+   "category": "colloquial",
+   "variants": [
+    "kafeh"
+   ]
+  },
+  {
+   "term": "kafe hafuch",
+   "category": "colloquial",
+   "variants": [
+    "kafe hafuc",
+    "kafe hafukh",
+    "kafe hafuh"
+   ]
+  },
+  {
+   "term": "kala",
+   "category": "colloquial",
+   "variants": [
+    "kallah",
+    "kalah"
+   ]
+  },
+  {
+   "term": "kapara",
+   "category": "colloquial",
+   "variants": [
+    "kaparah"
+   ]
+  },
+  {
+   "term": "kar",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "kaze",
+   "category": "colloquial",
+   "variants": [
+    "kazeh"
+   ]
+  },
+  {
+   "term": "kazot",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "ke'ilu",
+   "category": "colloquial",
+   "variants": [
+    "keilu",
+    "keiluh"
+   ]
+  },
+  {
+   "term": "kef",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "kol hakavod",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "kol paam",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "ktzat",
+   "category": "colloquial",
+   "variants": [
+    "ktsat",
+    "kzat"
+   ]
+  },
+  {
+   "term": "kvar",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "layla tov",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "lech",
+   "category": "colloquial",
+   "variants": [
+    "lec",
+    "lekh",
+    "leh"
+   ]
+  },
+  {
+   "term": "lechayim",
+   "category": "colloquial",
+   "variants": [
+    "lekhayim",
+    "lehayim"
+   ]
+  },
+  {
+   "term": "lechem",
+   "category": "colloquial",
+   "variants": [
+    "lekhem",
+    "lehem"
+   ]
+  },
+  {
+   "term": "lechi",
+   "category": "colloquial",
+   "variants": [
+    "lechih",
+    "lekhi",
+    "lehi"
+   ]
+  },
+  {
+   "term": "lechu",
+   "category": "colloquial",
+   "variants": [
+    "lechuh",
+    "lekhu",
+    "lehu"
+   ]
+  },
+  {
+   "term": "ma hadash",
+   "category": "colloquial",
+   "variants": [
+    "ma hadas"
+   ]
+  },
+  {
+   "term": "ma inyanim",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "ma kore",
+   "category": "colloquial",
+   "variants": [
+    "ma koreh"
+   ]
+  },
+  {
+   "term": "ma nishma",
+   "category": "colloquial",
+   "variants": [
+    "ma nishmah"
+   ]
+  },
+  {
+   "term": "ma pitom",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "ma shlomcha",
+   "category": "colloquial",
+   "variants": [
+    "ma shlomchah",
+    "ma shlomkha",
+    "ma shlomha"
+   ]
+  },
+  {
+   "term": "ma shlomech",
+   "category": "colloquial",
+   "variants": [
+    "ma shlomec",
+    "ma shlomekh",
+    "ma shlomeh"
+   ]
+  },
+  {
+   "term": "ma ze",
+   "category": "colloquial",
+   "variants": [
+    "ma zeh"
+   ]
+  },
+  {
+   "term": "machar",
+   "category": "colloquial",
+   "variants": [
+    "makhar",
+    "mahar"
+   ]
+  },
+  {
+   "term": "magniv",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "mamash",
+   "category": "colloquial",
+   "variants": [
+    "mamas"
+   ]
+  },
+  {
+   "term": "maspik",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "matok",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "mayim",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "mazal tov",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "mechutan",
+   "category": "colloquial",
+   "variants": [
+    "mekhutan",
+    "mehutan"
+   ]
+  },
+  {
+   "term": "mechutanim",
+   "category": "colloquial",
+   "variants": [
+    "mekhutanim",
+    "mehutanim"
+   ]
+  },
+  {
+   "term": "mehadrin",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "metzuyan",
+   "category": "colloquial",
+   "variants": [
+    "metsuyan",
+    "mezuyan"
+   ]
+  },
+  {
+   "term": "mitz",
+   "category": "colloquial",
+   "variants": [
+    "mits",
+    "miz"
+   ]
+  },
+  {
+   "term": "motek",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "nachon",
+   "category": "colloquial",
+   "variants": [
+    "naxon"
+   ]
+  },
+  {
+   "term": "neshama",
+   "category": "colloquial",
+   "variants": [
+    "neshamah"
+   ]
+  },
+  {
+   "term": "od paam",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "paam",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "paam achat",
+   "category": "colloquial",
+   "variants": [
+    "paam akhat",
+    "paam ahat"
+   ]
+  },
+  {
+   "term": "parve",
+   "category": "colloquial",
+   "variants": [
+    "parveh"
+   ]
+  },
+  {
+   "term": "pitom",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "pitzutz",
+   "category": "colloquial",
+   "variants": [
+    "pitsuts",
+    "pizuz"
+   ]
+  },
+  {
+   "term": "rega",
+   "category": "colloquial",
+   "variants": [
+    "regah"
+   ]
+  },
+  {
+   "term": "sababa",
+   "category": "colloquial",
+   "variants": [
+    "sababah"
+   ]
+  },
+  {
+   "term": "sha'a",
+   "category": "colloquial",
+   "variants": [
+    "shaa",
+    "sha-a",
+    "shaah"
+   ]
+  },
+  {
+   "term": "shalom aleichem",
+   "category": "colloquial",
+   "variants": [
+    "shalom aleikhem",
+    "shalom aleihem"
+   ]
+  },
+  {
+   "term": "shilshom",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "shniya",
+   "category": "colloquial",
+   "variants": [
+    "shniyah"
+   ]
+  },
+  {
+   "term": "shoko",
+   "category": "colloquial",
+   "variants": [
+    "shokoh"
+   ]
+  },
+  {
+   "term": "sof haderech",
+   "category": "colloquial",
+   "variants": [
+    "sof haderec",
+    "sof haderekh",
+    "sof hadereh"
+   ]
+  },
+  {
+   "term": "stam",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "ta'im",
+   "category": "colloquial",
+   "variants": [
+    "taim"
+   ]
+  },
+  {
+   "term": "taam",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "tachles",
+   "category": "colloquial",
+   "variants": [
+    "takhles",
+    "tahles"
+   ]
+  },
+  {
+   "term": "tafsik",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "tafsiki",
+   "category": "colloquial",
+   "variants": [
+    "tafsikih"
+   ]
+  },
+  {
+   "term": "tinok",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "tinoket",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "tov",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "tzohorayim",
+   "category": "colloquial",
+   "variants": [
+    "tsohorayim",
+    "zohorayim"
+   ]
+  },
+  {
+   "term": "tzom kal",
+   "category": "colloquial",
+   "variants": [
+    "tsom kal",
+    "zom kal"
+   ]
+  },
+  {
+   "term": "yadid",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "yadid nefesh",
+   "category": "colloquial",
+   "variants": [
+    "yadid nefes"
+   ]
+  },
+  {
+   "term": "yafeh",
+   "category": "colloquial",
+   "variants": [
+    "yafe"
+   ]
+  },
+  {
+   "term": "yaffa",
+   "category": "colloquial",
+   "variants": [
+    "yaffah"
+   ]
+  },
+  {
+   "term": "yalda",
+   "category": "colloquial",
+   "variants": [
+    "yaldah"
+   ]
+  },
+  {
+   "term": "yalla",
+   "category": "colloquial",
+   "variants": [
+    "yallah"
+   ]
+  },
+  {
+   "term": "yasher koach",
+   "category": "colloquial",
+   "variants": [
+    "yasher koac",
+    "yasher koakh",
+    "yasher koah"
+   ]
+  },
+  {
+   "term": "yeladim",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "yeled",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "yishar koach",
+   "category": "colloquial",
+   "variants": [
+    "yishar koac",
+    "yishar koakh",
+    "yishar koah"
+   ]
+  },
+  {
+   "term": "yofi",
+   "category": "colloquial",
+   "variants": [
+    "yofih"
+   ]
+  },
+  {
+   "term": "yom",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "zman",
+   "category": "colloquial",
+   "variants": []
+  },
+  {
+   "term": "yom aliyah",
+   "category": "commemoration",
+   "variants": [
+    "yom aliya"
+   ]
+  },
+  {
+   "term": "yom haatzmaut",
+   "category": "commemoration",
+   "variants": [
+    "yom ha'atzmaut",
+    "yom haatsmaut",
+    "yom haazmaut"
+   ]
+  },
+  {
+   "term": "yom hashoah",
+   "category": "commemoration",
+   "variants": [
+    "yom hashoa"
+   ]
+  },
+  {
+   "term": "yom hazikaron",
+   "category": "commemoration",
+   "variants": []
+  },
+  {
+   "term": "yom yerushalayim",
+   "category": "commemoration",
+   "variants": []
+  },
+  {
+   "term": "hazmana",
+   "category": "documents",
+   "variants": [
+    "hazmanah"
+   ]
+  },
+  {
+   "term": "iriya",
+   "category": "documents",
+   "variants": [
+    "iriyah"
+   ]
+  },
+  {
+   "term": "ishur avoda",
+   "category": "documents",
+   "variants": [
+    "ishur avodah"
+   ]
+  },
+  {
+   "term": "ishur knisa",
+   "category": "documents",
+   "variants": [
+    "ishur knisah"
+   ]
+  },
+  {
+   "term": "ishur yetzia",
+   "category": "documents",
+   "variants": [
+    "ishur yetziah",
+    "ishur yetsia",
+    "ishur yezia"
+   ]
+  },
+  {
+   "term": "mo'atza",
+   "category": "documents",
+   "variants": [
+    "moatza",
+    "moatzah",
+    "moatsa",
+    "moaza"
+   ]
+  },
+  {
+   "term": "rishayon",
+   "category": "documents",
+   "variants": []
+  },
+  {
+   "term": "rishayon bniya",
+   "category": "documents",
+   "variants": [
+    "rishayon bniyah"
+   ]
+  },
+  {
+   "term": "rishayon esek",
+   "category": "documents",
+   "variants": []
+  },
+  {
+   "term": "rishayon neshek",
+   "category": "documents",
+   "variants": []
+  },
+  {
+   "term": "rishayon rechev",
+   "category": "documents",
+   "variants": [
+    "rishayon rekhev",
+    "rishayon rehev"
+   ]
+  },
+  {
+   "term": "sal briut",
+   "category": "documents",
+   "variants": []
+  },
+  {
+   "term": "teudat ezrach",
+   "category": "documents",
+   "variants": [
+    "teudat ezrac",
+    "teudat ezrakh",
+    "teudat ezrah"
+   ]
+  },
+  {
+   "term": "teudat gerushin",
+   "category": "documents",
+   "variants": []
+  },
+  {
+   "term": "teudat lida",
+   "category": "documents",
+   "variants": [
+    "teudat lidah"
+   ]
+  },
+  {
+   "term": "teudat limudim",
+   "category": "documents",
+   "variants": []
+  },
+  {
+   "term": "teudat maavar",
+   "category": "documents",
+   "variants": [
+    "teudat ma'avar"
+   ]
+  },
+  {
+   "term": "teudat nisuin",
+   "category": "documents",
+   "variants": []
+  },
+  {
+   "term": "teudat petira",
+   "category": "documents",
+   "variants": [
+    "teudat petirah"
+   ]
+  },
+  {
+   "term": "teudat toshav",
+   "category": "documents",
+   "variants": []
+  },
+  {
+   "term": "teudat zehut",
+   "category": "documents",
+   "variants": []
+  },
+  {
+   "term": "bagrut",
+   "category": "education",
+   "variants": []
+  },
+  {
+   "term": "beit sefer",
+   "category": "education",
+   "variants": []
+  },
+  {
+   "term": "chugim",
+   "category": "education",
+   "variants": [
+    "khugim",
+    "hugim"
+   ]
+  },
+  {
+   "term": "gan",
+   "category": "education",
+   "variants": []
+  },
+  {
+   "term": "gan yeladim",
+   "category": "education",
+   "variants": []
+  },
+  {
+   "term": "ganenet",
+   "category": "education",
+   "variants": []
+  },
+  {
+   "term": "hakhanah",
+   "category": "education",
+   "variants": [
+    "hakhana",
+    "hachanah",
+    "hahanah"
+   ]
+  },
+  {
+   "term": "kitot",
+   "category": "education",
+   "variants": []
+  },
+  {
+   "term": "limudim",
+   "category": "education",
+   "variants": []
+  },
+  {
+   "term": "madrich",
+   "category": "education",
+   "variants": [
+    "madric",
+    "madrikh",
+    "madrih"
+   ]
+  },
+  {
+   "term": "madricha",
+   "category": "education",
+   "variants": [
+    "madrichah",
+    "madrikha",
+    "madriha"
+   ]
+  },
+  {
+   "term": "maon",
+   "category": "education",
+   "variants": [
+    "ma'on"
+   ]
+  },
+  {
+   "term": "maslul",
+   "category": "education",
+   "variants": []
+  },
+  {
+   "term": "matkonet",
+   "category": "education",
+   "variants": []
+  },
+  {
+   "term": "mechina",
+   "category": "education",
+   "variants": [
+    "mechinah",
+    "mekhina",
+    "mehina"
+   ]
+  },
+  {
+   "term": "megama",
+   "category": "education",
+   "variants": [
+    "megamah"
+   ]
+  },
+  {
+   "term": "mehanekh",
+   "category": "education",
+   "variants": [
+    "mehanek",
+    "mehanech",
+    "mehaneh"
+   ]
+  },
+  {
+   "term": "mehanekhet",
+   "category": "education",
+   "variants": [
+    "mehanechet",
+    "mehanehet"
+   ]
+  },
+  {
+   "term": "meitzav",
+   "category": "education",
+   "variants": [
+    "meitsav",
+    "meizav"
+   ]
+  },
+  {
+   "term": "menahel",
+   "category": "education",
+   "variants": []
+  },
+  {
+   "term": "menahelet",
+   "category": "education",
+   "variants": []
+  },
+  {
+   "term": "moed",
+   "category": "education",
+   "variants": []
+  },
+  {
+   "term": "moed bet",
+   "category": "education",
+   "variants": []
+  },
+  {
+   "term": "morah",
+   "category": "education",
+   "variants": [
+    "mora"
+   ]
+  },
+  {
+   "term": "moreh",
+   "category": "education",
+   "variants": [
+    "more"
+   ]
+  },
+  {
+   "term": "shiur",
+   "category": "education",
+   "variants": []
+  },
+  {
+   "term": "shiurim",
+   "category": "education",
+   "variants": []
+  },
+  {
+   "term": "targilim",
+   "category": "education",
+   "variants": []
+  },
+  {
+   "term": "teudat bagrut",
+   "category": "education",
+   "variants": []
+  },
+  {
+   "term": "tichon",
+   "category": "education",
+   "variants": [
+    "tikhon",
+    "tihon"
+   ]
+  },
+  {
+   "term": "tzaharon",
+   "category": "education",
+   "variants": [
+    "tsaharon",
+    "zaharon"
+   ]
+  },
+  {
+   "term": "tziyun",
+   "category": "education",
+   "variants": [
+    "tsiyun",
+    "ziyun"
+   ]
+  },
+  {
+   "term": "ulpan",
+   "category": "education",
+   "variants": []
+  },
+  {
+   "term": "adom",
+   "category": "emergency",
+   "variants": []
+  },
+  {
+   "term": "azaka",
+   "category": "emergency",
+   "variants": [
+    "azakah"
+   ]
+  },
+  {
+   "term": "bitachon",
+   "category": "emergency",
+   "variants": [
+    "bitakhon",
+    "bitahon"
+   ]
+  },
+  {
+   "term": "cheder madregot",
+   "category": "emergency",
+   "variants": [
+    "kheder madregot",
+    "heder madregot"
+   ]
+  },
+  {
+   "term": "cherum",
+   "category": "emergency",
+   "variants": [
+    "kherum",
+    "herum"
+   ]
+  },
+  {
+   "term": "chilutz",
+   "category": "emergency",
+   "variants": [
+    "khilutz",
+    "hilutz",
+    "chiluts",
+    "chiluz"
+   ]
+  },
+  {
+   "term": "chovesh",
+   "category": "emergency",
+   "variants": [
+    "choves",
+    "khovesh",
+    "hovesh"
+   ]
+  },
+  {
+   "term": "hatarah",
+   "category": "emergency",
+   "variants": [
+    "hatara"
+   ]
+  },
+  {
+   "term": "hatarah mukdemet",
+   "category": "emergency",
+   "variants": []
+  },
+  {
+   "term": "hatzalah",
+   "category": "emergency",
+   "variants": [
+    "hatzala",
+    "hatsala",
+    "hazala"
+   ]
+  },
+  {
+   "term": "ichud hatzalah",
+   "category": "emergency",
+   "variants": [
+    "ichud hatzala",
+    "ikhud hatzalah",
+    "ihud hatzalah",
+    "ichud hatsalah"
+   ]
+  },
+  {
+   "term": "kupat cholim",
+   "category": "emergency",
+   "variants": [
+    "kupat holim"
+   ]
+  },
+  {
+   "term": "mada",
+   "category": "emergency",
+   "variants": [
+    "madah"
+   ]
+  },
+  {
+   "term": "madregot",
+   "category": "emergency",
+   "variants": []
+  },
+  {
+   "term": "magen david adom",
+   "category": "emergency",
+   "variants": []
+  },
+  {
+   "term": "mamak",
+   "category": "emergency",
+   "variants": []
+  },
+  {
+   "term": "matzav cherum",
+   "category": "emergency",
+   "variants": [
+    "matzav kherum",
+    "matzav herum",
+    "matsav cherum",
+    "mazav cherum"
+   ]
+  },
+  {
+   "term": "merhav mugan",
+   "category": "emergency",
+   "variants": []
+  },
+  {
+   "term": "miklat tachton",
+   "category": "emergency",
+   "variants": [
+    "miklat takhton",
+    "miklat tahton"
+   ]
+  },
+  {
+   "term": "miklat tziburi",
+   "category": "emergency",
+   "variants": [
+    "miklat tziburih",
+    "miklat tsiburi",
+    "miklat ziburi"
+   ]
+  },
+  {
+   "term": "pigu'a",
+   "category": "emergency",
+   "variants": [
+    "pigua",
+    "piguah"
+   ]
+  },
+  {
+   "term": "pikud",
+   "category": "emergency",
+   "variants": []
+  },
+  {
+   "term": "pikud haoref",
+   "category": "emergency",
+   "variants": [
+    "pikud ha'oref"
+   ]
+  },
+  {
+   "term": "terem",
+   "category": "emergency",
+   "variants": []
+  },
+  {
+   "term": "tzeva",
+   "category": "emergency",
+   "variants": [
+    "tzevah",
+    "tseva",
+    "zeva"
+   ]
+  },
+  {
+   "term": "tzeva adom",
+   "category": "emergency",
+   "variants": [
+    "tseva adom",
+    "zeva adom"
+   ]
+  },
+  {
+   "term": "tzfira",
+   "category": "emergency",
+   "variants": [
+    "tzfirah",
+    "tsfira",
+    "zfira"
+   ]
+  },
+  {
+   "term": "yedidim",
+   "category": "emergency",
+   "variants": []
+  },
+  {
+   "term": "yeri",
+   "category": "emergency",
+   "variants": [
+    "yerih"
+   ]
+  },
+  {
+   "term": "aba",
+   "category": "family",
+   "variants": [
+    "abah"
+   ]
+  },
+  {
+   "term": "bat dod",
+   "category": "family",
+   "variants": []
+  },
+  {
+   "term": "ben dod",
+   "category": "family",
+   "variants": []
+  },
+  {
+   "term": "brit mila",
+   "category": "family",
+   "variants": [
+    "brit milah"
+   ]
+  },
+  {
+   "term": "chatuna",
+   "category": "family",
+   "variants": [
+    "chatunah",
+    "khatuna",
+    "hatuna"
+   ]
+  },
+  {
+   "term": "dodim",
+   "category": "family",
+   "variants": []
+  },
+  {
+   "term": "hesped",
+   "category": "family",
+   "variants": []
+  },
+  {
+   "term": "horim",
+   "category": "family",
+   "variants": []
+  },
+  {
+   "term": "mishpacha",
+   "category": "family",
+   "variants": [
+    "mishpachah",
+    "mishpakha",
+    "mishpaha"
+   ]
+  },
+  {
+   "term": "niftar",
+   "category": "family",
+   "variants": []
+  },
+  {
+   "term": "nisuin",
+   "category": "family",
+   "variants": []
+  },
+  {
+   "term": "saba",
+   "category": "family",
+   "variants": [
+    "sabah"
+   ]
+  },
+  {
+   "term": "savta",
+   "category": "family",
+   "variants": [
+    "savtah"
+   ]
+  },
+  {
+   "term": "shadchan",
+   "category": "family",
+   "variants": [
+    "shadkhan",
+    "shadhan"
+   ]
+  },
+  {
+   "term": "shalom bayit",
+   "category": "family",
+   "variants": []
+  },
+  {
+   "term": "shidduch",
+   "category": "family",
+   "variants": [
+    "shidduc",
+    "shiddukh",
+    "shidduh"
+   ]
+  },
+  {
+   "term": "yom huledet",
+   "category": "family",
+   "variants": []
+  },
+  {
+   "term": "amlaot",
+   "category": "finance",
+   "variants": []
+  },
+  {
+   "term": "arnona",
+   "category": "finance",
+   "variants": [
+    "arnonah"
+   ]
+  },
+  {
+   "term": "bituach briut",
+   "category": "finance",
+   "variants": [
+    "bituakh briut",
+    "bituah briut"
+   ]
+  },
+  {
+   "term": "bituach chaim",
+   "category": "finance",
+   "variants": [
+    "bituakh khaim",
+    "bituah haim"
+   ]
+  },
+  {
+   "term": "bituach chova",
+   "category": "finance",
+   "variants": [
+    "bituach chovah",
+    "bituakh khova",
+    "bituah hova"
+   ]
+  },
+  {
+   "term": "bituach leumi",
+   "category": "finance",
+   "variants": [
+    "bituach leumih",
+    "bituakh leumi",
+    "bituah leumi"
+   ]
+  },
+  {
+   "term": "bituach menhalim",
+   "category": "finance",
+   "variants": [
+    "bituakh menhalim",
+    "bituah menhalim"
+   ]
+  },
+  {
+   "term": "bituach nachasim",
+   "category": "finance",
+   "variants": [
+    "bituakh nakhasim",
+    "bituah nahasim"
+   ]
+  },
+  {
+   "term": "bituach tzad gimel",
+   "category": "finance",
+   "variants": [
+    "bituakh tzad gimel",
+    "bituah tzad gimel",
+    "bituach tsad gimel",
+    "bituach zad gimel"
+   ]
+  },
+  {
+   "term": "dmei avtala",
+   "category": "finance",
+   "variants": [
+    "dmei avtalah"
+   ]
+  },
+  {
+   "term": "dmei havraa",
+   "category": "finance",
+   "variants": [
+    "dmei havraah"
+   ]
+  },
+  {
+   "term": "dmei leida",
+   "category": "finance",
+   "variants": [
+    "dmei leidah"
+   ]
+  },
+  {
+   "term": "dmei machala",
+   "category": "finance",
+   "variants": [
+    "dmei machalah",
+    "dmei makhala",
+    "dmei mahala"
+   ]
+  },
+  {
+   "term": "dmei nihul",
+   "category": "finance",
+   "variants": []
+  },
+  {
+   "term": "dmei peilut",
+   "category": "finance",
+   "variants": []
+  },
+  {
+   "term": "hanacha",
+   "category": "finance",
+   "variants": [
+    "hanachah",
+    "hanakha",
+    "hanaha"
+   ]
+  },
+  {
+   "term": "heshbon chisachon",
+   "category": "finance",
+   "variants": [
+    "heshbon khisakhon",
+    "heshbon hisahon"
+   ]
+  },
+  {
+   "term": "heshbon ishi",
+   "category": "finance",
+   "variants": [
+    "heshbon ishih"
+   ]
+  },
+  {
+   "term": "heshbon iska",
+   "category": "finance",
+   "variants": [
+    "heshbon iskah"
+   ]
+  },
+  {
+   "term": "heshbon osek",
+   "category": "finance",
+   "variants": []
+  },
+  {
+   "term": "heshbonit mas",
+   "category": "finance",
+   "variants": []
+  },
+  {
+   "term": "heshbonit mas kabala",
+   "category": "finance",
+   "variants": [
+    "heshbonit mas kabalah"
+   ]
+  },
+  {
+   "term": "kabala",
+   "category": "finance",
+   "variants": [
+    "kabalah"
+   ]
+  },
+  {
+   "term": "keren hishtalmut",
+   "category": "finance",
+   "variants": []
+  },
+  {
+   "term": "keren pensia",
+   "category": "finance",
+   "variants": [
+    "keren pensiah"
+   ]
+  },
+  {
+   "term": "kitzvat yeladim",
+   "category": "finance",
+   "variants": [
+    "kitsvat yeladim",
+    "kizvat yeladim"
+   ]
+  },
+  {
+   "term": "kupat gemel",
+   "category": "finance",
+   "variants": []
+  },
+  {
+   "term": "kupat gemel lehashkaa",
+   "category": "finance",
+   "variants": [
+    "kupat gemel lehashkaah"
+   ]
+  },
+  {
+   "term": "kupat pensia",
+   "category": "finance",
+   "variants": [
+    "kupat pensiah"
+   ]
+  },
+  {
+   "term": "mas briut",
+   "category": "finance",
+   "variants": []
+  },
+  {
+   "term": "mas hachnasa",
+   "category": "finance",
+   "variants": [
+    "mas hachnasah",
+    "mas hakhnasa",
+    "mas hahnasa"
+   ]
+  },
+  {
+   "term": "nekudot zikui",
+   "category": "finance",
+   "variants": [
+    "nekudot zikuih"
+   ]
+  },
+  {
+   "term": "pikadon",
+   "category": "finance",
+   "variants": [
+    "pikuadon"
+   ]
+  },
+  {
+   "term": "ptur mas",
+   "category": "finance",
+   "variants": []
+  },
+  {
+   "term": "ribit lo tzmuda",
+   "category": "finance",
+   "variants": [
+    "ribit lo tzmudah",
+    "ribit lo tsmuda",
+    "ribit lo zmuda"
+   ]
+  },
+  {
+   "term": "ribit tzmuda",
+   "category": "finance",
+   "variants": [
+    "ribit tzmudah",
+    "ribit tsmuda",
+    "ribit zmuda"
+   ]
+  },
+  {
+   "term": "tofes",
+   "category": "finance",
+   "variants": []
+  },
+  {
+   "term": "tvia",
+   "category": "finance",
+   "variants": [
+    "tviah"
+   ]
+  },
+  {
+   "term": "zikui mas",
+   "category": "finance",
+   "variants": []
+  },
+  {
+   "term": "cholent",
+   "category": "food",
+   "variants": [
+    "kholent",
+    "holent"
+   ]
+  },
+  {
+   "term": "rugelach",
+   "category": "food",
+   "variants": [
+    "rugelac",
+    "rugelakh",
+    "rugelah"
+   ]
+  },
+  {
+   "term": "sabich",
+   "category": "food",
+   "variants": [
+    "sabic",
+    "sabikh",
+    "sabih"
+   ]
+  },
+  {
+   "term": "shawarma",
+   "category": "food",
+   "variants": [
+    "shawarmah"
+   ]
+  },
+  {
+   "term": "amba",
+   "category": "food_shopping",
+   "variants": [
+    "ambah"
+   ]
+  },
+  {
+   "term": "antrikot",
+   "category": "food_shopping",
+   "variants": []
+  },
+  {
+   "term": "azrieli",
+   "category": "food_shopping",
+   "variants": [
+    "azrielih"
+   ]
+  },
+  {
+   "term": "babaganoush",
+   "category": "food_shopping",
+   "variants": [
+    "babaganous"
+   ]
+  },
+  {
+   "term": "baklava",
+   "category": "food_shopping",
+   "variants": [
+    "baklavah"
+   ]
+  },
+  {
+   "term": "bamba",
+   "category": "food_shopping",
+   "variants": [
+    "bambah"
+   ]
+  },
+  {
+   "term": "beytza",
+   "category": "food_shopping",
+   "variants": [
+    "beytzah",
+    "beytsa",
+    "beyza"
+   ]
+  },
+  {
+   "term": "bisli",
+   "category": "food_shopping",
+   "variants": [
+    "bislih"
+   ]
+  },
+  {
+   "term": "botz",
+   "category": "food_shopping",
+   "variants": [
+    "boz"
+   ]
+  },
+  {
+   "term": "bourekas",
+   "category": "food_shopping",
+   "variants": []
+  },
+  {
+   "term": "cafe hafuch",
+   "category": "food_shopping",
+   "variants": [
+    "cafe hafuc",
+    "cafe hafukh",
+    "cafe hafuh"
+   ]
+  },
+  {
+   "term": "chamin",
+   "category": "food_shopping",
+   "variants": [
+    "khamin",
+    "hamin"
+   ]
+  },
+  {
+   "term": "chatzilim",
+   "category": "food_shopping",
+   "variants": [
+    "khatzilim",
+    "hatzilim",
+    "chatsilim",
+    "chazilim"
+   ]
+  },
+  {
+   "term": "chavita",
+   "category": "food_shopping",
+   "variants": [
+    "chavitah",
+    "khavita",
+    "havita"
+   ]
+  },
+  {
+   "term": "chummusia",
+   "category": "food_shopping",
+   "variants": [
+    "chummusiah",
+    "khummusia",
+    "hummusia"
+   ]
+  },
+  {
+   "term": "ful",
+   "category": "food_shopping",
+   "variants": []
+  },
+  {
+   "term": "ful medames",
+   "category": "food_shopping",
+   "variants": []
+  },
+  {
+   "term": "gvina levana",
+   "category": "food_shopping",
+   "variants": [
+    "gvina levanah"
+   ]
+  },
+  {
+   "term": "hafuch",
+   "category": "food_shopping",
+   "variants": [
+    "hafuc",
+    "hafukh",
+    "hafuh"
+   ]
+  },
+  {
+   "term": "halva",
+   "category": "food_shopping",
+   "variants": [
+    "halva'ah",
+    "halvaa",
+    "halvah"
+   ]
+  },
+  {
+   "term": "hamashbir",
+   "category": "food_shopping",
+   "variants": []
+  },
+  {
+   "term": "harif",
+   "category": "food_shopping",
+   "variants": []
+  },
+  {
+   "term": "hilbeh",
+   "category": "food_shopping",
+   "variants": [
+    "hilbe"
+   ]
+  },
+  {
+   "term": "ikra",
+   "category": "food_shopping",
+   "variants": [
+    "ikrah"
+   ]
+  },
+  {
+   "term": "itriyot",
+   "category": "food_shopping",
+   "variants": []
+  },
+  {
+   "term": "jachnun",
+   "category": "food_shopping",
+   "variants": [
+    "jakhnun",
+    "jahnun"
+   ]
+  },
+  {
+   "term": "kabanos",
+   "category": "food_shopping",
+   "variants": []
+  },
+  {
+   "term": "kadaif",
+   "category": "food_shopping",
+   "variants": []
+  },
+  {
+   "term": "kanyon",
+   "category": "food_shopping",
+   "variants": []
+  },
+  {
+   "term": "knafeh",
+   "category": "food_shopping",
+   "variants": [
+    "knafe"
+   ]
+  },
+  {
+   "term": "kneidlach",
+   "category": "food_shopping",
+   "variants": [
+    "kneidlac",
+    "kneidlakh",
+    "kneidlah"
+   ]
+  },
+  {
+   "term": "kolbo",
+   "category": "food_shopping",
+   "variants": [
+    "kolboh"
+   ]
+  },
+  {
+   "term": "krembo",
+   "category": "food_shopping",
+   "variants": [
+    "kremboh"
+   ]
+  },
+  {
+   "term": "kreplach",
+   "category": "food_shopping",
+   "variants": [
+    "kreplac",
+    "kreplakh",
+    "kreplah"
+   ]
+  },
+  {
+   "term": "ktzitzot",
+   "category": "food_shopping",
+   "variants": [
+    "ktsitsot",
+    "kzizot"
+   ]
+  },
+  {
+   "term": "kubaneh",
+   "category": "food_shopping",
+   "variants": [
+    "kubane"
+   ]
+  },
+  {
+   "term": "kuskus",
+   "category": "food_shopping",
+   "variants": []
+  },
+  {
+   "term": "lachmaniyot",
+   "category": "food_shopping",
+   "variants": [
+    "lakhmaniyot",
+    "lahmaniyot"
+   ]
+  },
+  {
+   "term": "lachuch",
+   "category": "food_shopping",
+   "variants": [
+    "lachuc",
+    "lakhukh",
+    "lahuh"
+   ]
+  },
+  {
+   "term": "lahoh",
+   "category": "food_shopping",
+   "variants": [
+    "laho"
+   ]
+  },
+  {
+   "term": "lecho",
+   "category": "food_shopping",
+   "variants": [
+    "lechoh",
+    "lekho",
+    "leho"
+   ]
+  },
+  {
+   "term": "lokshen",
+   "category": "food_shopping",
+   "variants": []
+  },
+  {
+   "term": "maafiya",
+   "category": "food_shopping",
+   "variants": [
+    "maafiyah"
+   ]
+  },
+  {
+   "term": "machsanei hashuk",
+   "category": "food_shopping",
+   "variants": [
+    "makhsanei hashuk",
+    "mahsanei hashuk"
+   ]
+  },
+  {
+   "term": "machsanei lahav",
+   "category": "food_shopping",
+   "variants": [
+    "makhsanei lahav",
+    "mahsanei lahav"
+   ]
+  },
+  {
+   "term": "majadra",
+   "category": "food_shopping",
+   "variants": [
+    "majadrah"
+   ]
+  },
+  {
+   "term": "malabi",
+   "category": "food_shopping",
+   "variants": [
+    "malabih"
+   ]
+  },
+  {
+   "term": "malawach",
+   "category": "food_shopping",
+   "variants": [
+    "malawac",
+    "malawakh",
+    "malawah"
+   ]
+  },
+  {
+   "term": "malha",
+   "category": "food_shopping",
+   "variants": [
+    "malhah"
+   ]
+  },
+  {
+   "term": "mamilla",
+   "category": "food_shopping",
+   "variants": [
+    "mamillah"
+   ]
+  },
+  {
+   "term": "marak",
+   "category": "food_shopping",
+   "variants": []
+  },
+  {
+   "term": "marak itriyot",
+   "category": "food_shopping",
+   "variants": []
+  },
+  {
+   "term": "marak yerek",
+   "category": "food_shopping",
+   "variants": []
+  },
+  {
+   "term": "matbucha",
+   "category": "food_shopping",
+   "variants": [
+    "matbuchah",
+    "matbukha",
+    "matbuha"
+   ]
+  },
+  {
+   "term": "mekupelet",
+   "category": "food_shopping",
+   "variants": []
+  },
+  {
+   "term": "meorav yerushalmi",
+   "category": "food_shopping",
+   "variants": [
+    "meorav yerushalmih"
+   ]
+  },
+  {
+   "term": "merguez",
+   "category": "food_shopping",
+   "variants": []
+  },
+  {
+   "term": "meurav yerushalmi",
+   "category": "food_shopping",
+   "variants": [
+    "meurav yerushalmih"
+   ]
+  },
+  {
+   "term": "miznon",
+   "category": "food_shopping",
+   "variants": []
+  },
+  {
+   "term": "msabbaha",
+   "category": "food_shopping",
+   "variants": [
+    "msabbahah"
+   ]
+  },
+  {
+   "term": "mujaddara",
+   "category": "food_shopping",
+   "variants": [
+    "mujaddarah"
+   ]
+  },
+  {
+   "term": "naknik",
+   "category": "food_shopping",
+   "variants": []
+  },
+  {
+   "term": "naknikiyot",
+   "category": "food_shopping",
+   "variants": []
+  },
+  {
+   "term": "nitzat haduvdevan",
+   "category": "food_shopping",
+   "variants": [
+    "nitsat haduvdevan",
+    "nizat haduvdevan"
+   ]
+  },
+  {
+   "term": "oznei haman",
+   "category": "food_shopping",
+   "variants": []
+  },
+  {
+   "term": "pargiot",
+   "category": "food_shopping",
+   "variants": []
+  },
+  {
+   "term": "pargit",
+   "category": "food_shopping",
+   "variants": []
+  },
+  {
+   "term": "pastrama",
+   "category": "food_shopping",
+   "variants": [
+    "pastramah"
+   ]
+  },
+  {
+   "term": "pesek zman",
+   "category": "food_shopping",
+   "variants": []
+  },
+  {
+   "term": "pitzutzia",
+   "category": "food_shopping",
+   "variants": [
+    "pitzutziah",
+    "pitsutsia",
+    "pizuzia"
+   ]
+  },
+  {
+   "term": "ptitim",
+   "category": "food_shopping",
+   "variants": []
+  },
+  {
+   "term": "pulke",
+   "category": "food_shopping",
+   "variants": [
+    "pulkeh"
+   ]
+  },
+  {
+   "term": "salat chatzilim",
+   "category": "food_shopping",
+   "variants": [
+    "salat khatzilim",
+    "salat hatzilim",
+    "salat chatsilim",
+    "salat chazilim"
+   ]
+  },
+  {
+   "term": "salat katzutz",
+   "category": "food_shopping",
+   "variants": [
+    "salat katsuts",
+    "salat kazuz"
+   ]
+  },
+  {
+   "term": "salat yerakot",
+   "category": "food_shopping",
+   "variants": []
+  },
+  {
+   "term": "salatim",
+   "category": "food_shopping",
+   "variants": []
+  },
+  {
+   "term": "sambusak",
+   "category": "food_shopping",
+   "variants": []
+  },
+  {
+   "term": "sarona",
+   "category": "food_shopping",
+   "variants": [
+    "saronah"
+   ]
+  },
+  {
+   "term": "shakshuka",
+   "category": "food_shopping",
+   "variants": [
+    "shakshukah"
+   ]
+  },
+  {
+   "term": "shamenet",
+   "category": "food_shopping",
+   "variants": []
+  },
+  {
+   "term": "sharona",
+   "category": "food_shopping",
+   "variants": [
+    "sharonah"
+   ]
+  },
+  {
+   "term": "shipud",
+   "category": "food_shopping",
+   "variants": []
+  },
+  {
+   "term": "shishlik",
+   "category": "food_shopping",
+   "variants": []
+  },
+  {
+   "term": "shnitzel",
+   "category": "food_shopping",
+   "variants": [
+    "shnitsel",
+    "shnizel"
+   ]
+  },
+  {
+   "term": "shoko b'sakit",
+   "category": "food_shopping",
+   "variants": [
+    "shoko bsakit"
+   ]
+  },
+  {
+   "term": "shuk hacarmel",
+   "category": "food_shopping",
+   "variants": []
+  },
+  {
+   "term": "shuk hanamal",
+   "category": "food_shopping",
+   "variants": []
+  },
+  {
+   "term": "shuk hapishpeshim",
+   "category": "food_shopping",
+   "variants": []
+  },
+  {
+   "term": "shuk hatikva",
+   "category": "food_shopping",
+   "variants": [
+    "shuk hatikvah"
+   ]
+  },
+  {
+   "term": "shuk sarona",
+   "category": "food_shopping",
+   "variants": [
+    "shuk saronah"
+   ]
+  },
+  {
+   "term": "sinta",
+   "category": "food_shopping",
+   "variants": [
+    "sintah"
+   ]
+  },
+  {
+   "term": "skhug",
+   "category": "food_shopping",
+   "variants": [
+    "schug",
+    "shug"
+   ]
+  },
+  {
+   "term": "sufganiya",
+   "category": "food_shopping",
+   "variants": [
+    "sufganiyah"
+   ]
+  },
+  {
+   "term": "sufganiyot",
+   "category": "food_shopping",
+   "variants": []
+  },
+  {
+   "term": "taramosalata",
+   "category": "food_shopping",
+   "variants": [
+    "taramosalatah"
+   ]
+  },
+  {
+   "term": "techina",
+   "category": "food_shopping",
+   "variants": [
+    "techinah",
+    "tekhina",
+    "tehina"
+   ]
+  },
+  {
+   "term": "tiv taam",
+   "category": "food_shopping",
+   "variants": []
+  },
+  {
+   "term": "tzarchania",
+   "category": "food_shopping",
+   "variants": [
+    "tzarchaniah",
+    "tzarkhania",
+    "tzarhania",
+    "tsarchania"
+   ]
+  },
+  {
+   "term": "tzonit",
+   "category": "food_shopping",
+   "variants": [
+    "tsonit",
+    "zonit"
+   ]
+  },
+  {
+   "term": "yeinot bitan",
+   "category": "food_shopping",
+   "variants": []
+  },
+  {
+   "term": "yochananof",
+   "category": "food_shopping",
+   "variants": [
+    "yokhananof",
+    "yohananof"
+   ]
+  },
+  {
+   "term": "zhug",
+   "category": "food_shopping",
+   "variants": []
+  },
+  {
+   "term": "balagan",
+   "category": "general",
+   "variants": []
+  },
+  {
+   "term": "chool",
+   "category": "general",
+   "variants": [
+    "khool",
+    "hool"
+   ]
+  },
+  {
+   "term": "matzav",
+   "category": "general",
+   "variants": [
+    "matsav",
+    "mazav"
+   ]
+  },
+  {
+   "term": "beit din",
+   "category": "government",
+   "variants": []
+  },
+  {
+   "term": "beit mishpat",
+   "category": "government",
+   "variants": []
+  },
+  {
+   "term": "lishkat ta'asuka",
+   "category": "government",
+   "variants": [
+    "lishkat taasuka",
+    "lishkat taasukah"
+   ]
+  },
+  {
+   "term": "magav",
+   "category": "government",
+   "variants": []
+  },
+  {
+   "term": "meches",
+   "category": "government",
+   "variants": [
+    "mekhes",
+    "mehes"
+   ]
+  },
+  {
+   "term": "mishtara",
+   "category": "government",
+   "variants": [
+    "mishtarah"
+   ]
+  },
+  {
+   "term": "misrad ha'aliyah",
+   "category": "government",
+   "variants": [
+    "misrad haaliyah",
+    "misrad ha-aliyah",
+    "misrad haaliya"
+   ]
+  },
+  {
+   "term": "misrad ha'avoda",
+   "category": "government",
+   "variants": [
+    "misrad haavoda",
+    "misrad ha-avoda",
+    "misrad haavodah"
+   ]
+  },
+  {
+   "term": "misrad ha'energiya",
+   "category": "government",
+   "variants": [
+    "misrad haenergiya",
+    "misrad ha-energiya",
+    "misrad haenergiyah"
+   ]
+  },
+  {
+   "term": "misrad ha'otzar",
+   "category": "government",
+   "variants": [
+    "misrad haotzar",
+    "misrad ha-otzar",
+    "misrad haotsar",
+    "misrad haozar"
+   ]
+  },
+  {
+   "term": "misrad habitachon",
+   "category": "government",
+   "variants": [
+    "misrad habitakhon",
+    "misrad habitahon"
+   ]
+  },
+  {
+   "term": "misrad habriut",
+   "category": "government",
+   "variants": []
+  },
+  {
+   "term": "misrad hachaklaut",
+   "category": "government",
+   "variants": [
+    "misrad hakhaklaut",
+    "misrad hahaklaut"
+   ]
+  },
+  {
+   "term": "misrad hachinuch",
+   "category": "government",
+   "variants": [
+    "misrad hachinuc",
+    "misrad hakhinukh",
+    "misrad hahinuh"
+   ]
+  },
+  {
+   "term": "misrad hachutz",
+   "category": "government",
+   "variants": [
+    "misrad hakhutz",
+    "misrad hahutz",
+    "misrad hachuts",
+    "misrad hachuz"
+   ]
+  },
+  {
+   "term": "misrad hadatot",
+   "category": "government",
+   "variants": []
+  },
+  {
+   "term": "misrad hakalkala",
+   "category": "government",
+   "variants": [
+    "misrad hakalkalah"
+   ]
+  },
+  {
+   "term": "misrad haklita",
+   "category": "government",
+   "variants": [
+    "misrad haklitah"
+   ]
+  },
+  {
+   "term": "misrad hamada",
+   "category": "government",
+   "variants": [
+    "misrad hamadah"
+   ]
+  },
+  {
+   "term": "misrad hamishpatim",
+   "category": "government",
+   "variants": []
+  },
+  {
+   "term": "misrad hapnim",
+   "category": "government",
+   "variants": []
+  },
+  {
+   "term": "misrad harevacha",
+   "category": "government",
+   "variants": [
+    "misrad harevachah",
+    "misrad harevakha",
+    "misrad harevaha"
+   ]
+  },
+  {
+   "term": "misrad hashikun",
+   "category": "government",
+   "variants": []
+  },
+  {
+   "term": "misrad hasport",
+   "category": "government",
+   "variants": []
+  },
+  {
+   "term": "misrad hasviva",
+   "category": "government",
+   "variants": [
+    "misrad hasvivah"
+   ]
+  },
+  {
+   "term": "misrad hatachbura",
+   "category": "government",
+   "variants": [
+    "misrad hatachburah",
+    "misrad hatakhbura",
+    "misrad hatahbura"
+   ]
+  },
+  {
+   "term": "misrad hatarbut",
+   "category": "government",
+   "variants": []
+  },
+  {
+   "term": "misrad hatayarut",
+   "category": "government",
+   "variants": []
+  },
+  {
+   "term": "rabanut",
+   "category": "government",
+   "variants": [
+    "rabbanut"
+   ]
+  },
+  {
+   "term": "rashut ha'atikot",
+   "category": "government",
+   "variants": [
+    "rashut haatikot",
+    "rashut ha-atikot"
+   ]
+  },
+  {
+   "term": "rashut hachashmal",
+   "category": "government",
+   "variants": [
+    "rashut hakhashmal",
+    "rashut hahashmal"
+   ]
+  },
+  {
+   "term": "rashut hadarachim",
+   "category": "government",
+   "variants": [
+    "rashut hadarakhim",
+    "rashut hadarahim"
+   ]
+  },
+  {
+   "term": "rashut hamayim",
+   "category": "government",
+   "variants": []
+  },
+  {
+   "term": "rashut hamisim",
+   "category": "government",
+   "variants": []
+  },
+  {
+   "term": "rashut hanamalim",
+   "category": "government",
+   "variants": []
+  },
+  {
+   "term": "rashut hashiddur",
+   "category": "government",
+   "variants": []
+  },
+  {
+   "term": "rashut hateufa",
+   "category": "government",
+   "variants": [
+    "rashut hateufah"
+   ]
+  },
+  {
+   "term": "rashut hateva vehaganim",
+   "category": "government",
+   "variants": []
+  },
+  {
+   "term": "rashut lehaganat hatzarchan",
+   "category": "government",
+   "variants": [
+    "rashut lehaganat hatzarkhan",
+    "rashut lehaganat hatzarhan",
+    "rashut lehaganat hatsarchan",
+    "rashut lehaganat hazarchan"
+   ]
+  },
+  {
+   "term": "shabak",
+   "category": "government",
+   "variants": []
+  },
+  {
+   "term": "achot",
+   "category": "health",
+   "variants": [
+    "akhot",
+    "ahot"
+   ]
+  },
+  {
+   "term": "atzirut",
+   "category": "health",
+   "variants": [
+    "atsirut",
+    "azirut"
+   ]
+  },
+  {
+   "term": "bdika",
+   "category": "health",
+   "variants": [
+    "bdikah"
+   ]
+  },
+  {
+   "term": "bdikat dam",
+   "category": "health",
+   "variants": []
+  },
+  {
+   "term": "bdikat shten",
+   "category": "health",
+   "variants": []
+  },
+  {
+   "term": "bikur cholim",
+   "category": "health",
+   "variants": [
+    "bikur kholim",
+    "bikur holim"
+   ]
+  },
+  {
+   "term": "bituach mashlim",
+   "category": "health",
+   "variants": [
+    "bituakh mashlim",
+    "bituah mashlim"
+   ]
+  },
+  {
+   "term": "bituach siud",
+   "category": "health",
+   "variants": [
+    "bituakh siud",
+    "bituah siud"
+   ]
+  },
+  {
+   "term": "chadar lida",
+   "category": "health",
+   "variants": [
+    "chadar lidah",
+    "khadar lida",
+    "hadar lida"
+   ]
+  },
+  {
+   "term": "chisun",
+   "category": "health",
+   "variants": [
+    "khisun",
+    "hisun"
+   ]
+  },
+  {
+   "term": "chisunim",
+   "category": "health",
+   "variants": [
+    "khisunim",
+    "hisunim"
+   ]
+  },
+  {
+   "term": "cholah",
+   "category": "health",
+   "variants": [
+    "chola",
+    "kholah",
+    "holah"
+   ]
+  },
+  {
+   "term": "choleh",
+   "category": "health",
+   "variants": [
+    "chole",
+    "kholeh",
+    "holeh"
+   ]
+  },
+  {
+   "term": "chom",
+   "category": "health",
+   "variants": [
+    "khom",
+    "hom"
+   ]
+  },
+  {
+   "term": "clalit",
+   "category": "health",
+   "variants": []
+  },
+  {
+   "term": "daleket",
+   "category": "health",
+   "variants": []
+  },
+  {
+   "term": "dgima",
+   "category": "health",
+   "variants": [
+    "dgimah"
+   ]
+  },
+  {
+   "term": "ginekolog",
+   "category": "health",
+   "variants": []
+  },
+  {
+   "term": "hardama",
+   "category": "health",
+   "variants": [
+    "hardamah"
+   ]
+  },
+  {
+   "term": "herayon",
+   "category": "health",
+   "variants": []
+  },
+  {
+   "term": "heskem",
+   "category": "health",
+   "variants": []
+  },
+  {
+   "term": "hit-hayvut",
+   "category": "health",
+   "variants": []
+  },
+  {
+   "term": "horaat keva",
+   "category": "health",
+   "variants": [
+    "horaat kevah"
+   ]
+  },
+  {
+   "term": "infuzia",
+   "category": "health",
+   "variants": [
+    "infuziah"
+   ]
+  },
+  {
+   "term": "ishur",
+   "category": "health",
+   "variants": []
+  },
+  {
+   "term": "kadurim",
+   "category": "health",
+   "variants": []
+  },
+  {
+   "term": "kapsulot",
+   "category": "health",
+   "variants": []
+  },
+  {
+   "term": "ke'ev",
+   "category": "health",
+   "variants": [
+    "keev"
+   ]
+  },
+  {
+   "term": "leshka",
+   "category": "health",
+   "variants": [
+    "leshkah"
+   ]
+  },
+  {
+   "term": "leumit",
+   "category": "health",
+   "variants": []
+  },
+  {
+   "term": "lidah",
+   "category": "health",
+   "variants": [
+    "lida"
+   ]
+  },
+  {
+   "term": "mahlah",
+   "category": "health",
+   "variants": [
+    "mahla"
+   ]
+  },
+  {
+   "term": "mashcha",
+   "category": "health",
+   "variants": [
+    "mashchah",
+    "mashkha",
+    "mashha"
+   ]
+  },
+  {
+   "term": "mashlim",
+   "category": "health",
+   "variants": []
+  },
+  {
+   "term": "mazkira",
+   "category": "health",
+   "variants": [
+    "mazkirah"
+   ]
+  },
+  {
+   "term": "merkaz refui",
+   "category": "health",
+   "variants": [
+    "merkaz refuih"
+   ]
+  },
+  {
+   "term": "metapelet",
+   "category": "health",
+   "variants": []
+  },
+  {
+   "term": "meuhedet",
+   "category": "health",
+   "variants": []
+  },
+  {
+   "term": "mirpaa",
+   "category": "health",
+   "variants": [
+    "mirpaah"
+   ]
+  },
+  {
+   "term": "mirsham",
+   "category": "health",
+   "variants": []
+  },
+  {
+   "term": "mirshamim",
+   "category": "health",
+   "variants": []
+  },
+  {
+   "term": "mushlam",
+   "category": "health",
+   "variants": []
+  },
+  {
+   "term": "nazelet",
+   "category": "health",
+   "variants": []
+  },
+  {
+   "term": "nifga",
+   "category": "health",
+   "variants": [
+    "nifgah"
+   ]
+  },
+  {
+   "term": "nifgei evra",
+   "category": "health",
+   "variants": [
+    "nifgei evrah"
+   ]
+  },
+  {
+   "term": "nituach",
+   "category": "health",
+   "variants": [
+    "nituac",
+    "nituakh",
+    "nituah"
+   ]
+  },
+  {
+   "term": "ptzua",
+   "category": "health",
+   "variants": [
+    "ptzuah",
+    "ptsua",
+    "pzua"
+   ]
+  },
+  {
+   "term": "sal habriut",
+   "category": "health",
+   "variants": []
+  },
+  {
+   "term": "shilshul",
+   "category": "health",
+   "variants": []
+  },
+  {
+   "term": "shinayim",
+   "category": "health",
+   "variants": []
+  },
+  {
+   "term": "shten",
+   "category": "health",
+   "variants": []
+  },
+  {
+   "term": "siud",
+   "category": "health",
+   "variants": []
+  },
+  {
+   "term": "tachboshet",
+   "category": "health",
+   "variants": [
+    "takhboshet",
+    "tahboshet"
+   ]
+  },
+  {
+   "term": "tipat halav",
+   "category": "health",
+   "variants": []
+  },
+  {
+   "term": "tipot",
+   "category": "health",
+   "variants": []
+  },
+  {
+   "term": "tofes 17",
+   "category": "health",
+   "variants": []
+  },
+  {
+   "term": "trufa",
+   "category": "health",
+   "variants": [
+    "trufah"
+   ]
+  },
+  {
+   "term": "trufot",
+   "category": "health",
+   "variants": []
+  },
+  {
+   "term": "tviot",
+   "category": "health",
+   "variants": []
+  },
+  {
+   "term": "tviya",
+   "category": "health",
+   "variants": [
+    "tviyah"
+   ]
+  },
+  {
+   "term": "tzilum",
+   "category": "health",
+   "variants": [
+    "tsilum",
+    "zilum"
+   ]
+  },
+  {
+   "term": "tzilum raentgen",
+   "category": "health",
+   "variants": [
+    "tsilum raentgen",
+    "zilum raentgen"
+   ]
+  },
+  {
+   "term": "yoledet",
+   "category": "health",
+   "variants": []
+  },
+  {
+   "term": "zihum",
+   "category": "health",
+   "variants": []
+  },
+  {
+   "term": "zrika",
+   "category": "health",
+   "variants": [
+    "zrikah"
+   ]
+  },
+  {
+   "term": "bayit",
+   "category": "home",
+   "variants": []
+  },
+  {
+   "term": "machsan",
+   "category": "home",
+   "variants": [
+    "makhsan",
+    "mahsan"
+   ]
+  },
+  {
+   "term": "sherutim",
+   "category": "home",
+   "variants": []
+  },
+  {
+   "term": "ambatya",
+   "category": "home_utilities",
+   "variants": [
+    "ambatyah"
+   ]
+  },
+  {
+   "term": "baal habayit",
+   "category": "home_utilities",
+   "variants": []
+  },
+  {
+   "term": "baalat habayit",
+   "category": "home_utilities",
+   "variants": []
+  },
+  {
+   "term": "bakbuk",
+   "category": "home_utilities",
+   "variants": []
+  },
+  {
+   "term": "balon gaz",
+   "category": "home_utilities",
+   "variants": []
+  },
+  {
+   "term": "berez",
+   "category": "home_utilities",
+   "variants": []
+  },
+  {
+   "term": "bituach bayit",
+   "category": "home_utilities",
+   "variants": [
+    "bituakh bayit",
+    "bituah bayit"
+   ]
+  },
+  {
+   "term": "bituach mivne",
+   "category": "home_utilities",
+   "variants": [
+    "bituach mivneh",
+    "bituakh mivne",
+    "bituah mivne"
+   ]
+  },
+  {
+   "term": "chavis",
+   "category": "home_utilities",
+   "variants": [
+    "khavis",
+    "havis"
+   ]
+  },
+  {
+   "term": "chevrat hashmal",
+   "category": "home_utilities",
+   "variants": [
+    "khevrat hashmal",
+    "hevrat hashmal"
+   ]
+  },
+  {
+   "term": "chozeh sachirut",
+   "category": "home_utilities",
+   "variants": [
+    "khozeh sakhirut",
+    "hozeh sahirut"
+   ]
+  },
+  {
+   "term": "dira",
+   "category": "home_utilities",
+   "variants": [
+    "dirah"
+   ]
+  },
+  {
+   "term": "dirot",
+   "category": "home_utilities",
+   "variants": []
+  },
+  {
+   "term": "dli",
+   "category": "home_utilities",
+   "variants": [
+    "dlih"
+   ]
+  },
+  {
+   "term": "dud hashmal",
+   "category": "home_utilities",
+   "variants": []
+  },
+  {
+   "term": "dud shemesh",
+   "category": "home_utilities",
+   "variants": [
+    "dud shemes"
+   ]
+  },
+  {
+   "term": "hashmal",
+   "category": "home_utilities",
+   "variants": []
+  },
+  {
+   "term": "hotzaot",
+   "category": "home_utilities",
+   "variants": [
+    "hotsaot",
+    "hozaot"
+   ]
+  },
+  {
+   "term": "kaf",
+   "category": "home_utilities",
+   "variants": []
+  },
+  {
+   "term": "kise",
+   "category": "home_utilities",
+   "variants": [
+    "kiseh"
+   ]
+  },
+  {
+   "term": "kiyor",
+   "category": "home_utilities",
+   "variants": []
+  },
+  {
+   "term": "kos",
+   "category": "home_utilities",
+   "variants": []
+  },
+  {
+   "term": "kumkum",
+   "category": "home_utilities",
+   "variants": []
+  },
+  {
+   "term": "machavat",
+   "category": "home_utilities",
+   "variants": [
+    "makhavat",
+    "mahavat"
+   ]
+  },
+  {
+   "term": "machbes",
+   "category": "home_utilities",
+   "variants": [
+    "makhbes",
+    "mahbes"
+   ]
+  },
+  {
+   "term": "machbren",
+   "category": "home_utilities",
+   "variants": [
+    "makhbren",
+    "mahbren"
+   ]
+  },
+  {
+   "term": "madad",
+   "category": "home_utilities",
+   "variants": []
+  },
+  {
+   "term": "magevet",
+   "category": "home_utilities",
+   "variants": []
+  },
+  {
+   "term": "mamad",
+   "category": "home_utilities",
+   "variants": []
+  },
+  {
+   "term": "mas rechisha",
+   "category": "home_utilities",
+   "variants": [
+    "mas rechishah",
+    "mas rekhisha",
+    "mas rehisha"
+   ]
+  },
+  {
+   "term": "matate",
+   "category": "home_utilities",
+   "variants": [
+    "matateh"
+   ]
+  },
+  {
+   "term": "mayim chamim",
+   "category": "home_utilities",
+   "variants": [
+    "mayim khamim",
+    "mayim hamim"
+   ]
+  },
+  {
+   "term": "mazgan",
+   "category": "home_utilities",
+   "variants": []
+  },
+  {
+   "term": "mazleg",
+   "category": "home_utilities",
+   "variants": []
+  },
+  {
+   "term": "mechonat keelim",
+   "category": "home_utilities",
+   "variants": [
+    "mekhonat keelim",
+    "mehonat keelim"
+   ]
+  },
+  {
+   "term": "mechonat kvisa",
+   "category": "home_utilities",
+   "variants": [
+    "mechonat kvisah",
+    "mekhonat kvisa",
+    "mehonat kvisa"
+   ]
+  },
+  {
+   "term": "mekarer",
+   "category": "home_utilities",
+   "variants": []
+  },
+  {
+   "term": "mekorot",
+   "category": "home_utilities",
+   "variants": []
+  },
+  {
+   "term": "meyabesh",
+   "category": "home_utilities",
+   "variants": [
+    "meyabes"
+   ]
+  },
+  {
+   "term": "michzur",
+   "category": "home_utilities",
+   "variants": [
+    "mikhzur",
+    "mihzur"
+   ]
+  },
+  {
+   "term": "miklat",
+   "category": "home_utilities",
+   "variants": []
+  },
+  {
+   "term": "miklechot",
+   "category": "home_utilities",
+   "variants": [
+    "miklekhot",
+    "miklehot"
+   ]
+  },
+  {
+   "term": "mikror",
+   "category": "home_utilities",
+   "variants": []
+  },
+  {
+   "term": "mirpeset",
+   "category": "home_utilities",
+   "variants": []
+  },
+  {
+   "term": "mita",
+   "category": "home_utilities",
+   "variants": [
+    "mitah"
+   ]
+  },
+  {
+   "term": "mitbach",
+   "category": "home_utilities",
+   "variants": [
+    "mitbac",
+    "mitbakh",
+    "mitbah"
+   ]
+  },
+  {
+   "term": "mizron",
+   "category": "home_utilities",
+   "variants": []
+  },
+  {
+   "term": "nura",
+   "category": "home_utilities",
+   "variants": [
+    "nurah"
+   ]
+  },
+  {
+   "term": "pach ashpa",
+   "category": "home_utilities",
+   "variants": [
+    "pach ashpah",
+    "pakh ashpa",
+    "pah ashpa"
+   ]
+  },
+  {
+   "term": "sachirut",
+   "category": "home_utilities",
+   "variants": [
+    "sakhirut",
+    "sahirut"
+   ]
+  },
+  {
+   "term": "sakin",
+   "category": "home_utilities",
+   "variants": []
+  },
+  {
+   "term": "sapa",
+   "category": "home_utilities",
+   "variants": [
+    "sapah"
+   ]
+  },
+  {
+   "term": "sefel",
+   "category": "home_utilities",
+   "variants": []
+  },
+  {
+   "term": "sheka",
+   "category": "home_utilities",
+   "variants": [
+    "shekah"
+   ]
+  },
+  {
+   "term": "shulchan",
+   "category": "home_utilities",
+   "variants": [
+    "shulkhan",
+    "shulhan"
+   ]
+  },
+  {
+   "term": "tanur",
+   "category": "home_utilities",
+   "variants": []
+  },
+  {
+   "term": "teka",
+   "category": "home_utilities",
+   "variants": [
+    "tekah"
+   ]
+  },
+  {
+   "term": "tzalachat",
+   "category": "home_utilities",
+   "variants": [
+    "tzalakhat",
+    "tzalahat",
+    "tsalachat",
+    "zalachat"
+   ]
+  },
+  {
+   "term": "tzinor",
+   "category": "home_utilities",
+   "variants": [
+    "tsinor",
+    "zinor"
+   ]
+  },
+  {
+   "term": "tzintzenet",
+   "category": "home_utilities",
+   "variants": [
+    "tsintsenet",
+    "zinzenet"
+   ]
+  },
+  {
+   "term": "darkon",
+   "category": "immigration",
+   "variants": []
+  },
+  {
+   "term": "diyur",
+   "category": "immigration",
+   "variants": []
+  },
+  {
+   "term": "ezrach",
+   "category": "immigration",
+   "variants": [
+    "ezrac",
+    "ezrakh",
+    "ezrah"
+   ]
+  },
+  {
+   "term": "harshama",
+   "category": "immigration",
+   "variants": [
+    "harshamah"
+   ]
+  },
+  {
+   "term": "histaglut",
+   "category": "immigration",
+   "variants": []
+  },
+  {
+   "term": "kitzbat yeladim",
+   "category": "immigration",
+   "variants": [
+    "kitsbat yeladim",
+    "kizbat yeladim"
+   ]
+  },
+  {
+   "term": "klita",
+   "category": "immigration",
+   "variants": [
+    "klitah"
+   ]
+  },
+  {
+   "term": "merkaz klita",
+   "category": "immigration",
+   "variants": [
+    "merkaz klitah"
+   ]
+  },
+  {
+   "term": "misrad",
+   "category": "immigration",
+   "variants": []
+  },
+  {
+   "term": "olah",
+   "category": "immigration",
+   "variants": [
+    "ola"
+   ]
+  },
+  {
+   "term": "oleh chadash",
+   "category": "immigration",
+   "variants": [
+    "oleh chadas",
+    "oleh khadash",
+    "oleh hadash"
+   ]
+  },
+  {
+   "term": "olim",
+   "category": "immigration",
+   "variants": []
+  },
+  {
+   "term": "rishum",
+   "category": "immigration",
+   "variants": []
+  },
+  {
+   "term": "sal klita",
+   "category": "immigration",
+   "variants": [
+    "sal klitah"
+   ]
+  },
+  {
+   "term": "sochnut",
+   "category": "immigration",
+   "variants": [
+    "sokhnut",
+    "sohnut"
+   ]
+  },
+  {
+   "term": "teudat oleh",
+   "category": "immigration",
+   "variants": [
+    "teudat ole"
+   ]
+  },
+  {
+   "term": "toshav",
+   "category": "immigration",
+   "variants": []
+  },
+  {
+   "term": "vatik",
+   "category": "immigration",
+   "variants": []
+  },
+  {
+   "term": "apotropos",
+   "category": "legal",
+   "variants": []
+  },
+  {
+   "term": "arvut",
+   "category": "legal",
+   "variants": []
+  },
+  {
+   "term": "borerut",
+   "category": "legal",
+   "variants": []
+  },
+  {
+   "term": "chalitza",
+   "category": "legal",
+   "variants": [
+    "chalitzah",
+    "khalitza",
+    "halitza",
+    "chalitsa"
+   ]
+  },
+  {
+   "term": "dayan",
+   "category": "legal",
+   "variants": []
+  },
+  {
+   "term": "dmei nezek",
+   "category": "legal",
+   "variants": []
+  },
+  {
+   "term": "dmei tza'ar",
+   "category": "legal",
+   "variants": [
+    "dmei tzaar",
+    "dmei tsaar",
+    "dmei zaar"
+   ]
+  },
+  {
+   "term": "edut",
+   "category": "legal",
+   "variants": []
+  },
+  {
+   "term": "kofer",
+   "category": "legal",
+   "variants": []
+  },
+  {
+   "term": "mamzer",
+   "category": "legal",
+   "variants": []
+  },
+  {
+   "term": "mashkon",
+   "category": "legal",
+   "variants": []
+  },
+  {
+   "term": "mechira",
+   "category": "legal",
+   "variants": [
+    "mechirah",
+    "mekhira",
+    "mehira"
+   ]
+  },
+  {
+   "term": "nezek",
+   "category": "legal",
+   "variants": []
+  },
+  {
+   "term": "nitva",
+   "category": "legal",
+   "variants": [
+    "nitvah"
+   ]
+  },
+  {
+   "term": "pidyon",
+   "category": "legal",
+   "variants": []
+  },
+  {
+   "term": "pitzuyim",
+   "category": "legal",
+   "variants": [
+    "pitsuyim",
+    "pizuyim"
+   ]
+  },
+  {
+   "term": "praklit",
+   "category": "legal",
+   "variants": []
+  },
+  {
+   "term": "psak din",
+   "category": "legal",
+   "variants": []
+  },
+  {
+   "term": "shofet",
+   "category": "legal",
+   "variants": []
+  },
+  {
+   "term": "shtar",
+   "category": "legal",
+   "variants": []
+  },
+  {
+   "term": "shtar chov",
+   "category": "legal",
+   "variants": [
+    "shtar khov",
+    "shtar hov"
+   ]
+  },
+  {
+   "term": "shtar halva'ah",
+   "category": "legal",
+   "variants": [
+    "shtar halvaah",
+    "shtar halvaa"
+   ]
+  },
+  {
+   "term": "shtar matana",
+   "category": "legal",
+   "variants": [
+    "shtar matanah"
+   ]
+  },
+  {
+   "term": "shtar mechira",
+   "category": "legal",
+   "variants": [
+    "shtar mechirah",
+    "shtar mekhira",
+    "shtar mehira"
+   ]
+  },
+  {
+   "term": "shtar shituf",
+   "category": "legal",
+   "variants": []
+  },
+  {
+   "term": "shtar yerusha",
+   "category": "legal",
+   "variants": [
+    "shtar yerushah"
+   ]
+  },
+  {
+   "term": "shvu'a",
+   "category": "legal",
+   "variants": [
+    "shvua",
+    "shvuah"
+   ]
+  },
+  {
+   "term": "tove'a",
+   "category": "legal",
+   "variants": [
+    "tovea",
+    "toveah"
+   ]
+  },
+  {
+   "term": "yerusha",
+   "category": "legal",
+   "variants": [
+    "yerushah"
+   ]
+  },
+  {
+   "term": "yibum",
+   "category": "legal",
+   "variants": []
+  },
+  {
+   "term": "al ha'esh",
+   "category": "leisure",
+   "variants": [
+    "al haesh",
+    "al ha-esh",
+    "al haes"
+   ]
+  },
+  {
+   "term": "beit kafe",
+   "category": "leisure",
+   "variants": [
+    "beit kafeh"
+   ]
+  },
+  {
+   "term": "breicha",
+   "category": "leisure",
+   "variants": [
+    "breichah",
+    "breikha",
+    "breiha"
+   ]
+  },
+  {
+   "term": "chof",
+   "category": "leisure",
+   "variants": [
+    "khof",
+    "hof"
+   ]
+  },
+  {
+   "term": "glida",
+   "category": "leisure",
+   "variants": [
+    "glidah"
+   ]
+  },
+  {
+   "term": "maayan",
+   "category": "leisure",
+   "variants": []
+  },
+  {
+   "term": "machane",
+   "category": "leisure",
+   "variants": [
+    "machaneh",
+    "makhane",
+    "mahane"
+   ]
+  },
+  {
+   "term": "mangal",
+   "category": "leisure",
+   "variants": []
+  },
+  {
+   "term": "misada",
+   "category": "leisure",
+   "variants": [
+    "misadah"
+   ]
+  },
+  {
+   "term": "mitriya",
+   "category": "leisure",
+   "variants": [
+    "mitriyah"
+   ]
+  },
+  {
+   "term": "nachal",
+   "category": "leisure",
+   "variants": [
+    "nakhal",
+    "nahal"
+   ]
+  },
+  {
+   "term": "ohel",
+   "category": "leisure",
+   "variants": [
+    "ochel"
+   ]
+  },
+  {
+   "term": "perach",
+   "category": "leisure",
+   "variants": [
+    "perac",
+    "perakh",
+    "perah"
+   ]
+  },
+  {
+   "term": "pundak",
+   "category": "leisure",
+   "variants": []
+  },
+  {
+   "term": "rikud",
+   "category": "leisure",
+   "variants": []
+  },
+  {
+   "term": "seret",
+   "category": "leisure",
+   "variants": []
+  },
+  {
+   "term": "shira",
+   "category": "leisure",
+   "variants": [
+    "shirah"
+   ]
+  },
+  {
+   "term": "shvil",
+   "category": "leisure",
+   "variants": []
+  },
+  {
+   "term": "tiyul",
+   "category": "leisure",
+   "variants": []
+  },
+  {
+   "term": "tzila",
+   "category": "leisure",
+   "variants": [
+    "tzilah",
+    "tsila",
+    "zila"
+   ]
+  },
+  {
+   "term": "aluf",
+   "category": "military",
+   "variants": []
+  },
+  {
+   "term": "chayal",
+   "category": "military",
+   "variants": [
+    "khayal",
+    "hayal"
+   ]
+  },
+  {
+   "term": "chova",
+   "category": "military",
+   "variants": [
+    "chovah",
+    "khova",
+    "hova"
+   ]
+  },
+  {
+   "term": "gdud",
+   "category": "military",
+   "variants": []
+  },
+  {
+   "term": "gibush",
+   "category": "military",
+   "variants": [
+    "gibus"
+   ]
+  },
+  {
+   "term": "giyus",
+   "category": "military",
+   "variants": []
+  },
+  {
+   "term": "hativa",
+   "category": "military",
+   "variants": [
+    "hativah"
+   ]
+  },
+  {
+   "term": "katzin",
+   "category": "military",
+   "variants": [
+    "katsin",
+    "kazin"
+   ]
+  },
+  {
+   "term": "kravi",
+   "category": "military",
+   "variants": [
+    "kravih"
+   ]
+  },
+  {
+   "term": "machlaka",
+   "category": "military",
+   "variants": [
+    "machlakah",
+    "makhlaka",
+    "mahlaka"
+   ]
+  },
+  {
+   "term": "mefaked",
+   "category": "military",
+   "variants": []
+  },
+  {
+   "term": "miluim",
+   "category": "military",
+   "variants": []
+  },
+  {
+   "term": "plugah",
+   "category": "military",
+   "variants": [
+    "pluga"
+   ]
+  },
+  {
+   "term": "ptor",
+   "category": "military",
+   "variants": []
+  },
+  {
+   "term": "rav aluf",
+   "category": "military",
+   "variants": []
+  },
+  {
+   "term": "rav samal",
+   "category": "military",
+   "variants": []
+  },
+  {
+   "term": "rav seren",
+   "category": "military",
+   "variants": []
+  },
+  {
+   "term": "samal",
+   "category": "military",
+   "variants": []
+  },
+  {
+   "term": "sayeret",
+   "category": "military",
+   "variants": []
+  },
+  {
+   "term": "seren",
+   "category": "military",
+   "variants": []
+  },
+  {
+   "term": "sgan aluf",
+   "category": "military",
+   "variants": []
+  },
+  {
+   "term": "shalish",
+   "category": "military",
+   "variants": [
+    "shalis"
+   ]
+  },
+  {
+   "term": "sherut chova",
+   "category": "military",
+   "variants": [
+    "sherut chovah",
+    "sherut khova",
+    "sherut hova"
+   ]
+  },
+  {
+   "term": "sherut keva",
+   "category": "military",
+   "variants": [
+    "sherut kevah"
+   ]
+  },
+  {
+   "term": "sherut leumi",
+   "category": "military",
+   "variants": [
+    "sherut leumih"
+   ]
+  },
+  {
+   "term": "sherut miluim",
+   "category": "military",
+   "variants": []
+  },
+  {
+   "term": "tat aluf",
+   "category": "military",
+   "variants": []
+  },
+  {
+   "term": "tiron",
+   "category": "military",
+   "variants": []
+  },
+  {
+   "term": "tironut",
+   "category": "military",
+   "variants": []
+  },
+  {
+   "term": "tzanhanim",
+   "category": "military",
+   "variants": [
+    "tsanhanim",
+    "zanhanim"
+   ]
+  },
+  {
+   "term": "tzav",
+   "category": "military",
+   "variants": [
+    "tsav",
+    "zav"
+   ]
+  },
+  {
+   "term": "tzav giyus",
+   "category": "military",
+   "variants": [
+    "tsav giyus",
+    "zav giyus"
+   ]
+  },
+  {
+   "term": "tzav miluim",
+   "category": "military",
+   "variants": [
+    "tsav miluim",
+    "zav miluim"
+   ]
+  },
+  {
+   "term": "tzav rishon",
+   "category": "military",
+   "variants": [
+    "tsav rishon",
+    "zav rishon"
+   ]
+  },
+  {
+   "term": "tzava",
+   "category": "military",
+   "variants": [
+    "tzava'ah",
+    "tzavah",
+    "tsava",
+    "zava"
+   ]
+  },
+  {
+   "term": "tzevet",
+   "category": "military",
+   "variants": [
+    "tsevet",
+    "zevet"
+   ]
+  },
+  {
+   "term": "heter",
+   "category": "municipality",
+   "variants": []
+  },
+  {
+   "term": "minhal",
+   "category": "municipality",
+   "variants": []
+  },
+  {
+   "term": "ptur",
+   "category": "municipality",
+   "variants": []
+  },
+  {
+   "term": "rishayon iski",
+   "category": "municipality",
+   "variants": [
+    "rishayon iskih"
+   ]
+  },
+  {
+   "term": "shachen",
+   "category": "municipality",
+   "variants": [
+    "shakhen",
+    "shahen"
+   ]
+  },
+  {
+   "term": "shchenim",
+   "category": "municipality",
+   "variants": [
+    "shkhenim",
+    "shhenim"
+   ]
+  },
+  {
+   "term": "shkhuna",
+   "category": "municipality",
+   "variants": [
+    "shchunah",
+    "shkhunah",
+    "shchuna",
+    "shhuna"
+   ]
+  },
+  {
+   "term": "tihur",
+   "category": "municipality",
+   "variants": []
+  },
+  {
+   "term": "tik",
+   "category": "municipality",
+   "variants": []
+  },
+  {
+   "term": "tluna",
+   "category": "municipality",
+   "variants": [
+    "tlunah"
+   ]
+  },
+  {
+   "term": "tochnit",
+   "category": "municipality",
+   "variants": [
+    "tokhnit",
+    "tohnit"
+   ]
+  },
+  {
+   "term": "va'ad mekomi",
+   "category": "municipality",
+   "variants": [
+    "vaad mekomi",
+    "vaad mekomih"
+   ]
+  },
+  {
+   "term": "bdikot",
+   "category": "pharmacy_post",
+   "variants": []
+  },
+  {
+   "term": "beit merkachat",
+   "category": "pharmacy_post",
+   "variants": [
+    "beit merkakhat",
+    "beit merkahat"
+   ]
+  },
+  {
+   "term": "bituach",
+   "category": "pharmacy_post",
+   "variants": [
+    "bituac",
+    "bituakh",
+    "bituah"
+   ]
+  },
+  {
+   "term": "bituach refui",
+   "category": "pharmacy_post",
+   "variants": [
+    "bituach refuih",
+    "bituakh refui",
+    "bituah refui"
+   ]
+  },
+  {
+   "term": "doar beinleumi",
+   "category": "pharmacy_post",
+   "variants": [
+    "doar beinleumih"
+   ]
+  },
+  {
+   "term": "doar mahir",
+   "category": "pharmacy_post",
+   "variants": []
+  },
+  {
+   "term": "doar rishum",
+   "category": "pharmacy_post",
+   "variants": []
+  },
+  {
+   "term": "hafnaya",
+   "category": "pharmacy_post",
+   "variants": [
+    "hafnayah"
+   ]
+  },
+  {
+   "term": "merkachat",
+   "category": "pharmacy_post",
+   "variants": [
+    "merkakhat",
+    "merkahat"
+   ]
+  },
+  {
+   "term": "michtav",
+   "category": "pharmacy_post",
+   "variants": [
+    "mikhtav",
+    "mihtav"
+   ]
+  },
+  {
+   "term": "mikud",
+   "category": "pharmacy_post",
+   "variants": []
+  },
+  {
+   "term": "mirsham chozer",
+   "category": "pharmacy_post",
+   "variants": [
+    "mirsham khozer",
+    "mirsham hozer"
+   ]
+  },
+  {
+   "term": "mishloach",
+   "category": "pharmacy_post",
+   "variants": [
+    "mishloac",
+    "mishloakh",
+    "mishloah"
+   ]
+  },
+  {
+   "term": "misrad hadoar",
+   "category": "pharmacy_post",
+   "variants": []
+  },
+  {
+   "term": "rofe",
+   "category": "pharmacy_post",
+   "variants": [
+    "rofeh"
+   ]
+  },
+  {
+   "term": "rofe mishpacha",
+   "category": "pharmacy_post",
+   "variants": [
+    "rofe mishpachah",
+    "rofe mishpakha",
+    "rofe mishpaha"
+   ]
+  },
+  {
+   "term": "shaliach",
+   "category": "pharmacy_post",
+   "variants": [
+    "shaliac",
+    "shaliakh",
+    "shaliah"
+   ]
+  },
+  {
+   "term": "torim",
+   "category": "pharmacy_post",
+   "variants": []
+  },
+  {
+   "term": "mercaz",
+   "category": "places",
+   "variants": []
+  },
+  {
+   "term": "tayelet",
+   "category": "places",
+   "variants": []
+  },
+  {
+   "term": "yerushalayim",
+   "category": "places",
+   "variants": []
+  },
+  {
+   "term": "adrichal",
+   "category": "real_estate",
+   "variants": [
+    "adrikhal",
+    "adrihal"
+   ]
+  },
+  {
+   "term": "baal bayit",
+   "category": "real_estate",
+   "variants": [
+    "ba'al bayit"
+   ]
+  },
+  {
+   "term": "baalut",
+   "category": "real_estate",
+   "variants": []
+  },
+  {
+   "term": "binyan",
+   "category": "real_estate",
+   "variants": []
+  },
+  {
+   "term": "chatzer",
+   "category": "real_estate",
+   "variants": [
+    "khatzer",
+    "hatzer",
+    "chatser",
+    "chazer"
+   ]
+  },
+  {
+   "term": "chelka",
+   "category": "real_estate",
+   "variants": [
+    "chelkah",
+    "khelka",
+    "helka"
+   ]
+  },
+  {
+   "term": "choze",
+   "category": "real_estate",
+   "variants": [
+    "chozeh",
+    "khoze",
+    "hoze"
+   ]
+  },
+  {
+   "term": "choze sechirut",
+   "category": "real_estate",
+   "variants": [
+    "khoze sekhirut",
+    "hoze sehirut"
+   ]
+  },
+  {
+   "term": "dmei sechirut",
+   "category": "real_estate",
+   "variants": [
+    "dmei sekhirut",
+    "dmei sehirut"
+   ]
+  },
+  {
+   "term": "hatzaa",
+   "category": "real_estate",
+   "variants": [
+    "hatzaah",
+    "hatsaa",
+    "hazaa"
+   ]
+  },
+  {
+   "term": "heter bniya",
+   "category": "real_estate",
+   "variants": [
+    "heter bniyah"
+   ]
+  },
+  {
+   "term": "kablan",
+   "category": "real_estate",
+   "variants": []
+  },
+  {
+   "term": "karka",
+   "category": "real_estate",
+   "variants": [
+    "karkah"
+   ]
+  },
+  {
+   "term": "koma",
+   "category": "real_estate",
+   "variants": [
+    "komah"
+   ]
+  },
+  {
+   "term": "ma'alit",
+   "category": "real_estate",
+   "variants": [
+    "maalit"
+   ]
+  },
+  {
+   "term": "maskir",
+   "category": "real_estate",
+   "variants": []
+  },
+  {
+   "term": "mechir lamishtaken",
+   "category": "real_estate",
+   "variants": [
+    "mekhir lamishtaken",
+    "mehir lamishtaken"
+   ]
+  },
+  {
+   "term": "metavech",
+   "category": "real_estate",
+   "variants": [
+    "metavec",
+    "metavekh",
+    "metaveh"
+   ]
+  },
+  {
+   "term": "nadlan",
+   "category": "real_estate",
+   "variants": []
+  },
+  {
+   "term": "pinui binui",
+   "category": "real_estate",
+   "variants": [
+    "pinui binuih"
+   ]
+  },
+  {
+   "term": "sechirut",
+   "category": "real_estate",
+   "variants": [
+    "sekhirut",
+    "sehirut"
+   ]
+  },
+  {
+   "term": "shamai",
+   "category": "real_estate",
+   "variants": [
+    "shamaih"
+   ]
+  },
+  {
+   "term": "shikun",
+   "category": "real_estate",
+   "variants": []
+  },
+  {
+   "term": "socher",
+   "category": "real_estate",
+   "variants": [
+    "sokher",
+    "soher"
+   ]
+  },
+  {
+   "term": "agunah",
+   "category": "religious",
+   "variants": [
+    "aguna"
+   ]
+  },
+  {
+   "term": "amidah",
+   "category": "religious",
+   "variants": [
+    "amida"
+   ]
+  },
+  {
+   "term": "aron kodesh",
+   "category": "religious",
+   "variants": [
+    "aron kodes"
+   ]
+  },
+  {
+   "term": "birkat hamazon",
+   "category": "religious",
+   "variants": []
+  },
+  {
+   "term": "chag",
+   "category": "religious",
+   "variants": [
+    "khag",
+    "hag"
+   ]
+  },
+  {
+   "term": "chuppah",
+   "category": "religious",
+   "variants": [
+    "chuppa",
+    "khuppah",
+    "huppah"
+   ]
+  },
+  {
+   "term": "giyur",
+   "category": "religious",
+   "variants": []
+  },
+  {
+   "term": "kaparot",
+   "category": "religious",
+   "variants": []
+  },
+  {
+   "term": "ketubah",
+   "category": "religious",
+   "variants": [
+    "ketuba"
+   ]
+  },
+  {
+   "term": "kever",
+   "category": "religious",
+   "variants": []
+  },
+  {
+   "term": "kol nidre",
+   "category": "religious",
+   "variants": [
+    "kol nidreh"
+   ]
+  },
+  {
+   "term": "machzor",
+   "category": "religious",
+   "variants": [
+    "makhzor",
+    "mahzor"
+   ]
+  },
+  {
+   "term": "mikve",
+   "category": "religious",
+   "variants": [
+    "mikveh"
+   ]
+  },
+  {
+   "term": "mohel",
+   "category": "religious",
+   "variants": []
+  },
+  {
+   "term": "netilat yadayim",
+   "category": "religious",
+   "variants": []
+  },
+  {
+   "term": "pidyon haben",
+   "category": "religious",
+   "variants": []
+  },
+  {
+   "term": "rosh chodesh",
+   "category": "religious",
+   "variants": [
+    "rosh chodes",
+    "rosh khodesh",
+    "rosh hodesh"
+   ]
+  },
+  {
+   "term": "sandak",
+   "category": "religious",
+   "variants": []
+  },
+  {
+   "term": "shalom zachar",
+   "category": "religious",
+   "variants": [
+    "shalom zakhar",
+    "shalom zahar"
+   ]
+  },
+  {
+   "term": "sheva brachot",
+   "category": "religious",
+   "variants": [
+    "sheva brakhot",
+    "sheva brahot"
+   ]
+  },
+  {
+   "term": "siddur",
+   "category": "religious",
+   "variants": []
+  },
+  {
+   "term": "tashlich",
+   "category": "religious",
+   "variants": [
+    "tashlic",
+    "tashlikh",
+    "tashlih"
+   ]
+  },
+  {
+   "term": "tisha bav",
+   "category": "religious",
+   "variants": []
+  },
+  {
+   "term": "tu bishvat",
+   "category": "religious",
+   "variants": []
+  },
+  {
+   "term": "upsherin",
+   "category": "religious",
+   "variants": []
+  },
+  {
+   "term": "yichud",
+   "category": "religious",
+   "variants": [
+    "yikhud",
+    "yihud"
+   ]
+  },
+  {
+   "term": "zeved habat",
+   "category": "religious",
+   "variants": []
+  },
+  {
+   "term": "arba minim",
+   "category": "religious_calendar",
+   "variants": []
+  },
+  {
+   "term": "aveilut",
+   "category": "religious_calendar",
+   "variants": []
+  },
+  {
+   "term": "baal teshuva",
+   "category": "religious_calendar",
+   "variants": [
+    "baal teshuvah"
+   ]
+  },
+  {
+   "term": "beit knesset",
+   "category": "religious_calendar",
+   "variants": []
+  },
+  {
+   "term": "beit midrash",
+   "category": "religious_calendar",
+   "variants": [
+    "beit midras"
+   ]
+  },
+  {
+   "term": "besamim",
+   "category": "religious_calendar",
+   "variants": []
+  },
+  {
+   "term": "bracha",
+   "category": "religious_calendar",
+   "variants": [
+    "brachah",
+    "brakha",
+    "braha"
+   ]
+  },
+  {
+   "term": "brachot",
+   "category": "religious_calendar",
+   "variants": [
+    "brakhot",
+    "brahot"
+   ]
+  },
+  {
+   "term": "chagim",
+   "category": "religious_calendar",
+   "variants": [
+    "khagim",
+    "hagim"
+   ]
+  },
+  {
+   "term": "chanukiah",
+   "category": "religious_calendar",
+   "variants": [
+    "chanukia",
+    "khanukiah",
+    "hanukiah"
+   ]
+  },
+  {
+   "term": "charedi",
+   "category": "religious_calendar",
+   "variants": [
+    "charedih",
+    "kharedi",
+    "haredi"
+   ]
+  },
+  {
+   "term": "chazan",
+   "category": "religious_calendar",
+   "variants": [
+    "khazan",
+    "hazan"
+   ]
+  },
+  {
+   "term": "chesed",
+   "category": "religious_calendar",
+   "variants": [
+    "khesed",
+    "hesed"
+   ]
+  },
+  {
+   "term": "chevra kadisha",
+   "category": "religious_calendar",
+   "variants": [
+    "chevra kadishah",
+    "khevra kadisha",
+    "hevra kadisha"
+   ]
+  },
+  {
+   "term": "chiloni",
+   "category": "religious_calendar",
+   "variants": [
+    "chilonih",
+    "khiloni",
+    "hiloni"
+   ]
+  },
+  {
+   "term": "dati",
+   "category": "religious_calendar",
+   "variants": [
+    "datih"
+   ]
+  },
+  {
+   "term": "dati leumi",
+   "category": "religious_calendar",
+   "variants": [
+    "dati leumih"
+   ]
+  },
+  {
+   "term": "etrog",
+   "category": "religious_calendar",
+   "variants": []
+  },
+  {
+   "term": "gabbai",
+   "category": "religious_calendar",
+   "variants": [
+    "gabbaih"
+   ]
+  },
+  {
+   "term": "gemara",
+   "category": "religious_calendar",
+   "variants": [
+    "gemarah"
+   ]
+  },
+  {
+   "term": "hakafot",
+   "category": "religious_calendar",
+   "variants": []
+  },
+  {
+   "term": "halacha",
+   "category": "religious_calendar",
+   "variants": [
+    "halachah",
+    "halakha",
+    "halaha"
+   ]
+  },
+  {
+   "term": "havdalah",
+   "category": "religious_calendar",
+   "variants": [
+    "havdala"
+   ]
+  },
+  {
+   "term": "heder",
+   "category": "religious_calendar",
+   "variants": []
+  },
+  {
+   "term": "kiddush",
+   "category": "religious_calendar",
+   "variants": [
+    "kiddus"
+   ]
+  },
+  {
+   "term": "kollel",
+   "category": "religious_calendar",
+   "variants": []
+  },
+  {
+   "term": "levaya",
+   "category": "religious_calendar",
+   "variants": [
+    "levayah"
+   ]
+  },
+  {
+   "term": "levivot",
+   "category": "religious_calendar",
+   "variants": []
+  },
+  {
+   "term": "lulav",
+   "category": "religious_calendar",
+   "variants": []
+  },
+  {
+   "term": "maariv",
+   "category": "religious_calendar",
+   "variants": []
+  },
+  {
+   "term": "masorti",
+   "category": "religious_calendar",
+   "variants": [
+    "masortih"
+   ]
+  },
+  {
+   "term": "megillah",
+   "category": "religious_calendar",
+   "variants": [
+    "megilla"
+   ]
+  },
+  {
+   "term": "mincha",
+   "category": "religious_calendar",
+   "variants": [
+    "minchah",
+    "minkha",
+    "minha"
+   ]
+  },
+  {
+   "term": "minyan",
+   "category": "religious_calendar",
+   "variants": []
+  },
+  {
+   "term": "mishloach manot",
+   "category": "religious_calendar",
+   "variants": [
+    "mishloakh manot",
+    "mishloah manot"
+   ]
+  },
+  {
+   "term": "motzash",
+   "category": "religious_calendar",
+   "variants": [
+    "motzas",
+    "motsash",
+    "mozash"
+   ]
+  },
+  {
+   "term": "musaf",
+   "category": "religious_calendar",
+   "variants": []
+  },
+  {
+   "term": "neilah",
+   "category": "religious_calendar",
+   "variants": [
+    "neila"
+   ]
+  },
+  {
+   "term": "nichum aveilim",
+   "category": "religious_calendar",
+   "variants": [
+    "nikhum aveilim",
+    "nihum aveilim"
+   ]
+  },
+  {
+   "term": "parsha",
+   "category": "religious_calendar",
+   "variants": [
+    "parshah"
+   ]
+  },
+  {
+   "term": "sefer torah",
+   "category": "religious_calendar",
+   "variants": [
+    "sefer tora"
+   ]
+  },
+  {
+   "term": "selichot",
+   "category": "religious_calendar",
+   "variants": [
+    "selikhot",
+    "selihot"
+   ]
+  },
+  {
+   "term": "seudah",
+   "category": "religious_calendar",
+   "variants": [
+    "seuda"
+   ]
+  },
+  {
+   "term": "shacharit",
+   "category": "religious_calendar",
+   "variants": [
+    "shakharit",
+    "shaharit"
+   ]
+  },
+  {
+   "term": "shamash",
+   "category": "religious_calendar",
+   "variants": [
+    "shamas"
+   ]
+  },
+  {
+   "term": "shemini atzeret",
+   "category": "religious_calendar",
+   "variants": [
+    "shemini atseret",
+    "shemini azeret"
+   ]
+  },
+  {
+   "term": "shloshim",
+   "category": "religious_calendar",
+   "variants": []
+  },
+  {
+   "term": "taanit esther",
+   "category": "religious_calendar",
+   "variants": []
+  },
+  {
+   "term": "tahara",
+   "category": "religious_calendar",
+   "variants": [
+    "taharah"
+   ]
+  },
+  {
+   "term": "talmid chacham",
+   "category": "religious_calendar",
+   "variants": [
+    "talmid khakham",
+    "talmid haham"
+   ]
+  },
+  {
+   "term": "tanach",
+   "category": "religious_calendar",
+   "variants": [
+    "tanac",
+    "tanakh",
+    "tanah"
+   ]
+  },
+  {
+   "term": "tefillah",
+   "category": "religious_calendar",
+   "variants": [
+    "tefilla"
+   ]
+  },
+  {
+   "term": "tzedakah",
+   "category": "religious_calendar",
+   "variants": [
+    "tzedaka",
+    "tsedakah",
+    "zedakah"
+   ]
+  },
+  {
+   "term": "tzitzit",
+   "category": "religious_calendar",
+   "variants": [
+    "tsitsit",
+    "zizit"
+   ]
+  },
+  {
+   "term": "yizkor",
+   "category": "religious_calendar",
+   "variants": []
+  },
+  {
+   "term": "doar",
+   "category": "services",
+   "variants": []
+  },
+  {
+   "term": "moked",
+   "category": "services",
+   "variants": []
+  },
+  {
+   "term": "agala",
+   "category": "shopping",
+   "variants": [
+    "agalah"
+   ]
+  },
+  {
+   "term": "agorot",
+   "category": "shopping",
+   "variants": []
+  },
+  {
+   "term": "chanut",
+   "category": "shopping",
+   "variants": [
+    "khanut",
+    "hanut"
+   ]
+  },
+  {
+   "term": "hamashbir lazarchan",
+   "category": "shopping",
+   "variants": [
+    "hamashbir lazarkhan",
+    "hamashbir lazarhan"
+   ]
+  },
+  {
+   "term": "hanachot",
+   "category": "shopping",
+   "variants": [
+    "hanakhot",
+    "hanahot"
+   ]
+  },
+  {
+   "term": "hashbonit",
+   "category": "shopping",
+   "variants": []
+  },
+  {
+   "term": "kartis debit",
+   "category": "shopping",
+   "variants": []
+  },
+  {
+   "term": "kesef",
+   "category": "shopping",
+   "variants": []
+  },
+  {
+   "term": "kimat hinam",
+   "category": "shopping",
+   "variants": [
+    "kimat chinam"
+   ]
+  },
+  {
+   "term": "kniya",
+   "category": "shopping",
+   "variants": [
+    "kniyah"
+   ]
+  },
+  {
+   "term": "kniyot",
+   "category": "shopping",
+   "variants": []
+  },
+  {
+   "term": "kupa",
+   "category": "shopping",
+   "variants": [
+    "kupah"
+   ]
+  },
+  {
+   "term": "kupa otomatit",
+   "category": "shopping",
+   "variants": []
+  },
+  {
+   "term": "maayan 2000",
+   "category": "shopping",
+   "variants": []
+  },
+  {
+   "term": "makolet",
+   "category": "shopping",
+   "variants": []
+  },
+  {
+   "term": "mecher",
+   "category": "shopping",
+   "variants": [
+    "mekher",
+    "meher"
+   ]
+  },
+  {
+   "term": "mechiron",
+   "category": "shopping",
+   "variants": [
+    "mekhiron",
+    "mehiron"
+   ]
+  },
+  {
+   "term": "merkaz kniyot",
+   "category": "shopping",
+   "variants": []
+  },
+  {
+   "term": "mezuman",
+   "category": "shopping",
+   "variants": []
+  },
+  {
+   "term": "mivtza",
+   "category": "shopping",
+   "variants": [
+    "mivtzah",
+    "mivtsa",
+    "mivza"
+   ]
+  },
+  {
+   "term": "osher ad",
+   "category": "shopping",
+   "variants": []
+  },
+  {
+   "term": "rami levy",
+   "category": "shopping",
+   "variants": []
+  },
+  {
+   "term": "shefa shuk",
+   "category": "shopping",
+   "variants": []
+  },
+  {
+   "term": "shufersal",
+   "category": "shopping",
+   "variants": []
+  },
+  {
+   "term": "shuk hayir",
+   "category": "shopping",
+   "variants": []
+  },
+  {
+   "term": "tashlum",
+   "category": "shopping",
+   "variants": []
+  },
+  {
+   "term": "tashlumim",
+   "category": "shopping",
+   "variants": []
+  },
+  {
+   "term": "beseder",
+   "category": "slang",
+   "variants": []
+  },
+  {
+   "term": "combina",
+   "category": "slang",
+   "variants": [
+    "combinah"
+   ]
+  },
+  {
+   "term": "freier",
+   "category": "slang",
+   "variants": []
+  },
+  {
+   "term": "shtuyot",
+   "category": "slang",
+   "variants": []
+  },
+  {
+   "term": "shabbaton",
+   "category": "social",
+   "variants": []
+  },
+  {
+   "term": "simcha",
+   "category": "social",
+   "variants": [
+    "simchah",
+    "simkha",
+    "simha"
+   ]
+  },
+  {
+   "term": "maccabi",
+   "category": "sports",
+   "variants": [
+    "maccabih"
+   ]
+  },
+  {
+   "term": "chavila",
+   "category": "telecoms",
+   "variants": [
+    "chavilah",
+    "khavila",
+    "havila"
+   ]
+  },
+  {
+   "term": "chibur",
+   "category": "telecoms",
+   "variants": [
+    "khibur",
+    "hibur"
+   ]
+  },
+  {
+   "term": "dakot",
+   "category": "telecoms",
+   "variants": []
+  },
+  {
+   "term": "gisha",
+   "category": "telecoms",
+   "variants": [
+    "gishah"
+   ]
+  },
+  {
+   "term": "hitkashrut",
+   "category": "telecoms",
+   "variants": []
+  },
+  {
+   "term": "kartis sim",
+   "category": "telecoms",
+   "variants": []
+  },
+  {
+   "term": "kartis zikaron",
+   "category": "telecoms",
+   "variants": []
+  },
+  {
+   "term": "kav kavvi",
+   "category": "telecoms",
+   "variants": [
+    "kav kavvih"
+   ]
+  },
+  {
+   "term": "kav nayad",
+   "category": "telecoms",
+   "variants": []
+  },
+  {
+   "term": "kishur",
+   "category": "telecoms",
+   "variants": []
+  },
+  {
+   "term": "kod ezor",
+   "category": "telecoms",
+   "variants": []
+  },
+  {
+   "term": "kod medina",
+   "category": "telecoms",
+   "variants": [
+    "kod medinah"
+   ]
+  },
+  {
+   "term": "machshev",
+   "category": "telecoms",
+   "variants": [
+    "makhshev",
+    "mahshev"
+   ]
+  },
+  {
+   "term": "mispar kavvi",
+   "category": "telecoms",
+   "variants": [
+    "mispar kavvih"
+   ]
+  },
+  {
+   "term": "mispar nayad",
+   "category": "telecoms",
+   "variants": []
+  },
+  {
+   "term": "nayad",
+   "category": "telecoms",
+   "variants": []
+  },
+  {
+   "term": "nayadim",
+   "category": "telecoms",
+   "variants": []
+  },
+  {
+   "term": "reshet",
+   "category": "telecoms",
+   "variants": []
+  },
+  {
+   "term": "reshet nayad",
+   "category": "telecoms",
+   "variants": []
+  },
+  {
+   "term": "ta koli",
+   "category": "telecoms",
+   "variants": [
+    "ta kolih"
+   ]
+  },
+  {
+   "term": "tnaim",
+   "category": "telecoms",
+   "variants": [
+    "tna'im"
+   ]
+  },
+  {
+   "term": "tziltzul",
+   "category": "telecoms",
+   "variants": [
+    "tsiltsul",
+    "zilzul"
+   ]
+  },
+  {
+   "term": "motzei shabbat",
+   "category": "time",
+   "variants": [
+    "motsei shabbat",
+    "mozei shabbat"
+   ]
+  },
+  {
+   "term": "shavua",
+   "category": "time",
+   "variants": [
+    "shavuah"
+   ]
+  },
+  {
+   "term": "barad",
+   "category": "time_weather",
+   "variants": []
+  },
+  {
+   "term": "chamsin",
+   "category": "time_weather",
+   "variants": [
+    "khamsin",
+    "hamsin"
+   ]
+  },
+  {
+   "term": "chatzot",
+   "category": "time_weather",
+   "variants": [
+    "khatzot",
+    "hatzot",
+    "chatsot",
+    "chazot"
+   ]
+  },
+  {
+   "term": "chol hamoed",
+   "category": "time_weather",
+   "variants": [
+    "khol hamoed",
+    "hol hamoed"
+   ]
+  },
+  {
+   "term": "choref",
+   "category": "time_weather",
+   "variants": [
+    "khoref",
+    "horef"
+   ]
+  },
+  {
+   "term": "erev chag",
+   "category": "time_weather",
+   "variants": [
+    "erev khag",
+    "erev hag"
+   ]
+  },
+  {
+   "term": "erev shabbat",
+   "category": "time_weather",
+   "variants": []
+  },
+  {
+   "term": "geshem",
+   "category": "time_weather",
+   "variants": []
+  },
+  {
+   "term": "kayitz",
+   "category": "time_weather",
+   "variants": [
+    "kayits",
+    "kayiz"
+   ]
+  },
+  {
+   "term": "kor",
+   "category": "time_weather",
+   "variants": []
+  },
+  {
+   "term": "motzei chag",
+   "category": "time_weather",
+   "variants": [
+    "motzei khag",
+    "motzei hag",
+    "motsei chag",
+    "mozei chag"
+   ]
+  },
+  {
+   "term": "raam",
+   "category": "time_weather",
+   "variants": []
+  },
+  {
+   "term": "ruach",
+   "category": "time_weather",
+   "variants": [
+    "ruac",
+    "ruakh",
+    "ruah"
+   ]
+  },
+  {
+   "term": "sharav",
+   "category": "time_weather",
+   "variants": []
+  },
+  {
+   "term": "sheleg",
+   "category": "time_weather",
+   "variants": []
+  },
+  {
+   "term": "shkia",
+   "category": "time_weather",
+   "variants": [
+    "shkiah"
+   ]
+  },
+  {
+   "term": "sof shavua",
+   "category": "time_weather",
+   "variants": [
+    "sof shavuah"
+   ]
+  },
+  {
+   "term": "tzeit hakochavim",
+   "category": "time_weather",
+   "variants": [
+    "tzeit hakokhavim",
+    "tzeit hakohavim",
+    "tseit hakochavim",
+    "zeit hakochavim"
+   ]
+  },
+  {
+   "term": "yom chamishi",
+   "category": "time_weather",
+   "variants": [
+    "yom chamishih",
+    "yom khamishi",
+    "yom hamishi"
+   ]
+  },
+  {
+   "term": "yom chofesh",
+   "category": "time_weather",
+   "variants": [
+    "yom chofes",
+    "yom khofesh",
+    "yom hofesh"
+   ]
+  },
+  {
+   "term": "yom revi'i",
+   "category": "time_weather",
+   "variants": [
+    "yom revii",
+    "yom reviih"
+   ]
+  },
+  {
+   "term": "yom rishon",
+   "category": "time_weather",
+   "variants": []
+  },
+  {
+   "term": "yom sheni",
+   "category": "time_weather",
+   "variants": [
+    "yom shenih"
+   ]
+  },
+  {
+   "term": "yom shishi",
+   "category": "time_weather",
+   "variants": [
+    "yom shishih"
+   ]
+  },
+  {
+   "term": "yom shlishi",
+   "category": "time_weather",
+   "variants": [
+    "yom shlishih"
+   ]
+  },
+  {
+   "term": "yom tov",
+   "category": "time_weather",
+   "variants": []
+  },
+  {
+   "term": "tzimmer",
+   "category": "tourism",
+   "variants": [
+    "tsimmer",
+    "zimmer"
+   ]
+  },
+  {
+   "term": "atzor",
+   "category": "transport_geography",
+   "variants": [
+    "atsor",
+    "azor"
+   ]
+  },
+  {
+   "term": "benzin",
+   "category": "transport_geography",
+   "variants": []
+  },
+  {
+   "term": "bevakasha",
+   "category": "transport_geography",
+   "variants": [
+    "bevakashah"
+   ]
+  },
+  {
+   "term": "chanaya",
+   "category": "transport_geography",
+   "variants": [
+    "chanayah",
+    "khanaya",
+    "hanaya"
+   ]
+  },
+  {
+   "term": "chanyon",
+   "category": "transport_geography",
+   "variants": [
+    "khanyon",
+    "hanyon"
+   ]
+  },
+  {
+   "term": "delek",
+   "category": "transport_geography",
+   "variants": []
+  },
+  {
+   "term": "derech",
+   "category": "transport_geography",
+   "variants": [
+    "derec",
+    "derekh",
+    "dereh"
+   ]
+  },
+  {
+   "term": "derech tzleha",
+   "category": "transport_geography",
+   "variants": [
+    "derech tzlehah",
+    "derekh tzleha",
+    "dereh tzleha",
+    "derech tsleha"
+   ]
+  },
+  {
+   "term": "dmei chanaya",
+   "category": "transport_geography",
+   "variants": [
+    "dmei chanayah",
+    "dmei khanaya",
+    "dmei hanaya"
+   ]
+  },
+  {
+   "term": "dmei kvish",
+   "category": "transport_geography",
+   "variants": [
+    "dmei kvis"
+   ]
+  },
+  {
+   "term": "dmei nesia",
+   "category": "transport_geography",
+   "variants": [
+    "dmei nesiah"
+   ]
+  },
+  {
+   "term": "kartis",
+   "category": "transport_geography",
+   "variants": []
+  },
+  {
+   "term": "kartis hofshi",
+   "category": "transport_geography",
+   "variants": [
+    "kartis hofshih"
+   ]
+  },
+  {
+   "term": "kartisiya",
+   "category": "transport_geography",
+   "variants": [
+    "kartisiyah"
+   ]
+  },
+  {
+   "term": "kav",
+   "category": "transport_geography",
+   "variants": []
+  },
+  {
+   "term": "kavim",
+   "category": "transport_geography",
+   "variants": [
+    "kaavim"
+   ]
+  },
+  {
+   "term": "kikar",
+   "category": "transport_geography",
+   "variants": []
+  },
+  {
+   "term": "kivun",
+   "category": "transport_geography",
+   "variants": []
+  },
+  {
+   "term": "kvish",
+   "category": "transport_geography",
+   "variants": [
+    "kvis"
+   ]
+  },
+  {
+   "term": "le'at",
+   "category": "transport_geography",
+   "variants": [
+    "leat"
+   ]
+  },
+  {
+   "term": "lehitraot",
+   "category": "transport_geography",
+   "variants": []
+  },
+  {
+   "term": "maavar chatzaya",
+   "category": "transport_geography",
+   "variants": [
+    "maavar chatzayah",
+    "maavar khatzaya",
+    "maavar hatzaya",
+    "maavar chatsaya"
+   ]
+  },
+  {
+   "term": "machsom",
+   "category": "transport_geography",
+   "variants": [
+    "makhsom",
+    "mahsom"
+   ]
+  },
+  {
+   "term": "mahir",
+   "category": "transport_geography",
+   "variants": []
+  },
+  {
+   "term": "masaa",
+   "category": "transport_geography",
+   "variants": [
+    "masaah"
+   ]
+  },
+  {
+   "term": "mechir",
+   "category": "transport_geography",
+   "variants": [
+    "mekhir",
+    "mehir"
+   ]
+  },
+  {
+   "term": "mechonit",
+   "category": "transport_geography",
+   "variants": [
+    "mekhonit",
+    "mehonit"
+   ]
+  },
+  {
+   "term": "nesia",
+   "category": "transport_geography",
+   "variants": [
+    "nesiah"
+   ]
+  },
+  {
+   "term": "nesia tova",
+   "category": "transport_geography",
+   "variants": [
+    "nesia tovah"
+   ]
+  },
+  {
+   "term": "ofanayim",
+   "category": "transport_geography",
+   "variants": []
+  },
+  {
+   "term": "ofnoa",
+   "category": "transport_geography",
+   "variants": [
+    "ofno'a",
+    "ofnoah"
+   ]
+  },
+  {
+   "term": "otobus",
+   "category": "transport_geography",
+   "variants": []
+  },
+  {
+   "term": "otobusim",
+   "category": "transport_geography",
+   "variants": []
+  },
+  {
+   "term": "pkak",
+   "category": "transport_geography",
+   "variants": []
+  },
+  {
+   "term": "ramzor",
+   "category": "transport_geography",
+   "variants": []
+  },
+  {
+   "term": "rehov",
+   "category": "transport_geography",
+   "variants": []
+  },
+  {
+   "term": "sderot",
+   "category": "transport_geography",
+   "variants": []
+  },
+  {
+   "term": "shalem",
+   "category": "transport_geography",
+   "variants": []
+  },
+  {
+   "term": "sherut",
+   "category": "transport_geography",
+   "variants": []
+  },
+  {
+   "term": "slicha",
+   "category": "transport_geography",
+   "variants": [
+    "slichah",
+    "slikha",
+    "sliha"
+   ]
+  },
+  {
+   "term": "smol",
+   "category": "transport_geography",
+   "variants": []
+  },
+  {
+   "term": "smola",
+   "category": "transport_geography",
+   "variants": [
+    "smolah"
+   ]
+  },
+  {
+   "term": "solela",
+   "category": "transport_geography",
+   "variants": [
+    "solelah"
+   ]
+  },
+  {
+   "term": "tachana",
+   "category": "transport_geography",
+   "variants": [
+    "tachanah",
+    "takhana",
+    "tahana"
+   ]
+  },
+  {
+   "term": "tachanat benzin",
+   "category": "transport_geography",
+   "variants": [
+    "takhanat benzin",
+    "tahanat benzin"
+   ]
+  },
+  {
+   "term": "tachanat mishpat",
+   "category": "transport_geography",
+   "variants": [
+    "takhanat mishpat",
+    "tahanat mishpat"
+   ]
+  },
+  {
+   "term": "tachanat otobus",
+   "category": "transport_geography",
+   "variants": [
+    "takhanat otobus",
+    "tahanat otobus"
+   ]
+  },
+  {
+   "term": "tachanat sherut",
+   "category": "transport_geography",
+   "variants": [
+    "takhanat sherut",
+    "tahanat sherut"
+   ]
+  },
+  {
+   "term": "tachanot",
+   "category": "transport_geography",
+   "variants": [
+    "takhanot",
+    "tahanot"
+   ]
+  },
+  {
+   "term": "toda",
+   "category": "transport_geography",
+   "variants": [
+    "todah"
+   ]
+  },
+  {
+   "term": "toda raba",
+   "category": "transport_geography",
+   "variants": [
+    "toda rabah"
+   ]
+  },
+  {
+   "term": "tzomet",
+   "category": "transport_geography",
+   "variants": [
+    "tsomet",
+    "zomet"
+   ]
+  },
+  {
+   "term": "yamin",
+   "category": "transport_geography",
+   "variants": []
+  },
+  {
+   "term": "yamina",
+   "category": "transport_geography",
+   "variants": [
+    "yaminah"
+   ]
+  },
+  {
+   "term": "yashar",
+   "category": "transport_geography",
+   "variants": []
+  },
+  {
+   "term": "zuz",
+   "category": "transport_geography",
+   "variants": []
+  },
+  {
+   "term": "hashalom",
+   "category": "transportation",
+   "variants": []
+  },
+  {
+   "term": "kvish echad",
+   "category": "transportation",
+   "variants": [
+    "kvish ekhad",
+    "kvish ehad"
+   ]
+  },
+  {
+   "term": "kvish shesh",
+   "category": "transportation",
+   "variants": [
+    "kvish shes"
+   ]
+  },
+  {
+   "term": "monit",
+   "category": "transportation",
+   "variants": []
+  },
+  {
+   "term": "rakevet",
+   "category": "transportation",
+   "variants": []
+  },
+  {
+   "term": "rav kav",
+   "category": "transportation",
+   "variants": []
+  },
+  {
+   "term": "tachana merkazit",
+   "category": "transportation",
+   "variants": [
+    "takhana merkazit",
+    "tahana merkazit"
+   ]
+  },
+  {
+   "term": "yitzhak navon",
+   "category": "transportation",
+   "variants": [
+    "yitshak navon",
+    "yizhak navon"
+   ]
+  },
+  {
+   "term": "agrat rishayon",
+   "category": "vehicles",
+   "variants": []
+  },
+  {
+   "term": "chelek",
+   "category": "vehicles",
+   "variants": [
+    "khelek",
+    "helek"
+   ]
+  },
+  {
+   "term": "chidush rishayon",
+   "category": "vehicles",
+   "variants": [
+    "khidush rishayon",
+    "hidush rishayon"
+   ]
+  },
+  {
+   "term": "doach",
+   "category": "vehicles",
+   "variants": [
+    "do'ach",
+    "doac",
+    "doakh",
+    "doah"
+   ]
+  },
+  {
+   "term": "doach chaniya",
+   "category": "vehicles",
+   "variants": [
+    "doach chaniyah",
+    "doakh khaniya",
+    "doah haniya"
+   ]
+  },
+  {
+   "term": "galgal",
+   "category": "vehicles",
+   "variants": []
+  },
+  {
+   "term": "mas rechev",
+   "category": "vehicles",
+   "variants": [
+    "mas rekhev",
+    "mas rehev"
+   ]
+  },
+  {
+   "term": "mishpat",
+   "category": "vehicles",
+   "variants": []
+  },
+  {
+   "term": "mispar rechev",
+   "category": "vehicles",
+   "variants": [
+    "mispar rekhev",
+    "mispar rehev"
+   ]
+  },
+  {
+   "term": "monit sherut",
+   "category": "vehicles",
+   "variants": []
+  },
+  {
+   "term": "more nehiga",
+   "category": "vehicles",
+   "variants": [
+    "more nehigah"
+   ]
+  },
+  {
+   "term": "nahag",
+   "category": "vehicles",
+   "variants": []
+  },
+  {
+   "term": "rechev",
+   "category": "vehicles",
+   "variants": [
+    "rekhev",
+    "rehev"
+   ]
+  },
+  {
+   "term": "rechev tziburi",
+   "category": "vehicles",
+   "variants": [
+    "rechev tziburih",
+    "rekhev tziburi",
+    "rehev tziburi",
+    "rechev tsiburi"
+   ]
+  },
+  {
+   "term": "rishayon nehiga",
+   "category": "vehicles",
+   "variants": [
+    "rishayon nehigah"
+   ]
+  },
+  {
+   "term": "tahanat delek",
+   "category": "vehicles",
+   "variants": []
+  },
+  {
+   "term": "teunah",
+   "category": "vehicles",
+   "variants": [
+    "teuna"
+   ]
+  },
+  {
+   "term": "tipul",
+   "category": "vehicles",
+   "variants": []
+  },
+  {
+   "term": "tzad gimel",
+   "category": "vehicles",
+   "variants": [
+    "tsad gimel",
+    "zad gimel"
+   ]
+  },
+  {
+   "term": "shemesh",
+   "category": "weather",
+   "variants": [
+    "shemes"
+   ]
+  },
+  {
+   "term": "bituach menahalim",
+   "category": "work",
+   "variants": [
+    "bituakh menahalim",
+    "bituah menahalim"
+   ]
+  },
+  {
+   "term": "bruto",
+   "category": "work",
+   "variants": [
+    "brutoh"
+   ]
+  },
+  {
+   "term": "chok avoda",
+   "category": "work",
+   "variants": [
+    "chok avodah",
+    "khok avoda",
+    "hok avoda"
+   ]
+  },
+  {
+   "term": "chozeh avoda",
+   "category": "work",
+   "variants": [
+    "chozeh avodah",
+    "khozeh avoda",
+    "hozeh avoda"
+   ]
+  },
+  {
+   "term": "chufsha",
+   "category": "work",
+   "variants": [
+    "chufshah",
+    "khufsha",
+    "hufsha"
+   ]
+  },
+  {
+   "term": "dmei chufsha",
+   "category": "work",
+   "variants": [
+    "dmei chufshah",
+    "dmei khufsha",
+    "dmei hufsha"
+   ]
+  },
+  {
+   "term": "hafrasha",
+   "category": "work",
+   "variants": [
+    "hafrashah"
+   ]
+  },
+  {
+   "term": "hanhala",
+   "category": "work",
+   "variants": [
+    "hanhalah"
+   ]
+  },
+  {
+   "term": "heskem kolektivi",
+   "category": "work",
+   "variants": [
+    "heskem kolektivih"
+   ]
+  },
+  {
+   "term": "hitpatrut",
+   "category": "work",
+   "variants": []
+  },
+  {
+   "term": "koach adam",
+   "category": "work",
+   "variants": [
+    "koakh adam",
+    "koah adam"
+   ]
+  },
+  {
+   "term": "maasik",
+   "category": "work",
+   "variants": []
+  },
+  {
+   "term": "machala",
+   "category": "work",
+   "variants": [
+    "machalah",
+    "makhala",
+    "mahala"
+   ]
+  },
+  {
+   "term": "maskoret",
+   "category": "work",
+   "variants": []
+  },
+  {
+   "term": "mishmeret",
+   "category": "work",
+   "variants": []
+  },
+  {
+   "term": "neto",
+   "category": "work",
+   "variants": [
+    "netoh"
+   ]
+  },
+  {
+   "term": "nikuim",
+   "category": "work",
+   "variants": []
+  },
+  {
+   "term": "oved",
+   "category": "work",
+   "variants": []
+  },
+  {
+   "term": "piturim",
+   "category": "work",
+   "variants": []
+  },
+  {
+   "term": "pitzuim",
+   "category": "work",
+   "variants": [
+    "pitsuim",
+    "pizuim"
+   ]
+  },
+  {
+   "term": "reayon avoda",
+   "category": "work",
+   "variants": [
+    "reayon avodah"
+   ]
+  },
+  {
+   "term": "sachar",
+   "category": "work",
+   "variants": [
+    "sakhar",
+    "sahar"
+   ]
+  },
+  {
+   "term": "sachar minimum",
+   "category": "work",
+   "variants": [
+    "sakhar minimum",
+    "sahar minimum"
+   ]
+  },
+  {
+   "term": "sachir",
+   "category": "work",
+   "variants": [
+    "sakhir",
+    "sahir"
+   ]
+  },
+  {
+   "term": "tlush",
+   "category": "work",
+   "variants": [
+    "tlus"
+   ]
+  },
+  {
+   "term": "tlush maskoret",
+   "category": "work",
+   "variants": []
+  },
+  {
+   "term": "vaad ovedim",
+   "category": "work",
+   "variants": []
+  },
+  {
+   "term": "yemei chufsha",
+   "category": "work",
+   "variants": [
+    "yemei chufshah",
+    "yemei khufsha",
+    "yemei hufsha"
+   ]
+  },
+  {
+   "term": "yemei machala",
+   "category": "work",
+   "variants": [
+    "yemei machalah",
+    "yemei makhala",
+    "yemei mahala"
+   ]
+  },
+  {
+   "term": "tevoni",
+   "category": "food",
+   "variants": [
+    "teva'oni",
+    "tiv'oni"
+   ]
+  },
+  {
+   "term": "Derekh Hebron",
+   "category": "place",
+   "variants": [
+    "Derech Hevron",
+    "Derekh Hevron",
+    "Derech Hebron",
+    "Hebron Derekh",
+    "Hevron Derech"
+   ]
+  }
+ ]
+}
