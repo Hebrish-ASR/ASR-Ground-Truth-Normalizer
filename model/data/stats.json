@@ -1,0 +1,271 @@
+{
+ "built": "2026-12-09",
+ "gtnorm_commit": "1625f33",
+ "gtnorm_uncommitted": [],
+ "asr_training_commit": "646016a7",
+ "unique_candidate_golds": 250569,
+ "usable_golds": 247188,
+ "splits": {
+  "train": {
+   "rows": 143446,
+   "kinds": {
+    "context:degrees": 108,
+    "context:degrees:keep": 86,
+    "context:half": 114,
+    "context:half:keep": 86,
+    "context:hebrew": 54,
+    "context:hebrew:keep": 73,
+    "context:k": 134,
+    "context:k:keep": 50,
+    "context:millions": 106,
+    "context:millions:keep": 81,
+    "context:pounds": 109,
+    "context:pounds:keep": 96,
+    "drift:char": 24000,
+    "drift:currency": 1761,
+    "drift:date": 2410,
+    "drift:lexicon": 5252,
+    "drift:lexicon-casing": 478,
+    "drift:lexicon-variant": 3319,
+    "drift:mixed": 21530,
+    "drift:model-size": 163,
+    "drift:number": 10854,
+    "drift:percent": 1485,
+    "drift:phone": 587,
+    "drift:time": 3334,
+    "drift:unit": 1241,
+    "identity": 40788,
+    "identity:exempt": 12462,
+    "identity:tricky": 4128,
+    "real:gtnorm-fix": 8219,
+    "real:page-rewrite": 338
+   },
+   "verified": {
+    "identity": 57378,
+    "fix": 81173,
+    "llm": 1097,
+    "flag": 3797,
+    "page-rewrite": 1
+   }
+  },
+  "validation": {
+   "rows": 7170,
+   "kinds": {
+    "context:degrees": 16,
+    "context:degrees:keep": 12,
+    "context:half": 13,
+    "context:half:keep": 7,
+    "context:hebrew": 5,
+    "context:hebrew:keep": 14,
+    "context:k": 18,
+    "context:k:keep": 6,
+    "context:millions": 9,
+    "context:millions:keep": 8,
+    "context:pounds": 15,
+    "context:pounds:keep": 12,
+    "drift:char": 666,
+    "drift:currency": 198,
+    "drift:date": 85,
+    "drift:lexicon": 357,
+    "drift:lexicon-casing": 10,
+    "drift:lexicon-variant": 127,
+    "drift:mixed": 666,
+    "drift:model-size": 6,
+    "drift:number": 666,
+    "drift:percent": 169,
+    "drift:phone": 12,
+    "drift:time": 121,
+    "drift:unit": 172,
+    "identity": 1781,
+    "identity:exempt": 368,
+    "identity:tricky": 719,
+    "real:gtnorm-fix": 631,
+    "real:page-rewrite": 281
+   },
+   "verified": {
+    "fix": 4030,
+    "identity": 2868,
+    "llm": 135,
+    "flag": 137
+   }
+  },
+  "test": {
+   "rows": 8000,
+   "kinds": {
+    "context:degrees": 13,
+    "context:degrees:keep": 5,
+    "context:half": 9,
+    "context:half:keep": 5,
+    "context:hebrew": 7,
+    "context:hebrew:keep": 6,
+    "context:k": 21,
+    "context:k:keep": 4,
+    "context:millions": 18,
+    "context:millions:keep": 6,
+    "context:pounds": 9,
+    "context:pounds:keep": 6,
+    "drift:char": 664,
+    "drift:currency": 194,
+    "drift:date": 74,
+    "drift:lexicon": 469,
+    "drift:lexicon-casing": 26,
+    "drift:lexicon-variant": 238,
+    "drift:mixed": 662,
+    "drift:model-size": 30,
+    "drift:number": 663,
+    "drift:percent": 204,
+    "drift:phone": 21,
+    "drift:time": 134,
+    "drift:unit": 164,
+    "identity": 1967,
+    "identity:exempt": 432,
+    "identity:tricky": 801,
+    "real:gtnorm-fix": 845,
+    "real:page-rewrite": 303
+   },
+   "verified": {
+    "identity": 3200,
+    "fix": 4426,
+    "flag": 264,
+    "llm": 109,
+    "page-rewrite": 1
+   }
+  }
+ },
+ "pilot": {
+  "rows": 5000,
+  "kinds": {
+   "context:degrees": 84,
+   "context:degrees:keep": 83,
+   "context:half": 83,
+   "context:half:keep": 83,
+   "context:hebrew": 54,
+   "context:hebrew:keep": 73,
+   "context:k": 84,
+   "context:k:keep": 50,
+   "context:millions": 83,
+   "context:millions:keep": 81,
+   "context:pounds": 83,
+   "context:pounds:keep": 83,
+   "drift:char": 515,
+   "drift:currency": 106,
+   "drift:date": 133,
+   "drift:lexicon": 178,
+   "drift:lexicon-casing": 86,
+   "drift:lexicon-variant": 147,
+   "drift:mixed": 474,
+   "drift:model-size": 85,
+   "drift:number": 288,
+   "drift:percent": 110,
+   "drift:phone": 92,
+   "drift:time": 145,
+   "drift:unit": 104,
+   "identity": 813,
+   "identity:exempt": 296,
+   "identity:tricky": 158,
+   "real:gtnorm-fix": 255,
+   "real:page-rewrite": 91
+  }
+ },
+ "identity_share": {
+  "train": 0.403,
+  "validation": 0.408,
+  "test": 0.404
+ },
+ "skipped_and_unverified": {
+  "skip:gold-flagged": 3104,
+  "skip:gold-not-fixable": 256,
+  "skip:page-rewrite-pm": 31,
+  "skip:page-rewrite-target-not-conforming": 87,
+  "skip:pm-or-long": 54,
+  "unverified:char": 3,
+  "unverified:char:multi": 2436,
+  "unverified:currency": 187,
+  "unverified:currency:multi": 222,
+  "unverified:date": 1,
+  "unverified:date:multi": 81,
+  "unverified:lexicon": 217,
+  "unverified:lexicon-casing": 85,
+  "unverified:lexicon-variant": 566,
+  "unverified:lexicon:multi": 313,
+  "unverified:model-size": 43,
+  "unverified:model-size:multi": 67,
+  "unverified:number": 2939,
+  "unverified:number:multi": 2781,
+  "unverified:percent": 23,
+  "unverified:percent:multi": 168,
+  "unverified:phone": 56,
+  "unverified:phone:multi": 59,
+  "unverified:time": 13,
+  "unverified:time:multi": 83,
+  "unverified:unit": 6,
+  "unverified:unit:multi": 106
+ },
+ "unverified_examples": {
+  "number": [
+   "The arnona went up to 1,240 NIS for 2 months, which is about 6% more than last year. -> The arnona went up to 1,240 NIS for 2 months, which is about 6% more than last year. (gold: The arnona went up to 1,240 NIS for two months, which is about 6% more than last year.)",
+   "Rami Levy had chicken breast at 34.90 NIS a kilo, so I bought 2 kilos. -> Rami Levy had chicken breast at 34.90 NIS a kilo, so I bought 2 kg. (gold: Rami Levy had chicken breast at 34.90 NIS a kilo, so I bought two kilos.)",
+   "The drive from Yerushalayim to Haifa is about 150 km, roughly 2 hours without traffic. -> The drive from Yerushalayim to Haifa is about 150 km, roughly 2 hours without traffic. (gold: The drive from Yerushalayim to Haifa is about 150 km, roughly two hours without traffic.)",
+   "Hi Dana, I'm free for a call after the tzaharon tomorrow, so anytime from 2 onwards works for me. Let me know what suits you. -> Hi Dana, I'm free for a call after the tzaharon tomorrow, so anytime from 2 onwards works for me. Let me know what suits you. (gold: Hi Dana, I'm free for a call after the tzaharon tomorrow, so anytime from two onwards works for me. Let me know what suits you.)",
+   "Thanks for sending the quote. We can install the 2 access points at the Kiryat Gat warehouse next Tuesday if someone is there to open the gate. -> Thanks for sending the quote. We can install the 2 access points at the Kiryat Gat warehouse next Tuesday if someone is there to open the gate. (gold: Thanks for sending the quote. We can install the two access points at the Kiryat Gat warehouse next Tuesday if someone is there to open the gate.)"
+  ],
+  "model-size": [
+   "RoundPipe enables LoRA fine-tuning of the Qwen3-235b model with 31K sequence length on a single server. -> RoundPipe enables LoRA fine-tuning of the Qwen3-235b model with 31K sequence length on a single server. (gold: RoundPipe enables LoRA fine-tuning of the Qwen3-235B model with 31K sequence length on a single server.)",
+   "Dynamic data selection consistently outperforms static full-data training on MMLU across both Mistral-7B and Llama-3.2-three B. -> Dynamic data selection consistently outperforms static full-data training on MMLU across both Mistral-7B and Llama-3.2-three B. (gold: Dynamic data selection consistently outperforms static full-data training on MMLU across both Mistral-7B and Llama-3.2-3B.)",
+   "When applied to Qwen3-30 B and Seed-OSS-36B, this shift to native evolution yields a 20% performance increase on WebVoyager and WebWalker. -> When applied to Qwen3-30 B and Seed-OSS-36B, this shift to native evolution yields a 20% performance increase on WebVoyager and WebWalker. (gold: When applied to Qwen3-30B and Seed-OSS-36B, this shift to native evolution yields a 20% performance increase on WebVoyager and WebWalker.)",
+   "Fritter-Parakeet-0.6B and Fritter-Nemotron-0.6 B are the two variants. -> Fritter-Parakeet-0.6B and Fritter-Nemotron-0.6 B are the two variants. (gold: Fritter-Parakeet-0.6B and Fritter-Nemotron-0.6B are the two variants.)",
+   "The Fritter-Nemotron-0.6 B run would use the same flags as Shakshuka. -> The Fritter-Nemotron-0.6 B run would use the same flags as Shakshuka. (gold: The Fritter-Nemotron-0.6B run would use the same flags as Shakshuka.)"
+  ],
+  "lexicon": [
+   "Reminder: Meytal is bringing her dati cousin on Friday, so let's grab a kafe hafuch beforehand and sort out the menu. -> Reminder: Meytal is bringing her dati cousin on Friday, so let's grab a kafe hafuch beforehand and sort out the menu. (gold: Reminder: Meital is bringing her dati cousin on Friday, so let's grab a kafe hafuch beforehand and sort out the menu.)",
+   "I saw a Gottex swimsuit in the window, Meytal, and thought of your holiday. -> I saw a Gottex swimsuit in the window, Meytal, and thought of your holiday. (gold: I saw a Gottex swimsuit in the window, Meital, and thought of your holiday.)",
+   "Reminder for Meytal: bring the Mesillas Yesharim to shul before the teudat bagrut class. -> Reminder for Meytal: bring the Mesillas Yesharim to shul before the teudat bagrut class. (gold: Reminder for Meital: bring the Mesillas Yesharim to shul before the teudat bagrut class.)",
+   "Even the study of Torah is prohibited while the Chazan is repeating the Shemoneh Esrei prayer, and needless to say that you must take care to avoid idle conversation. -> Even the study of Torah is prohibited while the Chazan is repeating the Shemoneh Esrei prayer, and needless to say that you must take care to avoid idle conversation. (gold: Even the study of Torah is prohibited while the chazan is repeating the Shemoneh Esrei prayer, and needless to say that you must take care to avoid idle conversation.)",
+   "The husband appealed the ruling to the Rabbinic Court of Appeals, which at the time included Rav Avraham Shapira, which sustained the ruling of the Ashdod Beit Din. -> The husband appealed the ruling to the Rabbinic Court of Appeals, which at the time included Rav Avraham Shapira, which sustained the ruling of the Ashdod Beit Din. (gold: The husband appealed the ruling to the Rabbinic Court of Appeals, which at the time included Rav Avraham Shapira, which sustained the ruling of the Ashdod beit din.)"
+  ],
+  "currency": [
+   "Find six bottles of unscented dish soap on Instacart. The unit price has to be under three dollars and they need to be in stock. Buy it and schedule delivery for tomorrow morning. -> Find six bottles of unscented dish soap on Instacart. The unit price has to be under $3 and they need to be in stock. Buy it and schedule delivery for tomorrow morning. (gold: Find six bottles of unscented dish soap on Instacart. The unit price has to be under $3, and they need to be in stock. Buy it and schedule delivery for tomorrow morning.)",
+   "Set a price alert on the Aeron chair at every office furniture seller you can find, and buy it automatically the moment it drops under seven hundred dollars then have it delivered to the studio on a Tuesday. -> Set a price alert on the Aeron chair at every office furniture seller you can find, and buy it automatically the moment it drops under $700 then have it delivered to the studio on a Tuesday. (gold: Set a price alert on the Aeron chair at every office furniture seller you can find, and buy it automatically the moment it drops under $700, then have it delivered to the studio on a Tuesday.)",
+   "Order a gift card from Visa for my assistant's birthday. Load one hundred dollars add a card message that says 'Happy Birthday,' and send it to her email on the morning of the 12th. -> Order a gift card from Visa for my assistant's birthday. Load $100 add a card message that says 'Happy Birthday,' and send it to her email on the morning of the 12th. (gold: Order a gift card from Visa for my assistant's birthday. Load $100, add a card message that says 'Happy Birthday,' and send it to her email on the morning of the 12th.)",
+   "Set a fifty dollars per transaction limit for the coffee and lunch agent at work. Monthly budget of $400 with no exceptions. Alert me if I'm trending over by the 20th. -> Set a fifty dollars per transaction limit for the coffee and lunch agent at work. Monthly budget of $400 with no exceptions. Alert me if I'm trending over by the 20th. (gold: Set a $50 per transaction limit for the coffee and lunch agent at work. Monthly budget of $400 with no exceptions. Alert me if I'm trending over by the 20th.)",
+   "Not that one. The refurbished laptop is a bad deal at that price. Search for a new unit from a different electronics retailer and stay under 900 dollars. Send me the top 3 options. -> Not that one. The refurbished laptop is a bad deal at that price. Search for a new unit from a different electronics retailer and stay under $900. Send me the top three options. (gold: Not that one. The refurbished laptop is a bad deal at that price. Search for a new unit from a different electronics retailer and stay under $900. Send me the top 3 options.)"
+  ],
+  "unit": [
+   "Export a list of all the Docker images sitting on the build server, with tags and sizes. Add a column for the last pull date. Anything over 2 gigabytes or untouched for 6 months goes on a cleanup shortlist. -> Export a list of all the Docker images sitting on the build server, with tags and sizes. Add a column for the last pull date. Anything over 2 GB or untouched for six months goes on a cleanup shortlist. (gold: Export a list of all the Docker images sitting on the build server, with tags and sizes. Add a column for the last pull date. Anything over 2 GB or untouched for 6 months goes on a cleanup shortlist.)",
+   "The image is only 800 kilobytes. -> The image is only 800 kilobytes. (gold: The image is only 800 KB.)",
+   "Let's add vocabulary for our automotive repair category: I need you to include these: torque, gasket, alternator, radiator, brake pad, and spark plug. For a numeric format, use 10 W-30. That's because mechanics use these terms daily. Please pull 200 sentences from the RepairPal forum, and that's it. -> Let's add vocabulary for our automotive repair category: I need you to include these: torque, gasket, alternator, radiator, brake pad, and spark plug. For a numeric format, use 10 W-30. That's because mechanics use these terms daily. Please pull 200 sentences from the RepairPal forum, and that's it. (gold: Let's add vocabulary for our automotive repair category: I need you to include these: torque, gasket, alternator, radiator, brake pad, and spark plug. For a numeric format, use 10W-30. That's because mechanics use these terms daily. Please pull 200 sentences from the RepairPal forum, and that's it.)",
+   "Points for my gastroenterologist follow-up with Erin Kelly. The burning pain is back most evenings, around a 6 out of 10. I have been taking omeprazole 20 milligrams twice a day for 3 weeks. It helps for a few hours but then wears off. I am also waking up at 3 AM with nausea about 4 nights a week. I would like to discuss whether to try a different dose or another test. -> Points for my gastroenterologist follow-up with Erin Kelly. The burning pain is back most evenings, around a 6 out of 10. I have been taking omeprazole 20 mg twice a day for three weeks. It helps for a few hours but then wears off. I am also waking up at 3 AM with nausea about 4 nights a week. I would like to discuss whether to try a different dose or another test. (gold: Points for my gastroenterologist follow-up with Erin Kelly. The burning pain is back most evenings, around a 6 out of 10. I have been taking omeprazole 20 mg twice a day for 3 weeks. It helps for a few hours but then wears off. I am also waking up at 3 AM with nausea about 4 nights a week. I would like to discuss whether to try a different dose or another test.)",
+   "Shopping list for the pharmacy and household run: 1 bottle of shampoo, 2 tubes of toothpaste, 500 grams of soap, 1 pack of bandages, 200 millilitres of antiseptic, 6 rolls of toilet paper and a box of tissues. -> Shopping list for the pharmacy and household run: 1 bottle of shampoo, 2 tubes of toothpaste, 500 grams of soap, 1 pack of bandages, 200 ml of antiseptic, six rolls of toilet paper and a box of tissues. (gold: Shopping list for the pharmacy and household run: 1 bottle of shampoo, 2 tubes of toothpaste, 500 grams of soap, 1 pack of bandages, 200 ml of antiseptic, 6 rolls of toilet paper and a box of tissues.)"
+  ],
+  "percent": [
+   "With a few tweaks we can eke out about 10 percent more speed from the same GPU. -> With a few tweaks we can eke out about 10 percent more speed from the same GPU. (gold: With a few tweaks we can eke out about 10% more speed from the same GPU.)",
+   "I chanced my arm and asked for a discount, and they gave me 15 percent off. -> I chanced my arm and asked for a discount, and they gave me 15 percent off. (gold: I chanced my arm and asked for a discount, and they gave me 15% off.)",
+   "Pi-hole on 10.0.0.53 is blocking 18 percent of queries. -> Pi-hole on 10.0.0.53 is blocking 18 percent of queries. (gold: Pi-hole on 10.0.0.53 is blocking 18% of queries.)",
+   "Oxygen saturation is 100 %. -> Oxygen saturation is 100 %. (gold: Oxygen saturation is 100%.)",
+   "Sats are ninety-nine percent on room air. -> Sats are ninety-nine percent on room air. (gold: Sats are 99% on room air.)"
+  ],
+  "time": [
+   "The poster in the window said craic agus ceol every Friday from nine o'clock. -> The poster in the window said craic agus ceol every Friday from nine o'clock. (gold: The poster in the window said craic agus ceol every Friday from 9 o'clock.)",
+   "I'm collecting Rian from football training at six tonight. -> I'm collecting Rian from football training at six tonight. (gold: I'm collecting Rian from football training at 6 tonight.)",
+   "Tell Paidi the match has been moved to three o'clock. -> Tell Paidi the match has been moved to three o'clock. (gold: Tell Paidi the match has been moved to 3 o'clock.)",
+   "I'm picking Cathal up from the airport at nine tonight. -> I'm picking Cathal up from the airport at nine tonight. (gold: I'm picking Cathal up from the airport at 9 tonight.)",
+   "Could you confirm you have Lindqvist down for the eleven o'clock slot? -> Could you confirm you have Lindqvist down for the eleven o'clock slot? (gold: Could you confirm you have Lindqvist down for the 11 o'clock slot?)"
+  ],
+  "phone": [
+   "My Irish number is 0855551128. -> My Irish number is 0855551128. (gold: My Irish number is 085-555-1128.)",
+   "Her Irish mobile is 0835557730. -> Her Irish mobile is 0835557730. (gold: Her Irish mobile is 083-555-7730.)",
+   "The farm's number is 086 555 0612. -> The farm's number is 086 555 0612. (gold: The farm's number is 086-555-0612.)",
+   "The number is 087 555 6200. -> The number is 087 555 6200. (gold: The number is 087-555-6200.)",
+   "Ring Sarah on 083 851 3040 around 7:30. -> Ring Sarah on 083 851 3040 around 7:30. (gold: Ring Sarah on 083-851-3040 around 7:30.)"
+  ],
+  "char": [
+   "Sell 15 Near Protocol  units in 3 orders and keep the remaining balance untouched. -> Sell 15 Near Protocol units in three orders and keep the remaining balance untouched. (gold: Sell 15 Near Protocol units in 3 orders and keep the remaining balance untouched.)",
+   "Find the beit  knesset closest to the apartment and ask if they know a good mohel. -> Find the beit Knesset closest to the apartment and ask if they know a good mohel. (gold: Find the beit knesset closest to the apartment and ask if they know a good mohel.)",
+   "Remind me to go to the beit  knesset after work for Tehillim. -> Remind me to go to the beit Knesset after work for Tehillim. (gold: Remind me to go to the beit knesset after work for Tehillim.)"
+  ],
+  "date": [
+   "Add to my admin tasks. Chase Omar Walsh for the signed lease by Thursday, high priority. Also put a reminder to file the VAT return on May 3rd. Now for shopping. Add 2 litres of milk, a loaf of wholemeal bread, and six eggs. Get the own-brand oats if the usual ones are out. Keep it simple, no need to explain. -> Add to my admin tasks. Chase Omar Walsh for the signed lease by Thursday, high priority. Also put a reminder to file the VAT return on May 3. Now for shopping. Add two litres of milk, a loaf of wholemeal bread, and six eggs. Get the own-brand oats if the usual ones are out. Keep it simple, no need to explain. (gold: Add to my admin tasks. Chase Omar Walsh for the signed lease by Thursday, high priority. Also put a reminder to file the VAT return on May 3. Now for shopping. Add 2 litres of milk, a loaf of wholemeal bread, and six eggs. Get the own-brand oats if the usual ones are out. Keep it simple, no need to explain.)"
+  ]
+ },
+ "cross_split_target_leaks_dropped": 4
+}

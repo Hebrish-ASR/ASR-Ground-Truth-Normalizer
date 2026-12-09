@@ -4,3 +4,7 @@ __pycache__/
 *.egg-info/
 build/
 dist/
+# model/ training pairs: rebuilt by model/build_pairs.py (about 70 MB); pilot, stats and the LLM sources are committed
+model/data/train.jsonl
+model/data/validation.jsonl
+model/data/test.jsonl
