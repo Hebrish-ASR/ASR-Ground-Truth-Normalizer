@@ -680,13 +680,14 @@ Default source: ASR-Training docs/dataset.md, 'Numbers' and 'Conventions settled
 
 **auto-fix**, severity medium.
 
-7pm, 7PM, 7 pm, 7 p.m. -> 7 PM; 4:30am -> 4:30 AM. A sentence-final 'p.m.' keeps its full stop.
+7pm, 7PM, 7 pm, 7 p.m. -> 7 PM; 4:30am -> 4:30 AM. A sentence-final 'p.m.' keeps its full stop. A dot that also ends the sentence stays (2 p.m. Knesset -> 2 PM. Knesset), except before a time zone (8 p.m. Eastern -> 8 PM Eastern) (2026-12-09).
 
 | Correct | Incorrect | Fixed to |
 |---|---|---|
 | `Wake me at 7 PM.` | `Wake me at 7pm.` | `Wake me at 7 PM.` |
 | `The flight is at 4:30 AM, so 8-10 AM is free.` | `It starts at 3 p.m.` | `It starts at 3 PM.` |
-|  | `Call at 9AM tomorrow.` | `Call at 9 AM tomorrow.` |
+| `We met at 8 PM Eastern time.` | `Call at 9AM tomorrow.` | `Call at 9 AM tomorrow.` |
+|  | `On Thursday at 2 p.m. Knesset Speaker Amir Ohana spoke.` | `On Thursday at 2 PM. Knesset Speaker Amir Ohana spoke.` |
 
 Source: docs/dataset.md, 'Conventions settled for the clean baseline' (Daniel, 2026-11-09; replaced 9AM / 7:30PM of 2026-10-27).
 

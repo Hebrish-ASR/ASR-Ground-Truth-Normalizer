@@ -361,7 +361,10 @@ def p_yen(text, ctx):
 # ---- TIME-* ------------------------------------------------------------------------------------------------------------
 def p_ampm(text, ctx):
     yield from sub_edits(re.compile(r"(?<![\d:])(\d{1,2}(?::\d\d)?)\s?([ap])\.m\.(?=\s*$)", re.I), lambda m, t: f"{m.group(1)} {m.group(2).upper()}M.", text)
-    yield from sub_edits(re.compile(r"(?<![\d:])(\d{1,2}(?::\d\d)?)\s?([ap])\.m\.(?=\W|$)(?!\s*$)", re.I), lambda m, t: f"{m.group(1)} {m.group(2).upper()}M", text)
+    # "at 2 p.m. Knesset Speaker ...": the dot also ends the sentence before a capital that is not a time zone (2026-12-09)
+    yield from sub_edits(re.compile(r"(?<![\d:])(\d{1,2}(?::\d\d)?)\s?([ap])\.m\.(?=\s+(?!(?:Eastern|Central|Pacific|Mountain|EST|EDT|CST|CDT|PST|PDT|MST|MDT|UTC|GMT|BST|CET|CEST|IST|Israel|Zulu|local)\b)[A-Z])"),
+                         lambda m, t: f"{m.group(1)} {m.group(2).upper()}M.", text)
+    yield from sub_edits(re.compile(r"(?<![\d:])(\d{1,2}(?::\d\d)?)\s?([ap])\.m\.(?=\W|$)(?!\s*$)(?-i:(?!\s+(?!(?:Eastern|Central|Pacific|Mountain|EST|EDT|CST|CDT|PST|PDT|MST|MDT|UTC|GMT|BST|CET|CEST|IST|Israel|Zulu|local)\b)[A-Z]))", re.I), lambda m, t: f"{m.group(1)} {m.group(2).upper()}M", text)
     yield from sub_edits(re.compile(r"(?<!\b(?:Plus|Mini) )(?<!\bPro )(?<!\bMax )(?<![\d:])(\d{1,2}(?::\d\d)?)\s?([AaPp])[Mm]\b"),
                          lambda m, t: f"{m.group(1)} {m.group(2).upper()}M", text)  # not a product name (Shelly Plus 1PM)
 
