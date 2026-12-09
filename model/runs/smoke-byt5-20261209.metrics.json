@@ -1,0 +1,59 @@
+{
+ "rows": 40,
+ "exact_match": 0.775,
+ "exact_match_per_kind": {
+  "CUR-001": {
+   "em": 1.0,
+   "rows": 20
+  },
+  "identity": {
+   "em": 0.55,
+   "rows": 20
+  }
+ },
+ "identity_rows": 20,
+ "over_edit_rate": 0.45,
+ "drift_rows": 20,
+ "under_edit_rate": 0.0,
+ "drift_exact_match": 1.0,
+ "gtnorm": {
+  "violations_input": 20,
+  "violations_output": 0,
+  "violations_target": 0,
+  "rows_output_violates_beyond_target": 0,
+  "rows_output_adds_violations": 0,
+  "rate_output_violates_beyond_target": 0.0,
+  "rate_output_adds_violations": 0.0
+ },
+ "guard": {
+  "accepted": 20,
+  "accept_rate": 0.5,
+  "precision_exact": 1.0,
+  "guarded_exact_match": 1.0,
+  "reasons": {
+   "fixes_violations": 20,
+   "no_change": 11,
+   "unjustified_edit": 9
+  }
+ },
+ "run": "smoke-byt5-20261209",
+ "mode": "smoke",
+ "model": "google/byt5-small",
+ "train_file": "train.jsonl",
+ "eval_file": "validation.jsonl",
+ "train_rows": 160,
+ "steps": 60,
+ "rows_seen": 960,
+ "epochs_done": 6.0,
+ "train_loss": 0.61849,
+ "train_seconds": 13.8,
+ "train_rows_per_second": 69.67,
+ "generate_seconds": 0.8,
+ "total_seconds": 24.6,
+ "gpu": "NVIDIA L4",
+ "peak_gpu_mem_gb": 5.62,
+ "lr": 0.0003,
+ "batch_size": 16,
+ "optim": "adamw_torch_fused",
+ "date": "2026-12-09"
+}
