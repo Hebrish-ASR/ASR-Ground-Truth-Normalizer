@@ -292,6 +292,15 @@ def p_dollar_euro(text, ctx):
     yield from sub_edits(re.compile(rf"(?<![\w$€£.,-])({NUM}(?: (?:million|billion|trillion))?) (?:euros?|EUR)\b(?! (?:shekels?|dollars?|yen|francs?|pounds?)\b)"), lambda m, t: f"€{m.group(1)}", text)
 
 
+def p_iso_prefix(text, ctx):
+    """CUR-009 (Daniel, 2026-12-09: "USD for dollar amounts where we're using the dollar symbol as a convention"): an ISO code or US$ before
+    the amount is the prefix symbol; ILS before the amount is N NIS."""
+    sym = {"USD": "$", "US$": "$", "EUR": "€", "GBP": "£"}
+    yield from sub_edits(re.compile(rf"(?<![\w$€£])(USD|US\$|EUR|GBP) ?({NUM}(?: (?:million|billion|trillion))?)(?![\w.,]*\d)"),
+                         lambda m, t: f"{sym[m.group(1)]}{m.group(2)}", text)
+    yield from sub_edits(re.compile(rf"(?<![\w$€£])ILS ?({NUM}(?: (?:million|billion|trillion))?)(?![\w.,]*\d)"), lambda m, t: f"{m.group(1)} NIS", text)
+
+
 def p_pounds(text, ctx):
     def f(m, t):
         if re.match(r"\s+(?:of|in weight|heavier|lighter|overweight)\b", t[m.end():], re.I) or re.search(r"\b(?:weigh\w*|lost|gained)\s+$", t[:m.start()], re.I):
@@ -408,7 +417,7 @@ PASSES = {
     "UNIT-001": [p_unit_words], "UNIT-002": [p_unit_space], "UNIT-003": [p_speed], "UNIT-004": [p_temperature],
     "UNIT-005": [p_temperature_degrees],
     "CUR-001": [p_shekels], "CUR-002": [p_shekel_layout], "CUR-003": [p_dollar_euro], "CUR-004": [p_pounds],
-    "CUR-005": [p_symbol_after], "CUR-006": [p_money_words], "CUR-007": [p_minor_units], "CUR-008": [p_yen],
+    "CUR-005": [p_symbol_after], "CUR-006": [p_money_words], "CUR-007": [p_minor_units], "CUR-008": [p_yen], "CUR-009": [p_iso_prefix],
     "TIME-001": [p_ampm], "TIME-002": [p_times_words], "TIME-003": [p_half_past],
     "DATE-001": [p_date_ordinal], "DATE-002": [p_day_month], "DATE-003": [p_date_year_comma],
 }
