@@ -72,6 +72,28 @@ class PatchCases(unittest.TestCase):
         self.assertEqual(fix("An Nvidia GPU; 20 shekels.", {"task": "october-7"})[0], "An Nvidia GPU, 20 shekels.")  # chars only
         self.assertEqual(fix("The Rosh yeshiva and the kupat holim.", {"task": "israeli-names"})[0], "The rosh yeshiva and the kupat holim.")
 
+    def test_book_normalize_parity(self):
+        # ASR-Training scripts/book_normalize.py (2026-12-09): electrical units, garbled money, currency codes and words
+        cases = [
+            ("The tram runs on 750 volts.", "The tram runs on 750V."), ("Twelve volts is plenty.", None),
+            ("Use a 12 volts and a 2.5 kilowatts unit.", "Use a 12V and a 2.5kW unit."), ("A 100 amp hour pack.", "A 100Ah pack."),
+            ("It draws 500 milliamps at 2 kilovolts.", "It draws 500mA at 2kV."), ("A 1,500 volt-amp UPS.", "A 1,500VA UPS."),
+            ("Three speakers and one amp.", None), ("It runs on three point three volts.", "It runs on 3.3V."),
+            ("I have a Raspberry Pi Zero 2 W.", None), ("See Section 10 A.", None), ("Turn up the amp.", None),
+            ("They raised 42 million euros.", "They raised €42 million."), ("It fell 15 $1 million.", "It fell $15 million."),
+            ("It cost 725 $1,000.", "It cost $725,000."), ("It cost 130 1 million NIS.", "It cost 130 million NIS."),
+            ("We spent 200 dollars.", "We spent $200."), ("It cost 200 Canadian dollars.", None),
+            ("Pay NIS 40, ILS 40, ₪40 or 40 ILS.", "Pay 40 NIS, 40 NIS, 40 NIS or 40 NIS."),
+            ("Buy 5 pounds of rice.", None), ("A stick of 8 gigabytes or more.", "A stick of 8 GB or more."),
+            ("It bought 25 F 15IA jets.", None), ("A 3 metre wall and 12 square metres.", "A 3 m wall and 12 m2."),
+            ("From two metres away.", "From 2 m away."), ("A 55-inch TV and a quarter-inch bit.", "A 55 inch TV and a 1/4 inch bit."), ("USD 5.36 billion and 5 USD.", "$5.36 billion and $5."),
+        ]
+        for text, want in cases:
+            with self.subTest(text=text):
+                self.assertEqual(fix(text)[0], want or text)
+        # check mode runs CUR-006 on the original text: it must not suggest the old "42 €1 million"
+        self.assertEqual(check("They raised 42 million euros.", only=["CUR-006"]), [])
+
     def test_sentence_start_capital_kept(self):
         self.assertEqual(fix("3 files were lost.")[0], "Three files were lost.")
         self.assertEqual(fix("Rosh yeshiva Cohen spoke.")[0], "Rosh yeshiva Cohen spoke.")

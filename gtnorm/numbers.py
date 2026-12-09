@@ -40,7 +40,10 @@ DIGIT_OK_AFTER = re.compile(
     r"NIS|ILS|USD|EUR|GBP|million|billion|thousand|to\s+\d|or\s+\d|and\s+\d|-\d|\+|st\b|nd\b|rd\b|th\b|"
     r"in the (?:morning|afternoon|evening)|tonight|sharp|stars?\b|out of|x\b|"
     r"(?:pounds?|dollars?|euros?|quid|bucks|shekels?)\b|(?:giga|mega|kilo)?hertz\b|decibels?\b|(?:centi|milli|kilo)?met(?:er|re)s?\b|inch(?:es)?\b|degrees?\b|"
-    r"volts?\b|watts?\b|amps?\b|feet\b|foot\b|bus\b|line\b|route\b|train\b|platform\b))", re.I)
+    r"volts?\b|watts?\b|amps?\b|feet\b|foot\b|bus\b|line\b|route\b|train\b|platform\b|"
+    # unit words UNIT-001/006/007 abbreviate later: "8 gigabytes" -> "8 GB", never "eight gigabytes" (2026-12-09)
+    r"(?:kilo|mega|giga|tera)bytes?\b|kilos?\b|(?:kilo|milli)grams?\b|millilit(?:er|re)s?\b|square\b|"
+    r"(?:kilo|mega|giga|milli)?(?:watt|volt|amp(?:ere)?)s?\b|(?:watt|amp)[\s-]hours?\b))", re.I)
 COUNT_NOUN = re.compile(
     r"\s+(?:(?:more|other|new|big|small|large|extra|different|full|long|short|whole|separate|good|free|fresh|red|green|"
     r"blue|white|black|large|old|open|empty|cooked|boiled|main)\s+)?"
@@ -260,7 +263,7 @@ def p_speed(text, ctx):
 def p_temperature(text, ctx):
     yield from sub_edits(re.compile(rf"(-?{NUM})\s*(?:°\s*|degrees?\s+|º\s*)(C|F|Celsius|centigrade|Fahrenheit)\b", re.I),
                          lambda m, t: f"{m.group(1)}{'F' if m.group(2).lower().startswith('f') else 'C'}", text)
-    yield from sub_edits(re.compile(rf"(-?{NUM}) (C|F)\b(?=[\s,.?!]|$)(?! (?:plus|sharp|major|minor)\b)"),
+    yield from sub_edits(re.compile(rf"(-?{NUM}) (C|F)\b(?=[\s,.?!]|$)(?! (?:plus|sharp|major|minor)\b)(?![\s-]+\d)"),
                          lambda m, t: False if re.search(r"\b(?:grade|vitamin|plan|type|option)\s+$", t[:m.start()], re.I)
                          else m.group(1) + m.group(2), text)
 
@@ -286,9 +289,13 @@ def p_shekel_layout(text, ctx):
     yield from sub_edits(re.compile(rf"\b({NUM}(?: (?:million|billion|thousand))?) ILS\b"), lambda m, t: f"{m.group(1)} NIS", text)
 
 
+OTHER_DOLLARS = re.compile(r"\b(?:Canadian|Australian|Hong Kong|Singapore|New Zealand|Taiwan(?:ese)?|NZ|HK)\s*$")
+
+
 def p_dollar_euro(text, ctx):
+    # "200 Canadian dollars" never matches (the word sits between); "Canadian 200 dollars" is skipped too (house_style, 2026-12-09)
     yield from sub_edits(re.compile(rf"(?<![\w$€£.,-])({NUM}(?: (?:million|billion|trillion))?) (?:dollars?|bucks|USD)\b(?! bills?\b)(?! (?:shekels?|yen|euros?|francs?|pounds?)\b)"),
-                         lambda m, t: f"${m.group(1)}", text)
+                         lambda m, t: False if OTHER_DOLLARS.search(t[:m.start()]) else f"${m.group(1)}", text)
     yield from sub_edits(re.compile(rf"(?<![\w$€£.,-])({NUM}(?: (?:million|billion|trillion))?) (?:euros?|EUR)\b(?! (?:shekels?|dollars?|yen|francs?|pounds?)\b)"), lambda m, t: f"€{m.group(1)}", text)
 
 
@@ -323,7 +330,8 @@ def p_money_words(text, ctx):
     def f(m, t):
         words, cur = m.group(1), m.group(2).lower()
         before, after = t[:m.start()], t[m.end():]
-        if re.search(r"(point|,)\s*$", before, re.I) or re.match(rf"\s+(?!and\b|a\b)(?:{MONEY_NUMW})\b", after, re.I) \
+        # "42 million euros": a scale word after digits is not "one million" (house_style gave "42 €1 million"; CUR-010)
+        if re.search(r"\d[\d.,]*\s*$", before) or re.search(r"(point|,)\s*$", before, re.I) or re.match(rf"\s+(?!and\b|a\b)(?:{MONEY_NUMW})\b", after, re.I) \
                 or re.match(r"(?i)and\b", words) or re.fullmatch(r"(?i)a|and|a and", words.strip()):
             return False
         if cur in ("pound", "pounds") and re.match(r"\s+(?:of|heavier|lighter)\b", after, re.I):
@@ -410,14 +418,110 @@ def p_date_year_comma(text, ctx):
     return sub_edits(re.compile(rf"\b({MONTHS}) (\d{{1,2}}) ((?:19|20)\d\d)\b"), lambda m, t: f"{m.group(1)} {m.group(2)}, {m.group(3)}", text)
 
 
+# ---- CUR-010 garbled amounts from the old house_style.fix_money bug -----------------------------------------------------
+def p_garbled_money(text, ctx):
+    """house_style.fix_money read "42 million euros" as "million euros" = one million (fixed 2026-12-09): undo "42 €1 million"
+    -> "€42 million", "130 1 million NIS" -> "130 million NIS", "725 $1,000" -> "$725,000" (port of book_normalize.fix_garbled_money)."""
+    yield from sub_edits(re.compile(r"\b(\d[\d.,]*) ([€$£])1 (million|billion|trillion)\b"), lambda m, t: f"{m[2]}{m[1]} {m[3]}", text)
+    yield from sub_edits(re.compile(r"\b(\d[\d.,]*) 1 (million|billion|trillion) NIS\b"), lambda m, t: f"{m[1]} {m[2]} NIS", text)
+    yield from sub_edits(re.compile(r"\b(\d[\d,]*) ([€$£])1,000\b(?![,.]?\d)"),
+                         lambda m, t: f"{m[2]}{int(m[1].replace(',', '')) * 1000:,}", text)
+
+
+# ---- UNIT-006 electrical units joined to the number: 12V, 10A, 65W, 2.5kW ---------------------------------------------
+ELEC_WORDS = [(r"milliamp(?:ere)?[\s-]hours?", "mAh"), (r"kilowatt[\s-]hours?", "kWh"), (r"megawatt[\s-]hours?", "MWh"),
+              (r"gigawatt[\s-]hours?", "GWh"), (r"watt[\s-]hours?", "Wh"), (r"amp(?:ere)?[\s-]hours?", "Ah"),
+              (r"milliamp(?:ere)?s?", "mA"), (r"kilowatts?", "kW"), (r"megawatts?", "MW"), (r"gigawatts?", "GW"),
+              (r"kilovolts?", "kV"), (r"millivolts?", "mV"), (r"volt[\s-]amps?", "VA"), (r"amp(?:ere)?s?", "A"), (r"volts?", "V"),
+              (r"watts?", "W")]
+ELEC_RX = "|".join(rx for rx, _ in ELEC_WORDS)
+ELEC_SYM = r"mAh|kWh|MWh|GWh|Wh|Ah|mA|kW|MW|GW|kV|mV|VA|V|W"  # a spaced `A` is left (`Section 10 A`)
+ELEC_NUMW = rf"(?:(?:{'|'.join(TENS)})(?:[\s-](?:{'|'.join(UNITS[1:])}))?|{'|'.join(UNITS[1:] + TEENS)})"
+
+
+def p_electrical_words(text, ctx):
+    """A number word before an electrical unit becomes digits ("twelve volts" -> "12 volts", then 12V), except at a sentence
+    start (capitalised) and before a singular "amp" (the amplifier: "three speakers and one amp", 2026-12-03)."""
+    def f(m, t):
+        s = m.group(0)
+        if s[0].isupper():
+            return False
+        parts = re.split(r"[\s-]point[\s-]", s.lower(), maxsplit=1)
+        n = words_to_int(parts[0])
+        if n is None:
+            return False
+        return f"{n}.{VAL[parts[1]]}" if len(parts) == 2 else str(n)
+    return sub_edits(re.compile(rf"\b(?<![\w/.-]){ELEC_NUMW}(?:[\s-]point[\s-](?:{'|'.join(UNITS)}))?(?![\s-]+amp\b)(?=[\s-]+(?:{ELEC_RX})\b)", re.I),
+                     f, text)
+
+
+def p_electrical(text, ctx):
+    for rx, ab in ELEC_WORDS:
+        yield from sub_edits(re.compile(rf"\b({NUM})[\s-]+(?:{rx})\b", re.I), lambda m, t, ab=ab: f"{m.group(1)}{ab}", text)
+
+
+def p_electrical_space(text, ctx):
+    # "230 V" -> "230V"; not a model name such as "Raspberry Pi Zero 2 W", not "12 V-2x6"
+    return sub_edits(re.compile(rf"(?<!Zero )\b({NUM}) ({ELEC_SYM})\b(?![-/]\d)"), lambda m, t: m.group(1) + m.group(2), text)
+
+
+# ---- UNIT-007 lengths and areas, UNIT-008 dimensions and inch sizes (port of conventions.py fix_lengths, 2026-11-30) -----
+LENGTH_RX = r"kilomet(?:er|re)s?|centimet(?:er|re)s?|millimet(?:er|re)s?|met(?:er|re)s?"
+SMALL_NUMW = rf"(?:(?:{'|'.join(TENS)})(?:[\s-](?:{'|'.join(UNITS[1:])}))?|{'|'.join(UNITS[1:] + TEENS)})"
+FRACTIONS = {"quarter": "1/4", "half": "1/2", "three-quarter": "3/4", "three-quarters": "3/4", "one-eighth": "1/8",
+             "three-eighths": "3/8", "five-eighths": "5/8", "seven-eighths": "7/8", "three-sixteenths": "3/16", "five-sixteenths": "5/16"}
+FRAC_RX = r"(quarter|half|three[- ]quarters?|one[- ]eighth|three[- ]eighths|five[- ]eighths|seven[- ]eighths|three[- ]sixteenths|five[- ]sixteenths)"
+
+
+def p_length_words(text, ctx):
+    """A number word before a length becomes digits ('three metres' -> '3 metres', then 3 m), except at a sentence start."""
+    def f(m, t):
+        s = m.group(0)
+        n = None if s[0].isupper() else words_to_int(s.lower())
+        return False if n is None else str(n)
+    return sub_edits(re.compile(rf"\b(?<![\w/.-]){SMALL_NUMW}(?=[\s-]+(?:{LENGTH_RX})\b)", re.I), f, text)
+
+
+def p_area(text, ctx):
+    yield from sub_edits(re.compile(rf"\b({NUM})[\s-]+(?:square met(?:er|re)s?|sq\.? ?m|sqm)\b", re.I), lambda m, t: f"{m.group(1)} m2", text)
+    yield from sub_edits(re.compile(rf"\b({NUM})[\s-]+square kilomet(?:er|re)s?\b", re.I), lambda m, t: f"{m.group(1)} km2", text)
+
+
+def p_metres(text, ctx):
+    # km, cm, mm are UNIT-001; this adds metres, and a hyphenated length ("a 10-metre strip")
+    for rx, ab in ((r"kilomet(?:er|re)s?", "km"), (r"centimet(?:er|re)s?", "cm"), (r"millimet(?:er|re)s?", "mm"), (r"met(?:er|re)s?", "m")):
+        yield from sub_edits(re.compile(rf"\b({NUM})[\s-]+(?:{rx})\b", re.I), lambda m, t, ab=ab: f"{m.group(1)} {ab}", text)
+
+
+def p_dimensions(text, ctx):
+    u = r"(?:\s?(cm|mm|m)\b)?"
+
+    def dims(m, t):
+        units = {x for x in (m.group(2), m.group(4), m.group(7)) if x}
+        if len(units) != 1:
+            return False
+        return " x ".join(x for x in (m.group(1), m.group(3), m.group(6)) if x) + " " + units.pop()
+    yield from sub_edits(re.compile(rf"\b(\d+(?:\.\d+)?){u}\s+by\s+(\d+(?:\.\d+)?){u}(\s+by\s+(\d+(?:\.\d+)?){u})?"), dims, text)
+    yield from sub_edits(re.compile(r"\b(\d+(?:\.\d+)?)x(\d+(?:\.\d+)?) ?(cm|mm|m)\b"), lambda m, t: f"{m[1]} x {m[2]} {m[3]}", text)
+
+
+def p_inch(text, ctx):
+    yield from sub_edits(re.compile(r"\b(\d+(?:\.\d+)?)-inch\b"), lambda m, t: f"{m[1]} inch", text)
+    yield from sub_edits(re.compile(rf"\b{FRAC_RX}[- ]inch\b", re.I),
+                         lambda m, t: FRACTIONS[re.sub(r"\s+", "-", m.group(1).lower())] + " inch", text)
+    yield from sub_edits(re.compile(r"\b(three|five|seven)[- ]eighths?(?=[- ](?:thread|spigot|stud|screw|adapter)s?\b)[- ]", re.I),
+                         lambda m, t: FRACTIONS[m.group(1).lower() + "-eighths"] + " ", text)
+
+
 PASSES = {
     "NUM-001": [p_small_counts], "NUM-002": [p_big_numbers], "NUM-003": [p_percent], "NUM-004": [p_k_numbers],
     "NUM-005": [p_scale_abbr], "NUM-006": [p_model_size], "NUM-007": [p_decimal_words], "NUM-008": [p_grouping],
     "NUM-009": [p_scale_abbr_flag], "NUM-010": [p_model_size_case],
     "UNIT-001": [p_unit_words], "UNIT-002": [p_unit_space], "UNIT-003": [p_speed], "UNIT-004": [p_temperature],
-    "UNIT-005": [p_temperature_degrees],
+    "UNIT-005": [p_temperature_degrees], "UNIT-006": [p_electrical_words, p_electrical, p_electrical_space],
+    "UNIT-007": [p_length_words, p_area, p_metres], "UNIT-008": [p_dimensions, p_inch],
     "CUR-001": [p_shekels], "CUR-002": [p_shekel_layout], "CUR-003": [p_dollar_euro], "CUR-004": [p_pounds],
-    "CUR-005": [p_symbol_after], "CUR-006": [p_money_words], "CUR-007": [p_minor_units], "CUR-008": [p_yen], "CUR-009": [p_iso_prefix],
+    "CUR-005": [p_symbol_after], "CUR-006": [p_money_words], "CUR-007": [p_minor_units], "CUR-008": [p_yen], "CUR-009": [p_iso_prefix], "CUR-010": [p_garbled_money],
     "TIME-001": [p_ampm], "TIME-002": [p_times_words], "TIME-003": [p_half_past],
     "DATE-001": [p_date_ordinal], "DATE-002": [p_day_month], "DATE-003": [p_date_year_comma],
 }

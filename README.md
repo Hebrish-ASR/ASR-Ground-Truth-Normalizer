@@ -8,7 +8,7 @@ Built for the fine-tunes of `nvidia/parakeet-tdt-0.6b-v2` in the Hebrish project
 code-switching, tech vocabulary and everyday Israeli English), but the engine is generic: the rules are JSON and the
 lexicon is data.
 
-**Status:** v0.1.0, 2026-11-28. Not published yet.
+**Status:** v0.2.0, 2026-12-09: parity with the training repo's `scripts/book_normalize.py` (electrical units UNIT-006, lengths and areas UNIT-007, dimensions and inch sizes UNIT-008, garbled money CUR-010). Not published yet.
 
 ## Why
 

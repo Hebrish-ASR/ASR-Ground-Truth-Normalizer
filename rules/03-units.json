@@ -3,31 +3,221 @@
  "intro": "Units after digits are abbreviated with a space, like 16 GB and 40%: 150 km, 40 kg, 6.5 mm, 180 cm, 120 ml (Daniel, 2026-11-09). This replaced the 2026-10-31 call that everyday units are words (kilometres, grams); units the 2026-11-09 list does not name (grams, ounces, hertz said in words) are open decision OD-06. Temperatures are 27C (Daniel, 2026-11-01); v2 has no degree sign.",
  "source_default": "ASR-Training docs/dataset.md, 'Conventions settled for the clean baseline' (2026-11-09); scripts/conventions.py fix_units",
  "rules": [
-  {"id": "UNIT-001", "title": "Unit words after digits are abbreviated", "autofix": true, "severity": "medium",
+  {
+   "id": "UNIT-001",
+   "title": "Unit words after digits are abbreviated",
+   "autofix": true,
+   "severity": "medium",
    "rule": "After digits: kilometres/kilometers -> km, kilograms/kilos -> kg, centimetres -> cm, millimetres -> mm, millilitres -> ml, milligrams -> mg, gigabytes -> GB, megabytes -> MB, terabytes -> TB. 'N pounds' (weight) is not touched.",
-   "correct": ["It is 5 km away.", "I bought two kilos of apples."],
-   "incorrect": [{"text": "It is 5 kilometers away.", "fixed": "It is 5 km away."}, {"text": "The bag is 23 kilos.", "fixed": "The bag is 23 kg."}],
-   "source": "docs/dataset.md, 'Conventions settled for the clean baseline' (2026-11-09)"},
-  {"id": "UNIT-002", "title": "A space between the number and the unit", "autofix": true, "severity": "medium",
+   "correct": [
+    "It is 5 km away.",
+    "I bought two kilos of apples."
+   ],
+   "incorrect": [
+    {
+     "text": "It is 5 kilometers away.",
+     "fixed": "It is 5 km away."
+    },
+    {
+     "text": "The bag is 23 kilos.",
+     "fixed": "The bag is 23 kg."
+    }
+   ],
+   "source": "docs/dataset.md, 'Conventions settled for the clean baseline' (2026-11-09)"
+  },
+  {
+   "id": "UNIT-002",
+   "title": "A space between the number and the unit",
+   "autofix": true,
+   "severity": "medium",
    "rule": "16GB -> 16 GB, 5km -> 5 km, 64KB -> 64 KB. Model sizes (3B) are the exception: NUM-006.",
-   "correct": ["My laptop has 16 GB of RAM.", "Use 64 KB blocks."],
-   "incorrect": [{"text": "My laptop has 16GB of RAM.", "fixed": "My laptop has 16 GB of RAM."}, {"text": "Use 64KB blocks.", "fixed": "Use 64 KB blocks."}],
-   "source": "docs/dataset.md, 'Contradiction check', units row (16GB vs 16 GB, 2026-10-20); conventions.py fix_units"},
-  {"id": "UNIT-003", "title": "Speed as km/h", "autofix": true, "severity": "low",
+   "correct": [
+    "My laptop has 16 GB of RAM.",
+    "Use 64 KB blocks."
+   ],
+   "incorrect": [
+    {
+     "text": "My laptop has 16GB of RAM.",
+     "fixed": "My laptop has 16 GB of RAM."
+    },
+    {
+     "text": "Use 64KB blocks.",
+     "fixed": "Use 64 KB blocks."
+    }
+   ],
+   "source": "docs/dataset.md, 'Contradiction check', units row (16GB vs 16 GB, 2026-10-20); conventions.py fix_units"
+  },
+  {
+   "id": "UNIT-003",
+   "title": "Speed as km/h",
+   "autofix": true,
+   "severity": "low",
    "rule": "'N km per hour' and 'N kilometres per hour' become N km/h.",
-   "correct": ["At 60 km/h."],
-   "incorrect": [{"text": "At 60 kilometres per hour.", "fixed": "At 60 km/h."}],
-   "source": "conventions.py fix_units (2026-11-09) and patch_ground_truth.py CASES; note the 2026-10-31 units call wrote 'kilometres per hour' (OD-06)"},
-  {"id": "UNIT-004", "title": "Temperatures as 27C", "autofix": true, "severity": "medium",
+   "correct": [
+    "At 60 km/h."
+   ],
+   "incorrect": [
+    {
+     "text": "At 60 kilometres per hour.",
+     "fixed": "At 60 km/h."
+    }
+   ],
+   "source": "conventions.py fix_units (2026-11-09) and patch_ground_truth.py CASES; note the 2026-10-31 units call wrote 'kilometres per hour' (OD-06)"
+  },
+  {
+   "id": "UNIT-004",
+   "title": "Temperatures as 27C",
+   "autofix": true,
+   "severity": "medium",
    "rule": "Digits plus a capital C or F, no space and no degree sign: 27C, -4C, 95F, read as 'twenty-seven degrees'. '27 degrees Celsius', '27°C' and '27 C' become 27C.",
-   "correct": ["It was 27C in Jerusalem.", "A fever of 38.5C."],
-   "incorrect": [{"text": "It was 27 degrees Celsius in Jerusalem.", "fixed": "It was 27C in Jerusalem."},
-                 {"text": "It was 27°C in Jerusalem.", "fixed": "It was 27C in Jerusalem."}],
-   "source": "docs/open-questions.md #37 and docs/dataset.md numerics row (temperatures settled by Daniel 2026-11-01: 27C over 27 degrees)"},
-  {"id": "UNIT-005", "title": "Bare 'N degrees'", "autofix": false, "severity": "low",
+   "correct": [
+    "It was 27C in Jerusalem.",
+    "A fever of 38.5C."
+   ],
+   "incorrect": [
+    {
+     "text": "It was 27 degrees Celsius in Jerusalem.",
+     "fixed": "It was 27C in Jerusalem."
+    },
+    {
+     "text": "It was 27°C in Jerusalem.",
+     "fixed": "It was 27C in Jerusalem."
+    }
+   ],
+   "source": "docs/open-questions.md #37 and docs/dataset.md numerics row (temperatures settled by Daniel 2026-11-01: 27C over 27 degrees)"
+  },
+  {
+   "id": "UNIT-005",
+   "title": "Bare 'N degrees'",
+   "autofix": false,
+   "severity": "low",
    "rule": "'27 degrees' with no scale is flagged: a temperature should be 27C (UNIT-004), an angle stays 'degrees'. docs/stories.md still lists '27 degrees' as a formatting target (OD-07).",
-   "correct": ["Turn it 90 degrees of rotation.", "It was 27C."],
-   "incorrect": [{"text": "It was 27 degrees outside."}],
-   "source": "UNIT-004 (2026-11-01) against docs/stories.md 'Chapter spec' ('units (27 degrees)')"}
+   "correct": [
+    "Turn it 90 degrees of rotation.",
+    "It was 27C."
+   ],
+   "incorrect": [
+    {
+     "text": "It was 27 degrees outside."
+    }
+   ],
+   "source": "UNIT-004 (2026-11-01) against docs/stories.md 'Chapter spec' ('units (27 degrees)')"
+  },
+  {
+   "id": "UNIT-006",
+   "title": "Electrical units joined to the number: 12V, 10A, 65W",
+   "autofix": true,
+   "severity": "medium",
+   "rule": "The symbol right after the digits, no space (unlike 16 GB and 150 km): 10A, 12V, 65W, 2.5kW, 400kWh, 5,000mAh, 500mA, 100Ah, 2kV, 50mV, 1,500VA. '750 volts' -> '750V', '65 watts' -> '65W', '48-volt' -> '48V', '230 V' -> '230V'. A number word before the unit becomes digits ('twelve volts' -> '12V') except at the start of a sentence. Kept: a unit with no number ('a few volts', 'the amp'), a number word before a singular 'amp' (the amplifier: 'one amp'), a spaced 'A' ('Section 10 A'), model names ('Raspberry Pi Zero 2 W', 'Shure Beta 58A', 'Cat 6A', '12V-2x6').",
+   "correct": [
+    "Plug it into a 12V socket.",
+    "The charger gives 65W.",
+    "Three speakers and one amp.",
+    "Twelve volts is the standard.",
+    "I have a Raspberry Pi Zero 2 W.",
+    "It only needs a few volts."
+   ],
+   "incorrect": [
+    {
+     "text": "The line runs at 750 volts.",
+     "fixed": "The line runs at 750V."
+    },
+    {
+     "text": "Plug it into a twelve volts socket.",
+     "fixed": "Plug it into a 12V socket."
+    },
+    {
+     "text": "The charger gives 65 watts.",
+     "fixed": "The charger gives 65W."
+    },
+    {
+     "text": "The heater draws 2.5 kilowatts.",
+     "fixed": "The heater draws 2.5kW."
+    },
+    {
+     "text": "It used 400 kilowatt hours.",
+     "fixed": "It used 400kWh."
+    },
+    {
+     "text": "A 5,000 milliamp hour battery.",
+     "fixed": "A 5,000mAh battery."
+    },
+    {
+     "text": "The mains here is 230 V.",
+     "fixed": "The mains here is 230V."
+    },
+    {
+     "text": "It needs 48-volt phantom power.",
+     "fixed": "It needs 48V phantom power."
+    }
+   ],
+   "source": "ASR-Training docs/dataset.md, 'Electrical units' (Daniel, 2026-12-03: \"we have both 10 amp and 10A, which is kind of ambiguous ... I prefer 10A 10V instead of 10 volts but we shouldn't be turning on both\"); port of scripts/conventions.py fix_electrical, added to gtnorm 2026-12-09"
+  },
+  {
+   "id": "UNIT-007",
+   "title": "Lengths in metres as m, areas as m2 and km2",
+   "autofix": true,
+   "severity": "medium",
+   "rule": "'250 metres' -> '250 m', 'a 10-metre strip' -> 'a 10 m strip', '12 square metres' / '12 sqm' -> '12 m2', '66 square kilometres' -> '66 km2' (v2 has no superscript). A number word before a length becomes digits ('two metres' -> '2 m'), except at the start of a sentence. A bare '5m' is never written: it may be millions.",
+   "correct": [
+    "The wall is 3 m high.",
+    "The flat is 12 m2.",
+    "Two metres is the limit."
+   ],
+   "incorrect": [
+    {
+     "text": "The wall is three metres high.",
+     "fixed": "The wall is 3 m high."
+    },
+    {
+     "text": "The peak is 826 metres above the sea.",
+     "fixed": "The peak is 826 m above the sea."
+    },
+    {
+     "text": "The flat is 12 square metres.",
+     "fixed": "The flat is 12 m2."
+    },
+    {
+     "text": "It covers 66 square kilometres.",
+     "fixed": "It covers 66 km2."
+    },
+    {
+     "text": "Keep a 10-metre strip clear.",
+     "fixed": "Keep a 10 m strip clear."
+    }
+   ],
+   "source": "ASR-Training docs/dataset.md, 'Dimensions, area and inch sizes' (Daniel, 2026-11-30); port of scripts/conventions.py fix_lengths, added to gtnorm 2026-12-09 after the Library diff against book_normalize.py"
+  },
+  {
+   "id": "UNIT-008",
+   "title": "Dimensions as 200 x 160 cm, inch sizes as 55 inch",
+   "autofix": true,
+   "severity": "medium",
+   "rule": "Dimensions take a lower-case x with spaces and the unit once at the end: '200 by 160 centimetres' / '200 by 160 cm' / '200x160 cm' -> '200 x 160 cm', '40 cm by 25 cm by 18 cm' -> '40 x 25 x 18 cm'; mixed units are left. Inch sizes are digits and the word inch (v2 has no \"): '55-inch' -> '55 inch', 'quarter-inch' -> '1/4 inch', 'three-eighths thread' -> '3/8 thread'. 'N by N' with no unit is left.",
+   "correct": [
+    "The bed is 200 x 160 cm.",
+    "A 55 inch TV.",
+    "A 10 by 10 grid."
+   ],
+   "incorrect": [
+    {
+     "text": "The bed is 200 by 160 cm.",
+     "fixed": "The bed is 200 x 160 cm."
+    },
+    {
+     "text": "The box is 40 cm by 25 cm by 18 cm.",
+     "fixed": "The box is 40 x 25 x 18 cm."
+    },
+    {
+     "text": "A 55-inch TV.",
+     "fixed": "A 55 inch TV."
+    },
+    {
+     "text": "Use a quarter-inch bit.",
+     "fixed": "Use a 1/4 inch bit."
+    }
+   ],
+   "source": "ASR-Training docs/dataset.md, 'Dimensions, area and inch sizes' (Daniel, 2026-11-30); port of scripts/conventions.py fix_lengths, added to gtnorm 2026-12-09 after the Library diff against book_normalize.py"
+  }
  ]
 }

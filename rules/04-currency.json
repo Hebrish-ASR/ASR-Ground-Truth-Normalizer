@@ -59,10 +59,11 @@
    "title": "Dollars and euros as prefix symbols",
    "autofix": true,
    "severity": "high",
-   "rule": "'20 dollars' -> '$20', '18 euros' -> '€18', '4.2 million dollars' -> '$4.2 million'. Kept: 'dollar bills'.",
+   "rule": "'20 dollars' -> '$20', '18 euros' -> '€18', '4.2 million dollars' -> '$4.2 million'. Kept: 'dollar bills'. Never other dollars with no house symbol ('200 Canadian dollars', Australian, Hong Kong, Singapore, New Zealand, Taiwan), and never 'N pounds' (weight; CUR-004 flags it).",
    "correct": [
     "It was $20 a month.",
-    "Bring two dollar bills."
+    "Bring two dollar bills.",
+    "It cost 200 Canadian dollars."
    ],
    "incorrect": [
     {
@@ -72,9 +73,13 @@
     {
      "text": "The ticket is 18 euros.",
      "fixed": "The ticket is €18."
+    },
+    {
+     "text": "They raised 3 million euros.",
+     "fixed": "They raised €3 million."
     }
    ],
-   "source": "docs/dataset.md, 'Numbers' and 'Contradiction check' (Daniel, 2026-10-20: 'if you have both of those in the training set, we're going to have conflicting data')"
+   "source": "docs/dataset.md, 'Numbers' and 'Contradiction check' (Daniel, 2026-10-20: 'if you have both of those in the training set, we're going to have conflicting data'); scripts/house_style.py fix_currency_codes (2026-12-09)"
   },
   {
    "id": "CUR-004",
@@ -190,6 +195,37 @@
     }
    ],
    "source": "Daniel, 2026-12-09, reading the Ireland and Israel news special: 'USD for dollar amounts where we're using the dollar symbol as a convention ... we don't introduce contradictions in the training data'"
+  },
+  {
+   "id": "CUR-010",
+   "title": "Garbled amounts from the old money-in-words bug",
+   "autofix": true,
+   "severity": "high",
+   "rule": "Undo what house_style.fix_money wrote before its fix of 2026-12-09, when it read the scale word after digits as 'one million': '42 €1 million' -> '€42 million', '15 $1 million' -> '$15 million', '130 1 million NIS' -> '130 million NIS', '725 $1,000' -> '$725,000'. CUR-006 now leaves digits plus a scale word to CUR-001 and CUR-003, so gtnorm cannot produce it.",
+   "correct": [
+    "They raised €42 million.",
+    "It cost 130 million NIS.",
+    "The grant was $725,000."
+   ],
+   "incorrect": [
+    {
+     "text": "They raised 42 €1 million.",
+     "fixed": "They raised €42 million."
+    },
+    {
+     "text": "The fund lost 15 $1 million.",
+     "fixed": "The fund lost $15 million."
+    },
+    {
+     "text": "It cost 130 1 million NIS.",
+     "fixed": "It cost 130 million NIS."
+    },
+    {
+     "text": "The grant was 725 $1,000.",
+     "fixed": "The grant was $725,000."
+    }
+   ],
+   "source": "ASR-Training scripts/book_normalize.py fix_garbled_money and house_style.fix_money (Daniel, 2026-12-09; about 60 Library pages had it, e.g. news briefs and AI books)"
   }
  ]
 }
